@@ -23,6 +23,40 @@ LOG = []
 SEC_START = "<!-- SYNC:START -->"
 SEC_END = "<!-- SYNC:END -->"
 
+# Which Seedance version this repository collects. Other versions are filtered
+# out after parsing so each repo stays faithful to its title.
+# Values: "2.6" | "2.5" | "2.0". For "2.5", unversioned/generic prompts are kept.
+TARGET_VERSION = os.environ.get("SEEDANCE_VERSION", "2.6")
+REPO_NAME = {
+    "2.6": "awesome-seedance-2.6-prompts",
+    "2.5": "awesome-seedance-2.5-prompts",
+    "2.0": "awesome-seedance-2.0-prompts",
+}.get(TARGET_VERSION, "awesome-seedance-2.6-prompts")
+REPO_MODEL = {
+    "2.6": "Seedance 2.6 / 2.6 Flash",
+    "2.5": "Seedance 2.5 / 2.5 Baseline",
+    "2.0": "Seedance 2.0",
+}.get(TARGET_VERSION, "Seedance 2.6")
+
+
+def version_of(model):
+    """Coarse version bucket: 2.6 > 2.5 > 2.0 > generic."""
+    m = model or ""
+    if "2.6" in m or "26" in m:
+        return "2.6"
+    if "2.5" in m or "25" in m:
+        return "2.5"
+    if "2.0" in m or "2-0" in m:
+        return "2.0"
+    return "generic"
+
+
+def wanted(model):
+    v = version_of(model)
+    if TARGET_VERSION == "2.5":
+        return v in ("2.5", "generic")
+    return v == TARGET_VERSION
+
 
 def log(msg):
     LOG.append(msg)
@@ -402,6 +436,11 @@ def main():
     removed = set(jload(REMOVED)) if os.path.exists(REMOVED) else set()
     db = jload(DATA) if os.path.exists(DATA) else {"cases": []}
     cases = db.get("cases", [])
+    # Drop cases that no longer match this repo's target version (re-classification).
+    kept = [c for c in cases if wanted(c.get("model"))]
+    if len(kept) != len(cases):
+        log("version filter [%s]: dropped %d existing cases" % (TARGET_VERSION, len(cases) - len(kept)))
+        cases = kept
 
     items, report = [], {}
     for s in sources:
@@ -426,6 +465,10 @@ def main():
             report[s["id"]] = {"status": "error", "error": "%s: %s" % (type(e).__name__, e)}
             log("! %s parser failed: %s" % (s["id"], e))
             traceback.print_exc()
+
+    before_filter = len(items)
+    items = [it for it in items if wanted(it.get("model"))]
+    log("version filter [%s]: %d -> %d items" % (TARGET_VERSION, before_filter, len(items)))
 
     for it in items:
         it["_fp"] = fp(it["prompt"])
@@ -545,8 +588,8 @@ def main():
         counts[sid][c["mode"]] += 1
 
     db = {
-        "name": "awesome-seedance-2.6-prompts",
-        "model": "Seedance 2.6 / 2.6 Flash",
+        "name": REPO_NAME,
+        "model": REPO_MODEL,
         "updated_at": TODAY if added or not db.get("updated_at") else db["updated_at"],
         "count": len(cases),
         "sources": [{k: v for k, v in s.items() if not k.startswith("_")} for s in sources],
@@ -572,7 +615,7 @@ def main():
 def write_index(db):
     """Human-readable case index (cases first, source stats at the end)."""
     lines = [
-        "# 自动同步案例库（Seedance 2.6）",
+        "# 自动同步案例库（%s）" % REPO_MODEL,
         "",
         "> 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。",
         "> 共 **%d** 条案例，最后同步：**%s**。结构化数据见 `data/cases.json`。" % (db["count"], db["updated_at"]),
@@ -616,7 +659,7 @@ def update_readme(db):
     """Refresh the auto-managed sync section between markers (keeps its position)."""
     block = [
         SEC_START,
-        "## 自动同步案例库（多上游 GitHub 仓库）",
+        "## 自动同步案例库（%s）" % REPO_MODEL,
         "",
         "> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。",
         "",

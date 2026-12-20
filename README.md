@@ -3,17 +3,20 @@
 > 非官方精选合集：收录字节跳动 **Seedance 2.6 / 2.6 Flash** 的提示词、可复现案例与开源索引。
 > 提示词与示例图均整理自公开上游仓库，版权归原作者 / 相应仓库所有，仅作学习索引。
 
+<!-- NAV:VERSIONS:START -->
+> 📚 **Seedance 提示词系列**：[2.6（本仓库）](https://github.com/xianyu110/awesome-seedance-2.6-prompts) · [2.5](https://github.com/xianyu110/awesome-seedance-2.5-prompts) · [2.0](https://github.com/xianyu110/awesome-seedance-2.0-prompts)
+<!-- NAV:VERSIONS:END -->
 
 <!-- SEO:NORCANVAS:START -->
 > 🎬 **在线试用**：本仓库的 Seedance 2.6 提示词可在 [Nor Canvas 提示词库](https://norcanvas.com/prompts) 按模型浏览，或[直接打开视频工作台](https://norcanvas.com/video?utm_source=github&utm_medium=awesome-seedance-2-6-prompts)。
 <!-- SEO:NORCANVAS:END -->
 
 <!-- SYNC:START -->
-## 自动同步案例库（多上游 GitHub 仓库）
+## 自动同步案例库（Seedance 2.6 / 2.6 Flash）
 
 > 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
 
-**当前合计 2284 条案例**（2026-12-20 更新）
+**当前合计 68 条案例**（2026-12-20 更新）
 
 同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
 <!-- SYNC:END -->
@@ -68,7 +71,8 @@ Seedance 2.6 于 2026-12-16 在火山引擎 FORCE 原动力大会发布，12-18 
 ## 友链
 
 - [LINUX DO](https://linux.do/) —— 感谢社区佬友对开源分享的支持与讨论氛围。
-- [awesome-seedance-2.5](https://github.com/xianyu110/awesome-seedance-2.5) —— 2.5 案例库。
+- [awesome-seedance-2.5-prompts](https://github.com/xianyu110/awesome-seedance-2.5-prompts) —— 2.5 案例库（含通用提示词）。
+- [awesome-seedance-2.0-prompts](https://github.com/xianyu110/awesome-seedance-2.0-prompts) —— 2.0 案例库。
 
 ## 免责声明
 
