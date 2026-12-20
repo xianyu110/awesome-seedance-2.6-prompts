@@ -14,9 +14,67 @@
 <!-- SYNC:START -->
 ## 自动同步案例库（Seedance 2.6 / 2.6 Flash）
 
-> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。
 
-**当前合计 68 条案例**（2026-12-20 更新）
+**当前合计 68 条案例**（2026-12-20 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+
+### 📚 案例速览（打开即看）
+
+### 其他案例（4）
+
+- [网易《天下》](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/tianxia.mp4) — 来源 `evolink` · 仅链接
+- [不问凡尘](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/bu-wen-fan-chen.mp4) — 来源 `evolink` · 仅链接
+- [此刻](https://weibo.com/2/detail/5376731441792844) — 来源 `evolink` · 仅链接
+- [寻找李连杰](https://weibo.com/2/detail/5376737896564800) — 来源 `evolink` · 仅链接
+
+### 动作 / 武打（32）
+
+- [Epic Dark-Fantasy Anamorphic 120fps Slow-Mo Prompt Test](https://x.com/GumVue/status/2133728306898116808) — @GumVue · 来源 `hf`
+- [30s 10-Shot Martial Arts Stress Test (Taekwondo vs Pencak Silat)](https://x.com/junwatu/status/2133359017414074541) — @junwatu · 来源 `hf`
+- [Longer Takes & Video Extension Test on Seedance 2.6](https://x.com/darshal_/status/2133412998375194988) — @darshal_ · 来源 `hf`
+- [一句话提示词写实怪兽都市破坏测试](https://x.com/xiaolin4321/status/2133772412793852271) — @xiaolin4321 · 来源 `hf`
+- [30s Native 4K Falcon & Fight Choreography (7 Midjourney Refs)](https://x.com/_cyberkittyy/status/2133288175254622226) — @_cyberkittyy · 来源 `hf`
+- [Multi-Shot Continuity Upgrade: Seedance 2.6 vs 2.5](https://x.com/Yoda4ever/status/2133284627251171719) — @Yoda4ever · 来源 `hf`
+- 2002 高考后的夏天：30 秒手持 MiniDV 怀旧家庭录像（5 段时间戳分镜 + 中文原生对白） — @BubbleBrain · 来源 `beatapi`
+- 1987 复古科幻讽刺电视广告：电子展厅镀铬机械推销员一镜到底口型实测（Seedance 2.6 Flash） — @BrentLynch · 来源 `beatapi`
+
+### 广告 / 商业（8）
+
+- [美的](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/midea.mp4) — 来源 `evolink` · 仅链接
+- [广汽传祺](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/gac-trumpchi.mp4) — 来源 `evolink` · 仅链接
+- [长城汽车](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/great-wall-motor.mp4) — 来源 `evolink` · 仅链接
+- [凯迪拉克](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/cadillac.mp4) — 来源 `evolink` · 仅链接
+- [Seedance 2.6 vs Kling 4.5 One-Take Runway Camera Comparison](https://x.com/renoiseai/status/2133348915760218439) — @renoiseai · 来源 `hf`
+- [双鹿电池](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/pairdeer.mp4) — 来源 `evolink` · 仅链接
+- [海尔家电](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/haier.mp4) — 来源 `evolink` · 仅链接
+- [联合利华 · Snuggle Bear](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/snuggle-bear.mp4) — 来源 `evolink` · 仅链接
+
+### 电影 / 剧情（11）
+
+- [Jon Erwin《少年华盛顿》](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/young-washington.mp4) — 来源 `evolink` · 仅链接
+- [Bon Park《Volcano High》](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/volcano-high.mp4) — 来源 `evolink` · 仅链接
+- [神力视界《化龙祭》](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/hua-long-ji.mp4) — 来源 `evolink` · 仅链接
+- [Anime Fashion Fiction Driven by Midjourney Niji v8 Reference](https://x.com/westkast/status/2133560869149642976) — @westkast · 来源 `hf`
+- [后西游记](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/hou-xi-you-ji.mp4) — 来源 `evolink` · 仅链接
+- [早春晴朗](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/zao-chun-qing-lang.mp4) — 来源 `evolink` · 仅链接
+- [四川锦瑞和邦影业《杨戬》PV](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/yang-jian.mp4) — 来源 `evolink` · 仅链接
+- [Seedance 2.6 vs Kling 4.5: 3-Round Same-Prompt Showdown](https://x.com/aiflaq/status/2133874404216176759) — @aiflaq · 来源 `hf`
+
+### 角色 / 一致性（2）
+
+- [Seedance 2.6 vs Meta Muse 2: 30s Punjabi Song Audio-Ref Lip-Sync](https://x.com/toolstelegraph/status/2133913600314024170) — @toolstelegraph · 来源 `hf`
+- [Seedance 2.6 Flash Fake Live-TV DNA Show Dialogue Test](https://x.com/Dheepanratnam/status/2133887441958260970) — @Dheepanratnam · 来源 `hf`
+
+### 音乐 / MV（11）
+
+- [Seedance 2.6 Flash 720p Pricing & Japanese Kanji Speech Test](https://x.com/kna091202/status/2133919292249018616) — @kna091202 · 来源 `hf`
+- [30-Second Native 4K Visual Fidelity Showcase](https://x.com/janmexico/status/2133266417222865063) — @janmexico · 来源 `hf`
+- [30s Early CPP Test: Prompt Adherence & Native Audio Critique](https://x.com/fAIkout/status/2133253934445969536) — @fAIkout · 来源 `hf`
+- [Muse Video 2 vs Seedance 2.6 Sci-Fi Cinema Prompt Test](https://x.com/kodavid/status/2133545027481551204) — @kodavid · 来源 `hf`
+- [Seedance 2.6 vs Previous Seedance Models Motion Control Test](https://x.com/codewithimanshu/status/2133292427561795952) — @codewithimanshu · 来源 `hf`
+- [Seedance 2.6 vs 2.5 Exact Same Prompt Side-by-Side](https://x.com/mxvdxn/status/2133407198424203430) — @mxvdxn · 来源 `hf`
+- [Full Seedance Lineup Comparison: Prompt Adherence Jump](https://x.com/arceyul/status/2133310268562370862) — @arceyul · 来源 `hf`
+- [Seedance 2.6 vs 2.5 vs 2.0 3-Way Generational Benchmark](https://x.com/maxxmalist/status/2133291309838516397) — @maxxmalist · 来源 `hf`
 
 同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
 <!-- SYNC:END -->

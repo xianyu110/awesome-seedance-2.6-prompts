@@ -655,33 +655,111 @@ def write_index(db):
         f.write("\n".join(lines))
 
 
+def _first_val(*vals):
+    for v in vals:
+        if v:
+            return v
+    return None
+
+
+def _case_title(c):
+    return _first_val(c.get("title_zh"), c.get("title"), c.get("title_en"), c.get("id"))
+
+
+def _case_url(c):
+    return _first_val(c.get("original_url"), c.get("url"))
+
+
+def _case_author(c):
+    a = c.get("author")
+    if isinstance(a, dict):
+        return a.get("name")
+    return a
+
+
+def _case_source(c):
+    s = c.get("source")
+    return s.get("id") if isinstance(s, dict) else s
+
+
 def update_readme(db):
-    """Refresh the auto-managed sync section between markers (keeps its position)."""
-    block = [
+    """Refresh the auto-managed sync block: embed a browsable case preview (cases
+    directly visible on README open) while keeping the full-index link. Block
+    position in the README is preserved between markers."""
+    cases = db.get("cases", [])
+    by_cat = {}
+    for c in cases:
+        by_cat.setdefault(c.get("category") or "其他案例", []).append(c)
+
+    model = db.get("model")
+    if not model:
+        try:
+            model = REPO_MODEL
+        except NameError:
+            model = db.get("name") or "多上游 GitHub 仓库"
+    preview = []
+    shown = 0
+    PER_CAT = 8
+    MAX_TOTAL = 60
+    for cat in sorted(by_cat):
+        rows = by_cat[cat]
+        block = ["### %s（%d）" % (cat, len(rows)), ""]
+        for c in rows[:PER_CAT]:
+            if shown >= MAX_TOTAL:
+                break
+            title = _case_title(c) or c.get("id")
+            url = _case_url(c)
+            if url and isinstance(url, str) and url.startswith("http"):
+                line = "- [%s](%s)" % (title, url)
+            else:
+                line = "- %s" % title
+            au = _case_author(c)
+            src = _case_source(c)
+            meta = []
+            if au:
+                meta.append(str(au))
+            if src:
+                meta.append("来源 `%s`" % src)
+            if c.get("mode") == "link-only":
+                meta.append("仅链接")
+            if meta:
+                line += " — " + " · ".join(meta)
+            block.append(line)
+            shown += 1
+        block.append("")
+        preview.extend(block)
+        if shown >= MAX_TOTAL:
+            preview.append("> 以上为案例速览（每类最多 %d 条）。完整 **%d** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。" % (PER_CAT, len(cases)))
+            preview.append("")
+            break
+
+    lines = [
         SEC_START,
-        "## 自动同步案例库（%s）" % REPO_MODEL,
+        "## 自动同步案例库（%s）" % model,
         "",
-        "> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。",
+        "> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。",
         "",
-        "**当前合计 %d 条案例**（%s 更新）" % (db["count"], db["updated_at"]),
+        "**当前合计 %d 条案例**（%s 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。"
+        % (db["count"], db["updated_at"]),
         "",
+        "### 📚 案例速览（打开即看）",
+        "",
+    ] + preview + [
         "同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。",
         SEC_END,
     ]
-    section = "\n".join(block)
+    section = "\n".join(lines)
+    path = os.path.join(ROOT, "README.md")
     try:
-        md = open(README, encoding="utf-8").read()
+        md = open(path, encoding="utf-8").read()
     except Exception:  # noqa: BLE001
-        md = "# Awesome Seedance 2.6 Prompts\n"
+        md = "# Collection\n"
     if SEC_START in md and SEC_END in md:
-        pre = md.split(SEC_START)[0]
-        post = md.split(SEC_END)[1]
-        md = pre + section + post
+        md = md.split(SEC_START)[0] + section + md.split(SEC_END)[1]
     else:
         md = md.rstrip("\n") + "\n\n---\n\n" + section + "\n"
-    with open(README, "w", encoding="utf-8") as f:
+    with open(path, "w", encoding="utf-8") as f:
         f.write(md)
-
 
 if __name__ == "__main__":
     main()
