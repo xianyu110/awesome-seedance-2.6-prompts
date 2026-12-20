@@ -3,6 +3,11 @@
 > 非官方精选合集：收录字节跳动 **Seedance 2.6 / 2.6 Flash** 的提示词、可复现案例与开源索引。
 > 提示词与示例图均整理自公开上游仓库，版权归原作者 / 相应仓库所有，仅作学习索引。
 
+
+<!-- SEO:NORCANVAS:START -->
+> 🎬 **在线试用**：本仓库的 Seedance 2.6 提示词可在 [Nor Canvas 提示词库](https://norcanvas.com/prompts) 按模型浏览，或[直接打开视频工作台](https://norcanvas.com/video?utm_source=github&utm_medium=awesome-seedance-2-6-prompts)。
+<!-- SEO:NORCANVAS:END -->
+
 <!-- SYNC:START -->
 ## 自动同步案例库（多上游 GitHub 仓库）
 
