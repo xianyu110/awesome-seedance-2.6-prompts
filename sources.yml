@@ -1,0 +1,58 @@
+# Upstream sources for the Seedance 2.6 prompt collection.
+# mode: full = prompts included; link-only = link/context only; skip = disabled
+# parser: maps to p_<id>() in scripts/sync.py
+- id: beatapi
+  repo: BeatAPI/awesome-seedance-2-6-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: beatapi
+  note: 2.6 / 2.6 Flash verified clips, full prompts + video
+
+- id: hf
+  repo: apimodels/seedance-2-6-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: hf
+  note: Hugging Face dataset (apimodels), 40 verified 2.6 creator cases
+
+- id: evolink
+  repo: Evolink-AI/awesome-seedance-2.6-guides
+  branch: main
+  license: CC-BY-4.0
+  mode: full
+  parser: evolink
+  note: 2.6 launch films + 2.5/2.0 case index
+
+- id: xianyu25
+  repo: xianyu110/awesome-seedance-2.5
+  branch: main
+  license: MIT
+  mode: full
+  parser: xianyu25
+  note: our own 2.5 collection, 1174 cases with prompts + covers
+
+- id: learnprompt
+  repo: LearnPrompt/awesome-seedance
+  branch: main
+  license: MIT
+  mode: full
+  parser: learnprompt
+  note: source-checked Seedance 2.5/2.0 cases (1173)
+
+- id: zerolu
+  repo: ZeroLu/awesome-seedance
+  branch: main
+  license: MIT
+  mode: full
+  parser: zerolu
+  note: README prompt blocks, cinematic / ads / anime
+
+- id: youmind
+  repo: YouMind-OpenLab/awesome-seedance-2-prompts
+  branch: main
+  license: CC-BY-4.0
+  mode: full
+  parser: youmind
+  note: README prompt blocks, 2000+ entries, multilingual

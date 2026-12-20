@@ -1,0 +1,2329 @@
+# 自动同步案例库（Seedance 2.6）
+
+> 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
+> 共 **2284** 条案例，最后同步：**2026-12-20**。结构化数据见 `data/cases.json`。
+
+## 案例目录
+
+### UGC / 生活（18）
+
+- [怀旧高中 Vlog](https://x.com/aiehon_aya/status/2092733830801109291) — @aiehon_aya · `Seedance 2.0` · 来源 `learnprompt`
+- [魔法学院少女 360° 子弹时间](https://x.com/DeepBlueX0/status/2113286748000424054) — DeepBlueX0 · `Seedance 2.5` · 来源 `xianyu25`
+- [Time stops in the café](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-9-time-stops-in-the-café) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [日本网红假日 Vlog](https://x.com/tanabe_fragm/status/2096136682055864564) — @tanabe_fragm · `Seedance 2.5` · 来源 `learnprompt`
+- [Late-Night Kitchen Vlog Montage](https://x.com/Shorelyn_/status/2088447546230546444) — Shorelyn_ · `Seedance 2.5` · 来源 `xianyu25`
+- [DV 手持感：首尔女孩的一天（全文提示词）](https://x.com/fuji_ai_/status/2107048284191916446) — fuji_ai_ · `Seedance 2.5` · 来源 `xianyu25`
+- [Handheld Shot from Crowded Sand Dune](https://x.com/bmx_ai13/status/2098219977803190372) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [年轻女子的居家日常与日落阳台](https://x.com/Zyrellix/status/2105899978396987489) — @Zyrellix · `Seedance 2.5` · 来源 `learnprompt`
+- [韩国女子的居家午后：护绿植、叠衣与美甲](https://x.com/doctorwasif/status/2107824210899055039) — @doctorwasif · `Seedance 2.5` · 来源 `learnprompt`
+- [VHS Montage of High School Student Kim](https://x.com/viperstudios4/status/2089496531845980272) — viperstudios4 · `Seedance 2.5` · 来源 `xianyu25`
+- [The tiny astronaut](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-7-the-tiny-astronaut) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Photorealistic Smartphone Travel Vlog Across the US](https://x.com/SimplyAnnisa/status/2089551330423541928) — SimplyAnnisa · `Seedance 2.5` · 来源 `xianyu25`
+- [健身拳击初体验：朋友手持跟拍（附缩短提示词）](https://x.com/akiyoshisan/status/2108390854755021015) — akiyoshisan · `Seedance 2.5` · 来源 `xianyu25`
+- [Celestial Palace MiniDV Tour](https://x.com/john87445528/status/2085045466719232351) — @john87445528 · `Seedance 2.0` · 来源 `learnprompt`
+- [Pizza oven reveal](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-48-pizza-oven-reveal) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Tokyo Day Vlog Following One Woman](https://x.com/viperstudios4/status/2088759170174529887) — viperstudios4 · `Seedance 2.5` · 来源 `xianyu25`
+- [雪村清晨的冬日生活](https://x.com/nawalsehar/status/2097540713781371051) — @nawalsehar · `Seedance` · 来源 `learnprompt`
+- [Phone Video To Fast Fashion Montage](https://x.com/bmx_ai13/status/2088746978641609156) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+
+### 其他案例（44）
+
+- [游戏 7](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/ugc/16-9/169-3.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [网易《天下》](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/tianxia.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [科普 9](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/ugc/3-4/34-3.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [不问凡尘](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/bu-wen-fan-chen.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [影视 4](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/ugc/1-1/11-2.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [Bioluminescent shore](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-60-bioluminescent-shore) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [首屏视频 3](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/firstScreen/group3/output.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [可控编辑 2 参考](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part2/group2/reference1.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [影视 2](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/ugc/3-4/34-1.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [7.2. Fluid Morphs Between Reference Photos](https://github.com/ZeroLu/awesome-seedance/blob/main/README.md) — How to make remarkable videos with Seedance 2.0 · `Seedance 2.0` · 来源 `zerolu`
+- [首屏视频 1](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/firstScreen/group2/2.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [5.5. Van Gogh Post-Impressionism Style Animation](https://x.com/johnAGI168/status/2020778466405159207?s=20) — johnAGI168 · `Seedance 2.0` · 来源 `zerolu`
+- [拓展多语种呈现-多语种表达-输出-1](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part3/group1/output.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [低饱和度星球宇航员场景](https://x.com/_Dripxel/status/2124063955131699425) — @_Dripxel · `Seedance 2.5` · 来源 `learnprompt`
+- [3.2. Sourdough Pretzel Street Argument](https://github.com/ZeroLu/awesome-seedance/blob/main/README.md) — How to make remarkable videos with Seedance 2.0 · `Seedance 2.0` · 来源 `zerolu`
+- [Complex Emotions In Theater Audience](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25cap_006) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [7.3. Orbital Collision Physics Study](https://github.com/ZeroLu/awesome-seedance/blob/main/README.md) — How to make remarkable videos with Seedance 2.0 · `Seedance 2.0` · 来源 `zerolu`
+- [可控编辑 1 参考](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part2/group1/reference1.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [Ink dragon calligraphy](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-86-ink-dragon-calligraphy) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Floating library](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-5-floating-library) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [此刻](https://weibo.com/2/detail/5376731441792844) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [Continuous Shot of Speeding Motorcycle](https://x.com/justcamilleing/status/2089899904252747793) — justcamilleing · `Seedance 2.5` · 来源 `xianyu25`
+- [Mechanical Drop Through a Hole](https://x.com/restofart/status/2089489745021747306) — restofart · `Seedance 2.5` · 来源 `xianyu25`
+- [首屏视频 2](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/firstScreen/group1/1.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [塞莱斯蒂亚浮空魔法城](https://x.com/kantakanta1233/status/2083291892163506584) — @kantakanta1233 · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Forest guardian](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-10-forest-guardian) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [影视 6](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/ugc/3-4/34-2.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [现代推理初创公司的动感宣传片](https://x.com/deedydas/status/2102787937482252537) — @deedydas · `Seedance` · 来源 `learnprompt`
+- [可控编辑 3 参考](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part2/group3/reference1.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [外星河流骑龙唤醒透明鱼群](https://x.com/sufii_ai/status/2110457216784650279) — sufii_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [拓展多语种呈现-多语种表达-输出-2](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part3/group2/output.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [寻找李连杰](https://weibo.com/2/detail/5376737896564800) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [Spike Lee 双推轨漂浮运镜对照](https://x.com/DirMaiAIGC/status/2110709776330166282) — DirMaiAIGC · `Seedance 2.5` · 来源 `xianyu25`
+- [童年玩具对话提示词](https://x.com/PixelAigc/status/2081047344850845750) — @PixelAigc · `Seedance 2.0` · 来源 `learnprompt`
+- [Dragon over ruins](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-73-dragon-over-ruins) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [1.4. Replicate Blog: Blockbuster Prompt Pack](https://github.com/ZeroLu/awesome-seedance/blob/main/README.md) — How to make remarkable videos with Seedance 2.0 · `Seedance 2.0` · 来源 `zerolu`
+- [影视 8](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/ugc/1-1/11-3.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [撕裂旧照修复俯拍档案质感](https://x.com/samOliveroh8j/status/2110937123201355920) — samOliveroh8j · `Seedance 2.5` · 来源 `xianyu25`
+- [5.7. Luffy Coding on MacBook (Comedy Scene)](https://x.com/KingBootoshi/status/2021349878232907790?s=20) — KingBootoshi · `Seedance 2.0` · 来源 `zerolu`
+- [可控编辑 3 输出](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part2/group3/output.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [消散的绳索吊桥峡谷](https://x.com/zyvaoz/status/2081398750996746385) — @zyvaoz · `Seedance 2.0` · 来源 `learnprompt`
+- [可控编辑 2 输出](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part2/group2/output.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [7.4. Image-to-Video Physics Animation](https://github.com/ZeroLu/awesome-seedance/blob/main/README.md) — How to make remarkable videos with Seedance 2.0 · `Seedance 2.0` · 来源 `zerolu`
+- [可控编辑 1 输出](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part2/group1/output.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+
+### 动作 / 武打（1032）
+
+- [奇幻宫殿爱情剧](https://x.com/Just_sharon7/status/2083122179693232612) — @Just_sharon7 · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [吉卜力风格森林烹饪动画](https://x.com/AIReelofficial/status/2079531584869548309) — @AIReelofficial · `Seedance 2.5` · 来源 `learnprompt`
+- [东京站台弹指穿梭动漫与现实](https://x.com/Zyrellix/status/2096961937770697155) — @Zyrellix · `Seedance` · 来源 `learnprompt`
+- [酒店高层阳台追逃](https://x.com/aiwithaly/status/2094295756878622745) — @aiwithaly · `Seedance` · 来源 `learnprompt`
+- [鸟巢汽车人浪冲浪华为假商单](https://x.com/john87445528/status/2110533120344596692) — john87445528 · `Seedance 2.5` · 来源 `xianyu25`
+- [巴黎街头少女用果冻枪把怪兽变成南瓜冻](https://x.com/BlairHayesAi/status/2117905062303604976) — @BlairHayesAi · `Seedance 2.5` · 来源 `learnprompt`
+- [大象抛起女杂技演员翻空落上马背](https://x.com/sipteaandcoffee/status/2107060987157524524) — @sipteaandcoffee · `Seedance 2.5` · 来源 `learnprompt`
+- [DV 16mm tape camcorder handheld feel. POV of CHASE holding](https://x.com/doctorwasif/status/2083905705300664481) — doctorwasif · `Seedance 2.5` · 来源 `xianyu25`
+- [女高中生走廊反击恶作剧学长](https://x.com/Chaemate_/status/2100489249665740964) — @Chaemate_ · `Seedance` · 来源 `learnprompt`
+- [京都夏日晚归的DV记忆](https://x.com/Ciri_ai/status/2093200782887657696) — @Ciri_ai · `Seedance` · 来源 `learnprompt`
+- [侧光近景中她从闭眼到含泪对视](https://x.com/bobolv235824/status/2124053546828259606) — @bobolv235824 · `Seedance` · 来源 `learnprompt`
+- [动能格斗双人近战一镜到底](https://x.com/aimikoda/status/2111824828009193814) — aimikoda · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国城市公交站偶遇](https://x.com/saniaspeaks_/status/2091103923440328783) — @saniaspeaks_ · `Seedance 2.5` · 来源 `learnprompt`
+- [Made this video with GPT IMAGE 2 + seedance 2.5 via](https://x.com/ElsaSofia__AI/status/2091345498909319528) — ElsaSofia__AI · `Seedance 2.5` · 来源 `xianyu25`
+- [暗房照片中步步逼近的失踪哥哥](https://x.com/ch_h234/status/2115450323682906409) — @ch_h234 · `Seedance 2.5` · 来源 `learnprompt`
+- [小女孩滑着滑板去搭校车](https://x.com/Zarnab_with_Ai/status/2110193320047898957) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [女忍者在废墟战场召唤死神夺魂](https://x.com/AIwithSynthia/status/2114369635311382788) — @AIwithSynthia · `Seedance 2.5` · 来源 `learnprompt`
+- [宝宝打疫苗，爸爸吓哭惹她笑](https://x.com/Zarnab_with_Ai/status/2111280639295275309) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [废墟浅海上女剑士大战骷髅怨灵](https://x.com/Viniai_/status/2122916879824306422) — @Viniai_ · `Seedance 2.5` · 来源 `learnprompt`
+- [白色皮草外套女子漫步雪山](https://x.com/CaliraVal/status/2107697202646987178) — @CaliraVal · `Seedance 2.5` · 来源 `learnprompt`
+- [灰猫误触按钮引发厨房大乱](https://x.com/Lianaalane/status/2104431076089414068) — @Lianaalane · `Seedance` · 来源 `learnprompt`
+- [机械战牛大战](https://x.com/rahulnanda86/status/2083151845296591209) — rahulnanda86 · `Seedance 2.5` · 来源 `xianyu25`
+- [30秒一镜到底·竹林机械古寺奇遇](https://x.com/john87445528/status/2086552293848301810) — john87445528 · `Seedance 2.5` · 来源 `xianyu25`
+- [日本乡村午后追鸡记](https://x.com/nawalsehar/status/2104438109949628826) — @nawalsehar · `Seedance` · 来源 `learnprompt`
+- [学校洗手间水系超能力复仇](https://x.com/ElsaSofia__AI/status/2110552557395538235) — ElsaSofia__AI · `Seedance 2.5` · 来源 `xianyu25`
+- [YAML 跑酷电影级序列](https://x.com/yudotanaka/status/2079900274064490842) — @yudotanaka · `Seedance 2.0` · 来源 `learnprompt`
+- [黑衣女子在地下麻将馆迎战群匪](https://x.com/ElsaSofia__AI/status/2114538463605498112) — @ElsaSofia__AI · `Seedance 2.5` · 来源 `learnprompt`
+- [女儿背包引发的睡衣家庭喜剧](https://x.com/Zarnab_with_Ai/status/2105120880926019827) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 in](https://x.com/airina_xyz/status/2086831052752822614) — airina_xyz · `Seedance 2.5` · 来源 `xianyu25`
+- [荒废战场上的雷霆武者与空间崩裂](https://x.com/itxabdullaa/status/2106702315239686628) — @itxabdullaa · `Seedance 2.5` · 来源 `learnprompt`
+- [大学实验室感染失控，学生变成丧尸](https://x.com/AIwithSynthia/status/2106955772395659431) — @AIwithSynthia · `Seedance 2.5` · 来源 `learnprompt`
+- [白发女特工夜战追兵](https://x.com/AvelyrahnAI/status/2093190933256733095) — @AvelyrahnAI · `Seedance` · 来源 `learnprompt`
+- [两名神速女孩在静止都市中相遇](https://x.com/ai_anelia/status/2112960745168392440) — @ai_anelia · `Seedance 2.5` · 来源 `learnprompt`
+- [雾中废墟里骑鹿男子迎战苍白变异体](https://x.com/Xaroon_x/status/2120395099473322132) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [萌娃与壁虎的客厅追逐战](https://x.com/Zarnab_with_Ai/status/2105615254973792766) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [乡间酒吧机械牛上侧滑摔倒](https://x.com/YourAlphaMom/status/2128229134140575984) — @YourAlphaMom · `Seedance 2.5` · 来源 `learnprompt`
+- [护肤品自拍口播 UGC 广告](https://x.com/abxxai/status/2095179656802844727) — @abxxai · `Seedance 2.5` · 来源 `learnprompt`
+- [八角笼激战中的逆转击倒](https://x.com/Xaroon_x/status/2107412153577935128) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [夕阳雪山中哈士奇与两只兔子的相遇](https://x.com/RizwanAly07/status/2110654938472952253) — @RizwanAly07 · `Seedance 2.5` · 来源 `learnprompt`
+- [青砖天井珍珠白应龙对峙](https://x.com/Andy4aicreate/status/2112350672767123499) — Andy4aicreate · `Seedance 2.5` · 来源 `xianyu25`
+- [全息竞技场双刃对决](https://x.com/Zyrellix/status/2099736869437313431) — @Zyrellix · `Seedance` · 来源 `learnprompt`
+- [1.3. Wong Kar-wai Film Style (Rainy Phone Booth Scene)](https://x.com/johnAGI168/status/2020415877993156966?s=20) — johnAGI168 · `Seedance 2.0` · 来源 `zerolu`
+- [生日蛋糕 POV：蝴蝶翼超跑漂移吹灭蜡烛](https://x.com/AIwithJessica/status/2112735416076128608) — AIwithJessica · `Seedance 2.5` · 来源 `xianyu25`
+- [像素穿梭中的连续换装](https://x.com/Just_sharon7/status/2093171913698988151) — @Just_sharon7 · `Seedance/Seedance GPT Image` · 来源 `learnprompt`
+- [首尔夜巷男友护人后牵手离开](https://x.com/navi_Ai2/status/2122335176286187925) — @navi_Ai2 · `Seedance 2.5` · 来源 `learnprompt`
+- [千禧年初东京女孩的健身日常](https://x.com/saniaspeaks_/status/2106247874296062303) — @saniaspeaks_ · `Seedance 2.5` · 来源 `learnprompt`
+- [韩流偶像的搞笑核心训练日](https://x.com/doctorwasif/status/2103476205760774263) — @doctorwasif · `Seedance` · 来源 `learnprompt`
+- [烟歇遇袭的庭院女侠](https://x.com/Just_sharon7/status/2105196278217150537) — @Just_sharon7 · `Seedance` · 来源 `learnprompt`
+- [第一视角跃入火山峡谷碧泉](https://x.com/abxxai/status/2103861170625286334) — @abxxai · `Seedance` · 来源 `learnprompt`
+- [客厅沙发上盯着手机的青年](https://x.com/mnmn94253156337/status/2130855822666395750) — @mnmn94253156337 · `Seedance 2.5/Seedance Seedream` · 来源 `learnprompt`
+- [复古 Y2K 流行双人 MV](https://x.com/higgsfield_ai/status/2083130063382597778) — higgsfield_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国山村的午后漫游](https://x.com/aiwithaly/status/2095733454461907437) — @aiwithaly · `Seedance` · 来源 `learnprompt`
+- [小女孩梳妆时的闹脾气与照镜子时的得意](https://x.com/Elvorya/status/2109822507826266502) — @Elvorya · `Seedance 2.5` · 来源 `learnprompt`
+- [写实男性网红故事板](https://x.com/Shorelyn_/status/2079066277650600170) — @Shorelyn_ · `Seedance 2.0` · 来源 `learnprompt`
+- [少女抱小羊驼敞篷车乡间自驾](https://x.com/doctorwasif/status/2125463931384909872) — @doctorwasif · `Seedance 2.5` · 来源 `learnprompt`
+- [女子撑伞漫步雨中街区](https://x.com/Alina_with_Ai/status/2098233231774802261) — @Alina_with_Ai · `Seedance` · 来源 `learnprompt`
+- [Making of movie - Titanoboa - Behind the scenes!!](https://x.com/rahulnanda86/status/2085971154305515958) — rahulnanda86 · `Seedance 2.5` · 来源 `xianyu25`
+- [冰晶蓝龙在乡野喷火后对镜自照](https://x.com/ZunairaSaeedAi/status/2123257938609586526) — @ZunairaSaeedAi · `Seedance 2.5` · 来源 `learnprompt`
+- [湿冷地铁站台格斗](https://x.com/Elvorya/status/2104450675656835476) — @Elvorya · `Seedance` · 来源 `learnprompt`
+- [赛博武侠群像预告片](https://x.com/TanLuAI/status/2083384465611800985) — TanLuAI · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国海港一日手持旅行日志](https://x.com/ShamiWeb3/status/2096101448090267992) — @ShamiWeb3 · `Seedance` · 来源 `learnprompt`
+- [eyecannndy․com for transitions](https://x.com/EXM7777/status/2086834484390019153) — EXM7777 · `Seedance 2.5` · 来源 `xianyu25`
+- [Epic Dark-Fantasy Anamorphic 120fps Slow-Mo Prompt Test](https://x.com/GumVue/status/2133728306898116808) — @GumVue · `Seedance 2.6` · 来源 `hf`
+- [韩式脆皮辣酱炸鸡制作](https://x.com/aynellex/status/2105532781258571918) — @aynellex · `Seedance` · 来源 `learnprompt`
+- [废墟中奔逃的新人躲进金色婚礼厅](https://x.com/Xaroon_x/status/2119667461016703214) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [冰封巨兽与神速终结斩](https://x.com/itxsarmadd/status/2104896303625105834) — @itxsarmadd · `Seedance` · 来源 `learnprompt`
+- [丈夫误把洗衣求助当浪漫邀约](https://x.com/im_shahid7/status/2091754978348339299) — @im_shahid7 · `Seedance` · 来源 `learnprompt`
+- [首尔夏夜的树叶小插曲](https://x.com/SimplyAnnisa/status/2096931238460178592) — @SimplyAnnisa · `Seedance` · 来源 `learnprompt`
+- [Water Walking Xianxia Fraud](https://x.com/Soranlan/status/2081379282442420321) — @Soranlan · `Seedance 2.0` · 来源 `learnprompt`
+- [军用机场双女英雄能量对决](https://x.com/juliaevee/status/2110554145371586815) — juliaevee · `Seedance 2.5` · 来源 `xianyu25`
+- [少女穿越变幻世界的连续冒险](https://x.com/mrdejie/status/2093183799400288336) — @mrdejie · `Seedance` · 来源 `learnprompt`
+- [银发骑手霓虹公路突围](https://x.com/Zyrellix/status/2093340253755232681) — @Zyrellix · `Seedance` · 来源 `learnprompt`
+- [This Looks Like A Real Aaa Game Trailer](https://x.com/VORTEX_Promos/status/2085105445828477115) — VORTEX_Promos · `Seedance 2.5` · 来源 `xianyu25`
+- [电影级动漫魔法剑战](https://x.com/haruuraeadss/status/2080539077603172597) — @haruuraeadss · `Seedance 2.0` · 来源 `learnprompt`
+- [米奇耳女孩智取土耳其冰淇淋](https://x.com/sophiaparkerr_/status/2096542775709692255) — @sophiaparkerr_ · `Seedance` · 来源 `learnprompt`
+- [Made with Seedance 2.5 on](https://x.com/GlennHasABeard/status/2086637239254110436) — GlennHasABeard · `Seedance 2.5` · 来源 `xianyu25`
+- [粉发女子在午夜公路爆炸前从容走来](https://x.com/Just_sharon7/status/2110990656105807984) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [从逛美妆店到回家整理战利品](https://x.com/AiWithSaira/status/2091753773425410098) — @AiWithSaira · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [韩式动作惊悚窗外交锋](https://x.com/ItsMaryamAi/status/2110549676999205361) — ItsMaryamAi · `Seedance 2.5` · 来源 `xianyu25`
+- [金色夕阳下的工业区双女激战](https://x.com/Elvorya/status/2101147922251579718) — @Elvorya · `Seedance` · 来源 `learnprompt`
+- [seedance 2.5 on](https://x.com/Dheepanratnam/status/2086819088005832715) — Dheepanratnam · `Seedance 2.5` · 来源 `xianyu25`
+- [霓虹夜街女子反击拦路男子](https://x.com/codewithhajra/status/2110290053670814031) — @codewithhajra · `Seedance 2.5` · 来源 `learnprompt`
+- [徒步者与猕猴的歪头较量](https://x.com/SyntheSarah/status/2092181568534282494) — @SyntheSarah · `Seedance` · 来源 `learnprompt`
+- [Fight Night Look](https://x.com/pyona_ai/status/2087212084480377256) — pyona_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [香辣薯片高能产品广告分镜](https://x.com/Strength04_X/status/2094298786122379298) — @Strength04_X · `Seedance/Seedance Nano Banana` · 来源 `learnprompt`
+- [河中玩具龙化身巨龙](https://x.com/RuzainaMeer/status/2092195435385630983) — @RuzainaMeer · `Seedance` · 来源 `learnprompt`
+- [幼童帮兔子寻找三种水果](https://x.com/abs_uiux/status/2105238474387234897) — @abs_uiux · `Seedance` · 来源 `learnprompt`
+- [混合现实家居 Vlog 动画](https://x.com/johnAGI168/status/2080168687072379128) — @johnAGI168 · `Seedance 2.0` · 来源 `learnprompt`
+- [Seedance 2.5 🤯](https://x.com/Goodmanprotocol/status/2087165084397420849) — Goodmanprotocol · `Seedance 2.5` · 来源 `xianyu25`
+- [雪谷黑鹰擒女战士，白鹰救她远飞](https://x.com/laviniavelle/status/2126537953014886782) — @laviniavelle · `Seedance 2.5` · 来源 `learnprompt`
+- [首尔夏日雨巷里的平凡一天](https://x.com/Sheldon056/status/2091396663718117706) — @Sheldon056 · `Seedance` · 来源 `learnprompt`
+- [3D 烘焙动画序列](https://x.com/HaniaAi12/status/2076979039747920309) — @HaniaAi12 · `Seedance 2.0` · 来源 `learnprompt`
+- [金光战士在水淹教堂激战双魔](https://x.com/Xaroon_x/status/2113500487328706937) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [屋顶猫咪狙击手护送流浪猫](https://x.com/HeyAirahAi/status/2112027086319923334) — HeyAirahAi · `Seedance 2.5` · 来源 `xianyu25`
+- [雨夜货柜巷中的冰火激战](https://x.com/AvelyrahnAI/status/2104427974955053532) — @AvelyrahnAI · `Seedance` · 来源 `learnprompt`
+- [般若面具武者挥笔化出墨虎游龙](https://x.com/ai_anelia/status/2117601946894995461) — @ai_anelia · `Seedance 2.5` · 来源 `learnprompt`
+- [Cinematic Anime Martial Arts Training Ground](https://x.com/TechieBySA/status/2081405410464972870) — @TechieBySA · `Seedance 2.0` · 来源 `learnprompt`
+- [血月荒村中的黑猫魔变](https://x.com/AIwithSynthia/status/2116548193840431160) — @AIwithSynthia · `Seedance 2.5` · 来源 `learnprompt`
+- [Product Commercial Study 615320](https://x.com/Just_sharon7/status/2084238339469615320) — Just_sharon7 · `Seedance 2.5` · 来源 `xianyu25`
+- [Creation on](https://x.com/Ankit_patel211/status/2086861272872828971) — Ankit_patel211 · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国女生的宁静晨间日常](https://x.com/ChillaiKalan__/status/2095812367527616536) — @ChillaiKalan__ · `Seedance` · 来源 `learnprompt`
+- [河边吃蓝果的小河狸与鳄鱼](https://x.com/Zarnab_with_Ai/status/2101851352666452327) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [出来后 2.0 就降智了](https://x.com/john87445528/status/2083760993222426625) — john87445528 · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 戴上耳机瞬间入戏的窗台少女短片](https://x.com/MayaAiCreator/status/2089326041105915906) — @MayaAiCreator · `Seedance` · 来源 `learnprompt`
+- [东京手机美食 Vlog](https://x.com/saniaspeaks_/status/2088605003112235033) — @saniaspeaks_ · `Seedance 2.5` · 来源 `learnprompt`
+- [姐姐从生气到抱着哄哭的弟弟](https://x.com/Zarnab_with_Ai/status/2119258890642833684) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [萌娃喂爸爸钞票，母女合伙讨玩具钱](https://x.com/Zarnab_with_Ai/status/2113094951684931713) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [雨夜东京面摊巷，黑衣女子击退三名男子](https://x.com/ChillaiKalan__/status/2119662957512798561) — @ChillaiKalan__ · `Seedance 2.5` · 来源 `learnprompt`
+- [黑衣剑客烈焰横扫暗影兽群](https://x.com/itsSaira_1/status/2099006619988459985) — @itsSaira_1 · `Seedance` · 来源 `learnprompt`
+- [从雨巷涟漪到极光之眼](https://x.com/Zyrellix/status/2094267571943932216) — @Zyrellix · `Seedance` · 来源 `learnprompt`
+- [街头少女变身机甲迎战巨兽](https://x.com/AvelyrahnAI/status/2090083594622435553) — @AvelyrahnAI · `Seedance` · 来源 `learnprompt`
+- [水獭伙伴的西瓜田夏日](https://x.com/Zarnab_with_Ai/status/2098952788835467439) — @Zarnab_with_Ai · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [积水路野猪追击摔倒的校服少女](https://x.com/Just_sharon7/status/2120526947415703565) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [伦敦天台金发女纵身飞行追逐](https://x.com/ZarnishNael/status/2110942224309465567) — ZarnishNael · `Seedance 2.5` · 来源 `xianyu25`
+- [Non-stop forward momentum attempt](https://x.com/sebatheepan/status/2085103425704870222) — sebatheepan · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国女孩的夏日蜜桃午后](https://x.com/ChillaiKalan__/status/2094633575547314503) — @ChillaiKalan__ · `Seedance` · 来源 `learnprompt`
+- [夕阳广场碰撞后的奢华子弹时间](https://x.com/oggii_0/status/2095410797837226221) — @oggii_0 · `Seedance` · 来源 `learnprompt`
+- [韩国女孩初次体验农场挤牛奶](https://x.com/saniaspeaks_/status/2102363821784617343) — @saniaspeaks_ · `Seedance` · 来源 `learnprompt`
+- [Sand-to-glass transformation](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-80-sand-to-glass-transformation) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [风暴苍穹中的战士与巨龙之战](https://x.com/Aiwithmaha/status/2100417339716141116) — @Aiwithmaha · `Seedance` · 来源 `learnprompt`
+- [御剑修仙者战穷奇：3D CG 仙侠特效战斗场面（Seedance 2.5）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247519871&idx=1&sn=6c800d0dfcb8afb69c418751cdfd0d3b&gc=scene-3dcg-battle) — 袋鼠帝 · `Seedance 2.5` · 来源 `learnprompt`
+- [三名蒙面劫匪洗劫美式餐厅后驾车逃离](https://x.com/aiwithaly/status/2127355892764967018) — @aiwithaly · `Seedance 2.5` · 来源 `learnprompt`
+- [首尔街头超能力少女人质营救](https://x.com/Grow_withAI/status/2110535076002119816) — Grow_withAI · `Seedance 2.5` · 来源 `xianyu25`
+- [智能手机拍摄的海滩一日游回忆](https://x.com/Goodmanprotocol/status/2079189509586260101) — @Goodmanprotocol · `Seedance 2.0` · 来源 `learnprompt`
+- [Sports Film Study 274971](https://x.com/tanabe_fragm/status/2085969116138274971) — tanabe_fragm · `Seedance 2.5` · 来源 `xianyu25`
+- [浴袍奶奶驾驶武装警用直升机逃亡](https://x.com/AIwithSynthia/status/2095804336328872106) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [她的秋日都市漫游](https://x.com/Chaemate_/status/2100103235566797039) — @Chaemate_ · `Seedance` · 来源 `learnprompt`
+- [首尔夏夜市场的DV漫步](https://x.com/Just_sharon7/status/2098373444010443011) — @Just_sharon7 · `Seedance` · 来源 `learnprompt`
+- [紫能英雄屋顶激战](https://x.com/Xaroon_x/status/2100507474792948117) — @Xaroon_x · `Seedance` · 来源 `learnprompt`
+- [健身房自拍因暗恋分心掉了哑铃](https://x.com/doctorwasif/status/2121113184706920701) — @doctorwasif · `Seedance 2.5` · 来源 `learnprompt`
+- [Rain Flooded Metro Station Hand To Hand Fight](https://x.com/lansenai/status/2083521805176988016) — lansenai · `Seedance 2.5` · 来源 `xianyu25`
+- [花园小鸡从斗气到和好](https://x.com/Zarnab_with_Ai/status/2099452153039593546) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [末日韩式天台恐怖片](https://x.com/doctorwasif/status/2090305873373810874) — @doctorwasif · `Seedance 2.0` · 来源 `learnprompt`
+- [韩国乡村夏日水枪追逐战](https://x.com/nawalsehar/status/2099725518677655596) — @nawalsehar · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 超真实 AI 动态桌面壁纸：换装互动女主一镜到底](https://x.com/cnyzgkc/status/2099029556434985065) — 木马人 · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 2.5 双 prompt 拼接三十秒叙事短片](https://x.com/YourAlphaMom/status/2089412506716721609) — @YourAlphaMom · `Seedance` · 来源 `learnprompt`
+- [Real-world action is getting easier to direct.](https://x.com/happycapyai/status/2087150512609304904) — happycapyai · `Seedance 2.5` · 来源 `xianyu25`
+- [陌生人单手托车救下女孩](https://x.com/AIwithWania/status/2102042146392129849) — @AIwithWania · `Seedance` · 来源 `learnprompt`
+- [首尔地铁反击：女子将挑衅者扔进垃圾桶](https://x.com/AIwithSynthia/status/2108760866422415701) — @AIwithSynthia · `Seedance 2.5` · 来源 `learnprompt`
+- [首尔八景电影感城市漫游](https://x.com/PrometheanAIX/status/2112218504992559506) — PrometheanAIX · `Seedance 2.5` · 来源 `xianyu25`
+- [满月下浮空神殿的双武士对决](https://x.com/Xaroon_x/status/2117623327179280408) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [日本公路巴士感染者突袭](https://x.com/auqibhabib/status/2102265619416768799) — @auqibhabib · `Seedance` · 来源 `learnprompt`
+- [双人舞从东京夕照舞室到霓虹街巷与天台](https://x.com/Chaemate_/status/2107691578605322348) — @Chaemate_ · `Seedance 2.5` · 来源 `learnprompt`
+- [首尔商场复仇黑色喜剧](https://x.com/AIwithSynthia/status/2112388486670225622) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 都市女高管临危不乱电影感短片](https://x.com/nawalsehar/status/2089583619484639598) — @nawalsehar · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 on](https://x.com/Just_sharon7/status/2087143847453237518) — Just_sharon7 · `Seedance 2.5` · 来源 `xianyu25`
+- [山寺武僧迎战四只石甲怪兽](https://x.com/CharaspowerAI/status/2086830115527250284) — @CharaspowerAI · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [沙发上相拥亲吻的萌兔](https://x.com/Zarnab_with_Ai/status/2098728793703899603) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [水晶崖上的索拉拉与烈日之剑](https://x.com/Dheepanratnam/status/2085701526920565204) — @Dheepanratnam · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Here's one of the first tests.](https://x.com/maxescu/status/2087117065874211150) — maxescu · `Seedance 2.5` · 来源 `xianyu25`
+- [健身房自拍跳绳后喝水休息](https://x.com/YourAlphaMom/status/2121715884666360217) — @YourAlphaMom · `Seedance 2.5` · 来源 `learnprompt`
+- [意大利海岸尾波滑水](https://x.com/hedo_ist/status/2083593369964433442) — hedo_ist · `Seedance 2.5` · 来源 `xianyu25`
+- [蓝围巾小水獭的飞越群山奇旅](https://x.com/Zarnab_with_Ai/status/2096921381841813588) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [卡通小动物从湿地悬崖跌落逃入海中](https://x.com/Viniai_/status/2125068089830347155) — @Viniai_ · `Seedance 2.5` · 来源 `learnprompt`
+- [女教师的一天](https://x.com/ElsaSofia__AI/status/2092569909859647951) — @ElsaSofia__AI · `Seedance/Seedance GPT Image` · 来源 `learnprompt`
+- [白衣忍者斩破烟雾天龙](https://x.com/Xaroon_x/status/2095458733136462234) — @Xaroon_x · `Seedance` · 来源 `learnprompt`
+- [紫裙女子在废墟战场挥拳御火](https://x.com/Zyrellix/status/2108498562199753052) — @Zyrellix · `Seedance 2.5` · 来源 `learnprompt`
+- [金发模特演绎树莓红唇油广告](https://x.com/itxabdullaa/status/2103084704979394875) — @itxabdullaa · `Seedance` · 来源 `learnprompt`
+- [Cyberpunk motorcycle](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-72-cyberpunk-motorcycle) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [老妇珍藏的红围巾与枫树下的初恋](https://x.com/JuliaClarky/status/2112763209836835000) — @JuliaClarky · `Seedance 2.5` · 来源 `learnprompt`
+- [女子在餐厅后厨迎战三名男子](https://x.com/Alina_with_Ai/status/2113816556140675163) — @Alina_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [韩国夜市街头美食旅行随拍](https://x.com/Ciri_ai/status/2091842148970996054) — @Ciri_ai · `Seedance` · 来源 `learnprompt`
+- [暗黑超现实镜面反射恐怖短片](https://x.com/Nexustechai1/status/2081527386508611807) — @Nexustechai1 · `Seedance 2.0` · 来源 `learnprompt`
+- [Robot Action Interaction](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_027) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [哥特教堂中的女战士化身天使斩魔](https://x.com/laviniavelle/status/2110227233294139529) — @laviniavelle · `Seedance 2.5` · 来源 `learnprompt`
+- [MiniDV 韩系女孩家居录像](https://x.com/iamahmedfaraz66/status/2109985005065982198) — iamahmedfaraz66 · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 涩谷黄金时刻近身格斗短片](https://x.com/yourPlugAI/status/2089009512854200745) — @yourPlugAI · `Seedance/Seedance GPT Image` · 来源 `learnprompt`
+- [Cinematic Travel Study 203080](https://x.com/tanabe_fragm/status/2083350000743203080) — tanabe_fragm · `Seedance 2.5` · 来源 `xianyu25`
+- [神殿中的男女剑客激战](https://x.com/liluocheng13/status/2098447487266914317) — @liluocheng13 · `Seedance` · 来源 `learnprompt`
+- [地中海悬崖上的茉莉橄榄香氛](https://x.com/Zyrellix/status/2091760321866186908) — @Zyrellix · `Seedance` · 来源 `learnprompt`
+- [2003 MiniDV 韩式懒散黄昏回家](https://x.com/AIwithkhan/status/2111819457320603690) — AIwithkhan · `Seedance 2.5` · 来源 `xianyu25`
+- [Action Film Study 822773](https://x.com/aimikoda/status/2084581854942822773) — aimikoda · `Seedance 2.5` · 来源 `xianyu25`
+- [Gameplay Study 896933](https://x.com/Strength04_X/status/2084501473480896933) — Strength04_X · `Seedance 2.5` · 来源 `xianyu25`
+- [手持感旅行 Vlog：从公寓到海滩](https://x.com/BubbleBrain/status/2083659648108990925) — @BubbleBrain · `Seedance 2.5` · 来源 `learnprompt`
+- [拳击对打 COUNTER EP2](https://x.com/Dyyaiworker/status/2113291636839231574) — Dyyaiworker · `Seedance 2.5` · 来源 `xianyu25`
+- [珠宝精品店武术动作大片](https://x.com/mimu_ai1/status/2091215411341930633) — @mimu_ai1 · `Seedance 2.0` · 来源 `learnprompt`
+- [水果饼干电商广告](https://x.com/aiwarts?gc=doc2-biscuit-ad) — 卡尔 · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 中文 prompt 角色剧情：地牢中的薰衣草](https://x.com/migrok293703/status/2089765662193316149) — @migrok293703 · `Seedance` · 来源 `learnprompt`
+- [韩国村落里少女与老人趣味追鸡](https://x.com/Lianaalane/status/2107326795750281669) — @Lianaalane · `Seedance 2.0` · 来源 `learnprompt`
+- [机甲摩托高速冲刺](https://x.com/mumaren_2/status/2083194831569121554) — mumaren_2 · `Seedance 2.5` · 来源 `xianyu25`
+- [纽约楼顶卡通追逐：扩音耳男孩与大耳鼠](https://x.com/xetgepete/status/2130356329512333669) — @xetgepete · `Seedance` · 来源 `learnprompt`
+- [黏土定格迷你能多益咖啡馆](https://x.com/MayaAiCreator/status/2091397686104588650) — @MayaAiCreator · `Seedance` · 来源 `learnprompt`
+- [动画海盗动作序列](https://x.com/itsshara_ai/status/2079565454436426187) — @itsshara_ai · `Seedance 2.0` · 来源 `learnprompt`
+- [Cinematic Street Racing Sequence for Seedance 2](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts/blob/main/README.md) · `Seedance 2.0` · 来源 `youmind`
+- [可控编辑 1 输出](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/31-prompt-comparison-1-output) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [The Umbrella Escape](https://x.com/Dheepanratnam/status/2085033492870488195) — Dheepanratnam · `Seedance 2.5` · 来源 `xianyu25`
+- [粉蓝背景一镜到底香水广告](https://x.com/FromSummerF/status/2113098355173953785) — FromSummerF · `Seedance 2.5` · 来源 `xianyu25`
+- [雨夜涩谷十字路口近身格斗](https://x.com/yourPlugAI/status/2119726983470850462) — @yourPlugAI · `Seedance 2.5` · 来源 `learnprompt`
+- [深夜地铁站以一敌三](https://x.com/nawalsehar/status/2101173902307467397) — @nawalsehar · `Seedance` · 来源 `learnprompt`
+- [追逐三明治引发桌面图标大乱](https://x.com/itxabdullaa/status/2102239560914841864) — @itxabdullaa · `Seedance` · 来源 `learnprompt`
+- [巴扎追逐电影镜头](https://x.com/ahmetmertugrul/status/2083262080627384716) — @ahmetmertugrul · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [超写实电影感短片（Aiza）](https://x.com/AizaAi12/status/2113457160697106822) — AizaAi12 · `Seedance 2.5` · 来源 `xianyu25`
+- [迟到员工潜行闯关遭监控识破](https://x.com/AIwithJessica/status/2104392249400594823) — @AIwithJessica · `Seedance` · 来源 `learnprompt`
+- [海难巨女沉睡沙滩，岛民与小狗探视](https://x.com/devgetsit/status/2132132872106414101) — @devgetsit · `Seedance 2.5` · 来源 `learnprompt`
+- [定格动画：狼群袭击序列](https://x.com/eyishazyer/status/2078437832604123625) — @eyishazyer · `Seedance 2.0` · 来源 `learnprompt`
+- [吉隆坡崩塌都市极限逃生](https://x.com/Xaroon_x/status/2097267405399396457) — @Xaroon_x · `Seedance` · 来源 `learnprompt`
+- [雨夜古寺女忍对决巨甲武士](https://x.com/aniyaintel/status/2125432882412061128) — @aniyaintel · `Seedance 2.5` · 来源 `learnprompt`
+- [雪山村庄冬日度假之旅](https://x.com/eshal__ai/status/2097564912851759244) — @eshal__ai · `Seedance` · 来源 `learnprompt`
+- [屋顶追逐动作短语](https://x.com/LANDCASTER_92/status/2081432738683314614) — @LANDCASTER_92 · `Seedance 2.0` · 来源 `learnprompt`
+- [FPV-to-POV action sequence](https://x.com/AI_ArtSeller/status/2087138541025280439) — AI_ArtSeller · `Seedance 2.5` · 来源 `xianyu25`
+- [青衣女侠雨中竹林迎战黑衣刺客](https://x.com/Zoyavelle/status/2110235870473461970) — @Zoyavelle · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 2.5 男友视角手机实拍感情侣短片](https://x.com/liyue_ai/status/2088956829590266002) — @liyue_ai · `Seedance` · 来源 `learnprompt`
+- [酒馆半兽人与游侠肉搏](https://x.com/craftian_keskin/status/2112196573262237725) — craftian_keskin · `Seedance 2.5` · 来源 `xianyu25`
+- [Chaotic Market Chase with Ostrich](https://x.com/mrdejie/status/2098242830661792189) — mrdejie · `Seedance 2.5` · 来源 `xianyu25`
+- [地铁站柱前近身格斗](https://x.com/laviniavelle/status/2093162800747282739) — @laviniavelle · `Seedance` · 来源 `learnprompt`
+- [街头偶遇最爱歌曲的瞬间](https://x.com/AIwithZeeshi/status/2095374122674991259) — @AIwithZeeshi · `Seedance` · 来源 `learnprompt`
+- [雨天旧书店因一本书邂逅相恋](https://x.com/mimu_ai1/status/2120014240212008995) — @mimu_ai1 · `Seedance 2.5` · 来源 `learnprompt`
+- [30s 10-Shot Martial Arts Stress Test (Taekwondo vs Pencak Silat)](https://x.com/junwatu/status/2133359017414074541) — @junwatu · `Seedance 2.6` · 来源 `hf`
+- [红袍法师定格风暴并倒转森林](https://x.com/minuitIA/status/2092285935056568787) — @minuitIA · `Seedance/Seedance GPT Image/Seedance Midjourney` · 来源 `learnprompt`
+- [火焰长矛英雄决战石巨像](https://x.com/Xaroon_x/status/2100595334833422793) — @Xaroon_x · `Seedance` · 来源 `learnprompt`
+- [Time Freeze Comedy Action Scene](https://x.com/bmx_ai13/status/2092370860082680234) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [怀表里的微缩城市随时间演化](https://x.com/itxabdullaa/status/2125206906918838398) — @itxabdullaa · `Seedance 2.5` · 来源 `learnprompt`
+- [黑发女子在战火都市中持枪逃生](https://x.com/Aiwithmaha/status/2112389039341113538) — @Aiwithmaha · `Seedance 2.0` · 来源 `learnprompt`
+- [夕阳花园中身穿粉色礼裙的女子漫步起舞](https://x.com/AIwithWania/status/2117112373878395194) — @AIwithWania · `Seedance 2.5` · 来源 `learnprompt`
+- [日本综艺泡沫滚筒](https://x.com/NexlowX/status/2083281796351881692) — NexlowX · `Seedance 2.5` · 来源 `xianyu25`
+- [阿尔卑斯山过山车](https://x.com/PromptSin/status/2083274044603007392) — @PromptSin · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Seedance 2.5 动画能力实测短片](https://x.com/im_shahid7/status/2089582697815683568) — @im_shahid7 · `Seedance` · 来源 `learnprompt`
+- [整理厨房时找回旧耳机](https://x.com/Just_sharon7/status/2098681428280279512) — @Just_sharon7 · `Seedance` · 来源 `learnprompt`
+- [暴雨古寺中敞怀西装青年凌空侧踢持刃](https://x.com/AyeshaEvie/status/2125965504036982938) — @AyeshaEvie · `Seedance 2.5` · 来源 `learnprompt`
+- [修女化身天使，在废墟教堂中斩灭群魔](https://x.com/itsSaira_1/status/2108765927194198397) — @itsSaira_1 · `Seedance 2.5` · 来源 `learnprompt`
+- [丧尸列车爆发](https://x.com/doctorwasif/status/2094285140247896553) — @doctorwasif · `Seedance 2.5` · 来源 `learnprompt`
+- [末日公路女骑士逃离外星战舰](https://x.com/itsSaira_1/status/2104789066562547945) — @itsSaira_1 · `Seedance/Seedance Midjourney` · 来源 `learnprompt`
+- [军营帐篷里的宝宝医生给士兵听诊](https://x.com/aiwithaayat/status/2113854017420108258) — @aiwithaayat · `Seedance 2.5` · 来源 `learnprompt`
+- [Dark Fantasy Energy Clash Sequence](https://x.com/louis_vuis/status/2088433834023116931) — louis_vuis · `Seedance 2.5` · 来源 `xianyu25`
+- [小猫骑士驾驶巨型机甲迎战巨龙](https://x.com/ayzalnooor24521/status/2108045351143997517) — @ayzalnooor24521 · `Seedance 2.0` · 来源 `learnprompt`
+- [韩式父女办公室醒觉拥抱](https://x.com/Nexustechai1/status/2113096314234015984) — Nexustechai1 · `Seedance 2.5` · 来源 `xianyu25`
+- [东京霓虹夜街的橙球一镜追逐](https://x.com/AIwithkhan/status/2124859693214662830) — @AIwithkhan · `Seedance 2.5` · 来源 `learnprompt`
+- [深夜洗衣店粉发少女放倒三名混混](https://x.com/Just_sharon7/status/2125641745387970762) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [红衣剑客夜战古村](https://x.com/Aiwithmaha/status/2105162931847807476) — @Aiwithmaha · `Seedance` · 来源 `learnprompt`
+- [Longer Takes & Video Extension Test on Seedance 2.6](https://x.com/darshal_/status/2133412998375194988) — @darshal_ · `Seedance 2.6` · 来源 `hf`
+- [Seedance 2.5 真实骑行 Vlog:运动相机+前摄+跟拍混剪 30 秒](https://x.com/johnAGI168/status/2086014766846275817) — @johnAGI168 · `Seedance 2.5` · 来源 `learnprompt`
+- [突破叙事边界-更多参考输入-输出-2](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/20-reference-generation-multimodal-tab2-group2-output) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [蓝发少女持枪挥刀激战双匕首对手](https://x.com/AvelyrahnAI/status/2093540453261946900) — @AvelyrahnAI · `Seedance` · 来源 `learnprompt`
+- [夺宝奇兵之--香水大盗](https://x.com/john87445528/status/2086993311395443011) — john87445528 · `Seedance 2.5` · 来源 `xianyu25`
+- [一句话提示词写实怪兽都市破坏测试](https://x.com/xiaolin4321/status/2133772412793852271) — @xiaolin4321 · `Seedance 2.6` · 来源 `hf`
+- [黑白衣女侠破庙激战剑客](https://x.com/aiwithaly/status/2112055308701053088) — @aiwithaly · `Seedance 2.5` · 来源 `learnprompt`
+- [She herds clouds](https://x.com/Dheepanratnam/status/2084145160875651566) — Dheepanratnam · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 生成 30 秒情侣卧室 POV：男友不会哄人只会捏脸（需自备参考图）](https://x.com/QtImVCr6WK56152/status/2106252278940541142) — QtImVCr6WK56152 · `Seedance 2.5` · 来源 `xianyu25`
+- [金港码头龙纹武士赤手击退忍者](https://x.com/Xaroon_x/status/2119799140611915919) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 2.5：【全局视觉、物理光效与合规总控】](https://x.com/iamzvai/status/2126141464404971857) — @iamzvai · `Seedance 2.5/Seedance Midjourney` · 来源 `learnprompt`
+- [校园少女觉醒超能力反击霸凌者](https://x.com/Zyrellix/status/2094749308587540483) — @Zyrellix · `Seedance` · 来源 `learnprompt`
+- [亚马逊战士动物变形](https://x.com/raza8542121/status/2083129360672776304) — @raza8542121 · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [日本大型综艺水上闯关特别节目（Japanese TV Game Sh](https://x.com/johnAGI168/status/2085990609777471651) — johnAGI168 · `Seedance 2.5` · 来源 `xianyu25`
+- [战术一镜到底动作演示](https://x.com/FaithAifilm/status/2083205928602812560) — FaithAifilm · `Seedance 2.5` · 来源 `xianyu25`
+- [转学生在高中走廊制服三名霸凌者](https://x.com/aiwithleo1/status/2129946534368223536) — @aiwithleo1 · `Seedance 2.5` · 来源 `learnprompt`
+- [7.1. Surrealism and Megalophobia Style](https://x.com/johnAGI168/status/2020727853281628276?s=20) — johnAGI168 · `Seedance 2.0` · 来源 `zerolu`
+- [西装仍在聆听](https://x.com/bmx_ai13/status/2083124798461489228) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [橄榄夹克旅人漫步纽约地标](https://x.com/Xaroon_x/status/2122266663987155105) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [钟表匠用神秘时钟冻结深夜工坊](https://x.com/AIwithZeeshi/status/2108412888415400315) — @AIwithZeeshi · `Seedance 2.5` · 来源 `learnprompt`
+- [Japanese Game Show Water Challenge](https://x.com/AI__TSUBAKI/status/2087661445286937007) — AI__TSUBAKI · `Seedance 2.5` · 来源 `xianyu25`
+- [首尔老街巷夏日跑腿 Vlog](https://x.com/mehvishs25/status/2112381190393209205) — mehvishs25 · `Seedance 2.5` · 来源 `xianyu25`
+- [黑衣女子静立于同步人群中央](https://x.com/AIwithkhan/status/2099707375943066094) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [特洛伊战争自拍 Vlog](https://x.com/bmx_ai13/status/2083206301585203218) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [粉彩梦境里的荒诞日常](https://x.com/Zarnab_with_Ai/status/2102717890533482906) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [One-Shot Journey Through Time](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25cap_004) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [都市公寓里的近身格斗](https://x.com/Noor_ul_ain43/status/2101963091647033700) — @Noor_ul_ain43 · `Seedance` · 来源 `learnprompt`
+- [她醒来就要统治世界](https://x.com/AIwithSynthia/status/2113469700541911254) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [粉发少女坠落后金瞳觉醒](https://x.com/Aiwithmaha/status/2102572922674225517) — @Aiwithmaha · `Seedance` · 来源 `learnprompt`
+- [一夜八人围攻：女英雄拆楼级动作](https://x.com/KrishnaBio1/status/2112719769971638646) — KrishnaBio1 · `Seedance 2.5` · 来源 `xianyu25`
+- [瞬影 PHANTOM VELOCITY 角色表与运镜](https://x.com/ai_lifehack55/status/2110938449725239533) — ai_lifehack55 · `Seedance 2.5` · 来源 `xianyu25`
+- [夜间演唱会丧尸暴发，吉他手护队友脱险](https://x.com/auqibhabib/status/2108459477649543194) — @auqibhabib · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 2.5 七镜头手持手机 vlog 蒙太奇](https://x.com/doctorwasif/status/2089214508233638187) — @doctorwasif · `Seedance` · 来源 `learnprompt`
+- [多元宇宙维度传送门坠落](https://x.com/NababUddin2/status/2079428121133240602) — @NababUddin2 · `Seedance 2.0` · 来源 `learnprompt`
+- [突破叙事边界-秒级画面掌控-输出-2](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/28-reference-generation-multimodal-tab3-group2-output) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [手持摄像机里的遛狗日常](https://x.com/maxxmalist/status/2085422370362110168) — @maxxmalist · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [午夜游乐场：女学生逃离小丑与人偶](https://x.com/zachkry_/status/2120052525374308840) — @zachkry_ · `Seedance 2.5` · 来源 `learnprompt`
+- [烟雾巨兽 vs 浪人武士高山史诗对决](https://x.com/techhalla/status/2112690449022410785) — techhalla · `Seedance 2.5` · 来源 `xianyu25`
+- [雨夜首尔窄巷男子徒手击退三名劫匪](https://x.com/Hope_Ai01/status/2122330543719366996) — @Hope_Ai01 · `Seedance 2.5` · 来源 `learnprompt`
+- [时尚妈妈与萌娃客厅 3D 喜剧](https://x.com/AizaAi12/status/2112369181815685380) — AizaAi12 · `Seedance 2.5` · 来源 `xianyu25`
+- [大力水手 vs 憨豆先生热酱对决](https://x.com/TechieBySA/status/2109966668474519799) — TechieBySA · `Seedance 2.5` · 来源 `xianyu25`
+- [女子在列车内抱紧幼犬，窗外丧尸围城](https://x.com/john_my07/status/2110365712560902198) — @john_my07 · `Seedance 2.5` · 来源 `learnprompt`
+- [30s Native 4K Falcon & Fight Choreography (7 Midjourney Refs)](https://x.com/_cyberkittyy/status/2133288175254622226) — @_cyberkittyy · `Seedance 2.6` · 来源 `hf`
+- [Same Prompt. Same Fight Scene. Seedance 2.5 Vs](https://x.com/Hutaomizu/status/2087308018291781881) — murufi_si · `Seedance 2.5` · 来源 `xianyu25`
+- [粉蓝发女选手地下车库紫能制服壮汉](https://x.com/ZentrixHQ/status/2123008129013080311) — @ZentrixHQ · `Seedance 2.5` · 来源 `learnprompt`
+- [武士挥刀撕裂空间](https://x.com/Xaroon_x/status/2096602048556900579) — @Xaroon_x · `Seedance` · 来源 `learnprompt`
+- [汉江骑行女追回奶奶手提包](https://x.com/doctorwasif/status/2118221865273659429) — @doctorwasif · `Seedance 2.5` · 来源 `learnprompt`
+- [迷你厨娘的巨型爆米花大作战](https://x.com/AIwithSynthia/status/2105619247393321169) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [冰湖女刺客迎战王室法师](https://x.com/AIwithNatalia/status/2116887713563787586) — @AIwithNatalia · `Seedance 2.5` · 来源 `learnprompt`
+- [第一视角重温2000年孩子的一天](https://x.com/Diplomeme/status/2112745556644946344) — @Diplomeme · `Seedance 2.5` · 来源 `learnprompt`
+- [末班地铁觉醒：女子武道反击](https://x.com/QAiStudio/status/2109981876832362770) — QAiStudio · `Seedance 2.5` · 来源 `xianyu25`
+- [现代男子闯入中世纪加冕礼整理现场](https://x.com/Caden_Flux/status/2109652904864829898) — @Caden_Flux · `Seedance 2.5` · 来源 `learnprompt`
+- [黑板火柴人空手道对决](https://x.com/mrdejie/status/2079463899305476233) — @mrdejie · `Seedance 2.0` · 来源 `learnprompt`
+- [霓虹夜市女子一掌击退异星巨虫](https://x.com/Viniai_/status/2101202565321101780) — @Viniai_ · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [首尔机场无礼乘客遭业力反噬](https://x.com/AIwithkhan/status/2109995009948910050) — AIwithkhan · `Seedance 2.5` · 来源 `xianyu25`
+- [日式高中食堂餐盘飞踢反击](https://x.com/mehwishkiran07/status/2112363267121451410) — mehwishkiran07 · `Seedance 2.5` · 来源 `xianyu25`
+- [复古 16mm 健身有氧 Vlog](https://x.com/saniaspeaks_/status/2080999754859991152) — @saniaspeaks_ · `Seedance 2.0` · 来源 `learnprompt`
+- [迷你涂鸦女孩的桌面滑板之旅](https://x.com/harboriis/status/2104106520808157221) — @harboriis · `Seedance` · 来源 `learnprompt`
+- [电影感抹茶茶道](https://x.com/itsphotogptai/status/2089672910520910279) — @itsphotogptai · `Seedance 2.5` · 来源 `learnprompt`
+- [Cinematic Story Study 866658](https://x.com/bmx_ai13/status/2083769258236866658) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [宝宝模仿妈妈晨间瑜伽，最后温暖相拥](https://x.com/Zarnab_with_Ai/status/2106347953711661482) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [废墟楼顶巨猿温柔抱起红衣女孩](https://x.com/Aiwithmaha/status/2119275576846594139) — @Aiwithmaha · `Seedance 2.5` · 来源 `learnprompt`
+- [Motorcyclist vs. Giant Octopus on Bridge](https://x.com/HarrysKomi/status/2089899950134153457) — HarrysKomi · `Seedance 2.5` · 来源 `xianyu25`
+- [加州落日海滨香水广告](https://x.com/ShamiWeb3/status/2093133619883913232) — @ShamiWeb3 · `Seedance/Seedance Kling/Seedance Runway` · 来源 `learnprompt`
+- [Seedance 2.5 十二秒连续换装的穿搭博主短片](https://x.com/johnAGI168/status/2089251003514102060) — @johnAGI168 · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 机场僵尸逃生 20s](https://x.com/ElsaSofia__AI/status/2119023237220942281) — @ElsaSofia__AI · `Seedance 2.5` · 来源 `learnprompt`
+- [Created in](https://x.com/MadMax_Series/status/2087187209170423842) — MadMax_Series · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国乡村母子夏日晚骑](https://x.com/ayzalnooor24521/status/2100817795214954593) — @ayzalnooor24521 · `Seedance` · 来源 `learnprompt`
+- [超能力女学生街头抵挡导弹击毁直升机](https://x.com/AvelyrahnAI/status/2106235620771451322) — @AvelyrahnAI · `Seedance 2.5` · 来源 `learnprompt`
+- [静电觉醒少女的体育馆反击](https://x.com/doctorwasif/status/2091388398153994395) — @doctorwasif · `Seedance` · 来源 `learnprompt`
+- [Seedance 原生 UGC 竖屏手机跟拍短片](https://x.com/mightyking/status/2089299068514148655) — @mightyking · `Seedance` · 来源 `learnprompt`
+- [红牛洒满公路后车流集体起飞](https://x.com/azed_ai/status/2100947530431520915) — @azed_ai · `Seedance/Seedance Runway` · 来源 `learnprompt`
+- [Seedance 2.5 同人对打：Sharon 大战 Sharon](https://x.com/Just_sharon7/status/2088878042034868640) — @Just_sharon7 · `Seedance` · 来源 `learnprompt`
+- [金发少女在高中走廊释放超能力](https://x.com/AiwithElisia/status/2092119695201837059) — @AiwithElisia · `Seedance` · 来源 `learnprompt`
+- [红瞳女术士巨石摧毁城堡](https://x.com/laviniavelle/status/2094262382478737792) — @laviniavelle · `Seedance` · 来源 `learnprompt`
+- [涩谷路口持刀武士激战暗影魔物](https://x.com/Xaroon_x/status/2125536475467120854) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [末日龙背跃斩巨甲战士](https://x.com/Zyrellix/status/2092828997662978051) — @Zyrellix · `Seedance` · 来源 `learnprompt`
+- [曼哈顿画廊钻石窃案背后的名画追索](https://x.com/ai_anelia/status/2115867108722835593) — @ai_anelia · `Seedance 2.5` · 来源 `learnprompt`
+- [15 秒迷幻恐怖音乐视频：脑浆融化](https://x.com/tokyo_Valentine/status/2112737005155295509) — tokyo_Valentine · `Seedance 2.5` · 来源 `xianyu25`
+- [微缩女子的便利店跑酷冒险](https://x.com/AIwithkhan/status/2106397932304191969) — @AIwithkhan · `Seedance 2.5` · 来源 `learnprompt`
+- [小公寓里的失控舞蹈练习](https://x.com/Ciri_ai/status/2095026480552271884) — @Ciri_ai · `Seedance` · 来源 `learnprompt`
+- [Tokyo Fisheye Streetwear Fashion Film](https://x.com/bmx_ai13/status/2083814808319562052) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [Multi-Shot Continuity Upgrade: Seedance 2.6 vs 2.5](https://x.com/Yoda4ever/status/2133284627251171719) — @Yoda4ever · `Seedance 2.6` · 来源 `hf`
+- [小女孩投篮未中后抱球睡着](https://x.com/Zarnab_with_Ai/status/2120839139713286294) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [金辉森林中情侣以蓝能剑击败喷火巨狼](https://x.com/Aiwithmaha/status/2119718595009884337) — @Aiwithmaha · `Seedance 2.5` · 来源 `learnprompt`
+- [古罗马角斗士在竞技场逆转获胜](https://x.com/Xaroon_x/status/2108921521142141421) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [韩国女孩的夏日农场体验](https://x.com/saniaspeaks_/status/2098742251472261330) — @saniaspeaks_ · `Seedance` · 来源 `learnprompt`
+- [Music Video Study 140421](https://x.com/AIwithSynthia/status/2085212548002140421) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [黄昏郊区街头的感染突袭与邻里反击](https://x.com/auqibhabib/status/2107346452494381298) — @auqibhabib · `Seedance 2.5` · 来源 `learnprompt`
+- [霓虹复古沙龙的彩虹染发蜕变](https://x.com/AIwithJessica/status/2093127123687108856) — @AIwithJessica · `Seedance` · 来源 `learnprompt`
+- [红卷发高髻瞬间散开](https://x.com/soulful__ai/status/2100050884835332169) — @soulful__ai · `Seedance` · 来源 `learnprompt`
+- [金发女战士战场](https://x.com/CharaspowerAI/status/2083251609115468147) — @CharaspowerAI · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [2002 高考后的夏天：30 秒手持 MiniDV 怀旧家庭录像（5 段时间戳分镜 + 中文原生对白）](https://github.com/BeatAPI/awesome-seedance-2-6-prompts/blob/main/data/cases.json) — @BubbleBrain · `Seedance 2.6` · 来源 `beatapi`
+- [日高教室金发少女动作喜剧](https://x.com/AizaAi12/status/2113111674446393381) — AizaAi12 · `Seedance 2.5` · 来源 `xianyu25`
+- [日本高中教室钥匙任务](https://x.com/Strength04_X/status/2099715492630122925) — @Strength04_X · `Seedance` · 来源 `learnprompt`
+- [银发双刀女剑士突袭日式城堡](https://x.com/Chaemate_/status/2105958420088328486) — @Chaemate_ · `Seedance 2.5` · 来源 `learnprompt`
+- [都市警车追逐与爆炸逃亡](https://x.com/Aria_Nawi/status/2098461817555374451) — @Aria_Nawi · `Seedance` · 来源 `learnprompt`
+- [Generated with Seedance 2.5](https://x.com/migrok293703/status/2086921252329971961) — migrok293703 · `Seedance 2.5` · 来源 `xianyu25`
+- [Made with seedance 2.5](https://x.com/Ciri_ai/status/2088527190417891661) — Ciri_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [穿越五重奇境的神秘之门](https://x.com/IsabelWhite24/status/2096638350174101539) — @IsabelWhite24 · `Seedance` · 来源 `learnprompt`
+- [高端饮料 UGC 商业广告](https://x.com/AIwithkhan/status/2076893397256695952) — @AIwithkhan · `Seedance 2.0` · 来源 `learnprompt`
+- [大学夜场少女烈焰觉醒决战](https://x.com/ShamiWeb3/status/2093476169396183428) — @ShamiWeb3 · `Seedance` · 来源 `learnprompt`
+- [5.1. Figure 1 vs Figure 2 Martial Arts Tournament](https://x.com/Lucy_love_AI/status/2021037206585192749?s=20) — Lucy_love_AI · `Seedance 2.0` · 来源 `zerolu`
+- [追车结束时的街头新闻直播](https://x.com/Strength04_X/status/2086040562583720086) — @Strength04_X · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [超写实韩国河畔纪录片提示词](https://x.com/iamrealsnow/status/2080938085081403765) — @iamrealsnow · `Seedance 2.0` · 来源 `learnprompt`
+- [夜间体育馆水系激战](https://x.com/pyona_ai/status/2091862645720879213) — @pyona_ai · `Seedance` · 来源 `learnprompt`
+- [战斗机突袭战列舰](https://x.com/Artedeingenio/status/2083573043322814869) — Artedeingenio · `Seedance 2.5` · 来源 `xianyu25`
+- [四镜头天台动漫对打](https://x.com/MrAnimer_X/status/2113474515674309035) — MrAnimer_X · `Seedance 2.5` · 来源 `xianyu25`
+- [Here, I Wanted To Test Seedance 2.5 With](https://x.com/SYDxStudio/status/2086635661038068086) — SYDxStudio · `Seedance 2.5` · 来源 `xianyu25`
+- [Gorilla Rock Climbing Motion Transfer](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [Made with Seedance 2.5](https://x.com/ou_zhen599/status/2087185874249490561) — ou_zhen599 · `Seedance 2.5` · 来源 `xianyu25`
+- [粉发女生食堂后空翻稳接餐盘](https://x.com/Just_sharon7/status/2100836177821483349) — @Just_sharon7 · `Seedance` · 来源 `learnprompt`
+- [女子逃离废弃酒店十三层怪物追杀](https://x.com/AIwithkhan/status/2113993237119844684) — @AIwithkhan · `Seedance 2.5` · 来源 `learnprompt`
+- [误抢包裹却完成配送的荒诞追逐](https://x.com/AIwithSynthia/status/2098615400141619289) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [无面骑手公路追逐](https://x.com/rafalors/status/2083119527848751220) — rafalors · `Seedance 2.5` · 来源 `xianyu25`
+- [女跆拳道高手激战仓库群敌](https://x.com/laviniavelle/status/2095029809264926872) — @laviniavelle · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 涩谷街头K-pop舞蹈同步字幕](https://x.com/Just_sharon7/status/2086067758970851614) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [冲绳战场军医冒火救援伤兵](https://x.com/Diplomeme/status/2100458083831234699) — @Diplomeme · `Seedance` · 来源 `learnprompt`
+- [Gecko Escape Plan: Audio Reference](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25cap_002) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [蓝夹克双辫女剑士破框而出](https://x.com/aimikoda/status/2106044483863191748) — @aimikoda · `Seedance 2.5` · 来源 `learnprompt`
+- [冰原女骑士与盔甲小猫战冰龙](https://x.com/AiWithIqra/status/2112365674836406756) — AiWithIqra · `Seedance 2.5` · 来源 `xianyu25`
+- [Product Commercial Study 256505](https://x.com/bmx_ai13/status/2086373669585256505) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [偶像女孩的高强度间歇训练日志](https://x.com/doctorwasif/status/2093191801763233991) — @doctorwasif · `Seedance` · 来源 `learnprompt`
+- [韩国女学生食堂送餐引围观](https://x.com/Zoyavelle/status/2100810895052165195) — @Zoyavelle · `Seedance` · 来源 `learnprompt`
+- [週刊アニメ＆MVプロンプト Vol.33](https://x.com/haruuraeadss/status/2086411587192303988) — haruuraeadss · `Seedance 2.5` · 来源 `xianyu25`
+- [跑车、摩托、坦克与战机变身机甲](https://x.com/laviniavelle/status/2108404878590857384) — @laviniavelle · `Seedance 2.5` · 来源 `learnprompt`
+- [The tricky part was forcing alien hands on the dap and keeping the 'ElevenLabs' spelling stable.](https://x.com/alecwilcock/status/2086560838198956391) — alecwilcock · `Seedance 2.5` · 来源 `xianyu25`
+- [暮色集装箱港口的巨龙追逐](https://x.com/Aiwithmaha/status/2108380075796418791) — @Aiwithmaha · `Seedance 2.0` · 来源 `learnprompt`
+- [机场里她发现男友瞒着离境](https://x.com/aniyaintel/status/2131685642929356895) — @aniyaintel · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 didn't blink..](https://x.com/abxxai/status/2086100882748559715) — abxxai · `Seedance 2.5` · 来源 `xianyu25`
+- [潘多拉之盒实为陶罐盖不揭开](https://x.com/alessia_orbit/status/2110717333220343975) — alessia_orbit · `Seedance 2.5` · 来源 `xianyu25`
+- [复古工业酒馆里的近身格斗](https://x.com/Xaroon_x/status/2120098901697167519) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [日本运营商家庭广告](https://x.com/tanabe_fragm/status/2083157170971955240) — tanabe_fragm · `Seedance 2.5` · 来源 `xianyu25`
+- [摩托车疾驰山间公路](https://x.com/Just_sharon7/status/2091546827212636576) — @Just_sharon7 · `Seedance/Seedance GPT Image` · 来源 `learnprompt`
+- [电影级武侠古殿金色能量战斗之舞](https://x.com/Inshrah_ali_/status/2082761095538790899) — @Inshrah_ali_ · `Seedance 2.0` · 来源 `learnprompt`
+- [女忍者召唤黑龙迎战古寺恶魔](https://x.com/AiWithHani/status/2114920377491374508) — @AiWithHani · `Seedance 2.5` · 来源 `learnprompt`
+- [突破叙事边界-30s连贯直出-输出-2](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/14-reference-generation-multimodal-tab1-group2-output) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [韩系情侣的街头约会日记](https://x.com/AIwithkhan/status/2094997895187673489) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [韩国女孩首次火车旅行自拍日志](https://x.com/saniaspeaks_/status/2094635608849166589) — @saniaspeaks_ · `Seedance` · 来源 `learnprompt`
+- [美术教室粉色颜料泼洒的校园闹剧](https://x.com/ElsaSofia__AI/status/2121784335347171622) — @ElsaSofia__AI · `Seedance 2.5` · 来源 `learnprompt`
+- [日式教室红发男生遭银发少女飞踢](https://x.com/Adnan_Ai2/status/2111997000631886087) — Adnan_Ai2 · `Seedance 2.5` · 来源 `xianyu25`
+- [昏暗公厕里的双感染者追袭](https://x.com/AIwithSynthia/status/2103091393145282775) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [Seedance 三十秒 3D 动画喜剧：妈妈断了 WiFi 之后](https://x.com/JuliaClarky/status/2089592644725043368) — @JuliaClarky · `Seedance` · 来源 `learnprompt`
+- [乡村厨房蒜香炒青菜的制作过程](https://x.com/aynellex/status/2105869869216342141) — @aynellex · `Seedance 2.5` · 来源 `learnprompt`
+- [The Newest Episode Of Higgsfield’S K-Pop Action Series](https://x.com/manushak17/status/2087314145939202249) — manushak17 · `Seedance 2.5` · 来源 `xianyu25`
+- [定格人群中的神秘微笑](https://x.com/AIwithSynthia/status/2100414408069669001) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [《惊喜探访》浪漫短片](https://x.com/Caden_Flux/status/2079874069869289682) — @Caden_Flux · `Seedance 2.0` · 来源 `learnprompt`
+- [人群同时转身凝视黑衣女子](https://x.com/AIwithSynthia/status/2100067816162636164) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.0 可乐商业广告视频](https://x.com/johnAGI168/status/2079547623917195490) — @johnAGI168 · `Seedance 2.0` · 来源 `learnprompt`
+- [巨型粉泡泡穿行纽约街头与商场](https://x.com/AIwithSynthia/status/2125224171328479697) — @AIwithSynthia · `Seedance 2.5` · 来源 `learnprompt`
+- [大力水手闯入 UFC 八角笼大战](https://x.com/TechieBySA/status/2111837160315990044) — TechieBySA · `Seedance 2.5` · 来源 `xianyu25`
+- [1987 复古科幻讽刺电视广告：电子展厅镀铬机械推销员一镜到底口型实测（Seedance 2.6 Flash）](https://github.com/BeatAPI/awesome-seedance-2-6-prompts/blob/main/data/cases.json) — @BrentLynch · `Seedance 2.6 Flash` · 来源 `beatapi`
+- [神秘能量席卷高中走廊](https://x.com/itsSaira_1/status/2098646751205019978) — @itsSaira_1 · `Seedance` · 来源 `learnprompt`
+- [霓虹海岸城市枪战追车直播](https://x.com/QAiStudio/status/2099363620325048805) — @QAiStudio · `Seedance` · 来源 `learnprompt`
+- [雨夜赛博天台银焰与晶刃对决](https://x.com/whizz_xD/status/2124775736351367301) — @whizz_xD · `Seedance 2.5` · 来源 `learnprompt`
+- [严肃的萌娃医生与紧张的成年病人](https://x.com/Zarnab_with_Ai/status/2113820262743646446) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [偶像女孩的周末健身复盘](https://x.com/doctorwasif/status/2104187027935973745) — @doctorwasif · `Seedance` · 来源 `learnprompt`
+- [日本女教师高中丧尸爆发求生](https://x.com/AIwithSynthia/status/2112749553644712340) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [赛博朋克赛博之刃战斗](https://x.com/luxaios/status/2080628740955218120) — @luxaios · `Seedance 2.0` · 来源 `learnprompt`
+- [商场女子变身雷电战士迎战丧尸](https://x.com/aiwithaayat/status/2117468811712700511) — @aiwithaayat · `Seedance 2.5` · 来源 `learnprompt`
+- [手工玩偶拳手围攻](https://x.com/byarlooo/status/2083551727970594949) — byarlooo · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国女孩与好友欢乐聚会的一天](https://x.com/saniaspeaks_/status/2095106155978596773) — @saniaspeaks_ · `Seedance` · 来源 `learnprompt`
+- [Mixed-Media Animation Short: The Moth Rider 'Bye Kevin'](https://x.com/CaptainHaHaa/status/2133917974604234901) — @CaptainHaHaa · `Seedance 2.6` · 来源 `hf`
+- [Hollywood Needed A Crew For This. Your Agent](https://x.com/AIsaOneHQ/status/2085911580273696933) — AIsaOneHQ · `Seedance 2.5` · 来源 `xianyu25`
+- [Erling Haaland 黏土动画园艺](https://x.com/noorwithwifi/status/2079818537137475762) — @noorwithwifi · `Seedance 2.0` · 来源 `learnprompt`
+- [Seedance 2.5 can handle quick cinematic shots very well](https://x.com/AIwithkhan/status/2088506532434743745) — AIwithkhan · `Seedance 2.5` · 来源 `xianyu25`
+- [现代舞室音乐视频](https://x.com/PixelAigc/status/2078846287500439682) — @PixelAigc · `Seedance 2.0` · 来源 `learnprompt`
+- [Cinematic Story Study 501840](https://x.com/aimikoda/status/2086042871392501840) — aimikoda · `Seedance 2.5` · 来源 `xianyu25`
+- [暴雪中守护幼龙的金色猫咪骑士](https://x.com/itxabdullaa/status/2110942575523922012) — @itxabdullaa · `Seedance 2.5` · 来源 `learnprompt`
+- [功夫大战长镜头](https://x.com/ABCkenji/status/2083200851456495864) — ABCkenji · `Seedance 2.5` · 来源 `xianyu25`
+- [夕阳废墟中的水火女战士对决](https://x.com/Aiwithmaha/status/2104754431434887271) — @Aiwithmaha · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 悬崖翼装跳伞环海一镜到底](https://x.com/mrdejie/status/2085996752809927146) — @mrdejie · `Seedance 2.5` · 来源 `learnprompt`
+- [孕妇试穿浅蓝孕妇装并与丈夫相拥](https://x.com/Zarnab_with_Ai/status/2123018092427292995) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [韩国女歌手跨场景舞台说唱](https://x.com/AIwithSynthia/status/2104412786570981576) — @AIwithSynthia · `Seedance/Seedance Runway` · 来源 `learnprompt`
+- [纸飞机飞越老城四季](https://x.com/liyue_ai/status/2092147008895426977) — @liyue_ai · `Seedance` · 来源 `learnprompt`
+- [灯下长街的剑杖对决](https://x.com/Langby2/status/2086494563347398669) — @Langby2 · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Kolejny test seedance 2.5 , wesołe miasteczko rok 1410 Polska.](https://x.com/_STARPAR/status/2087120630713893338) — _STARPAR · `Seedance 2.5` · 来源 `xianyu25`
+- [2️⃣ Generated the video with Seedance 2.5, which is available with exclusive first access on Lovart.](https://x.com/ZabihullahAtal/status/2085671707738821090) — ZabihullahAtal · `Seedance 2.5` · 来源 `xianyu25`
+- [浣熊 Riko 3D 动画喜剧短片](https://x.com/HeyAbhishek/status/2110718876459979208) — HeyAbhishek · `Seedance 2.5` · 来源 `xianyu25`
+- [孟买送餐员的四视图设定](https://x.com/Dheepanratnam/status/2087207404463141060) — @Dheepanratnam · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [女外科医生的医院急救任务](https://x.com/saniaspeaks_/status/2100429151719075851) — @saniaspeaks_ · `Seedance` · 来源 `learnprompt`
+- [水晶重构都市中的魔法少女](https://x.com/Iancu_ai/status/2098420840073236536) — @Iancu_ai · `Seedance/Seedance GPT Image` · 来源 `learnprompt`
+- [电梯坠入零层：红衣女孩与微笑分身](https://x.com/ch_h234/status/2118714265792291152) — @ch_h234 · `Seedance 2.5` · 来源 `learnprompt`
+- [电影院粉发女生爆米花闹剧](https://x.com/ItsDrShabbir/status/2112367729697259593) — ItsDrShabbir · `Seedance 2.5` · 来源 `xianyu25`
+- [白龙突袭营地](https://x.com/PJaccetturo/status/2083096450121241035) — PJaccetturo · `Seedance 2.5` · 来源 `xianyu25`
+- [首尔地铁暗夜追逐黑色喜剧](https://x.com/AiwithLariab/status/2110575089184067910) — AiwithLariab · `Seedance 2.5` · 来源 `xianyu25`
+- [赤焰枪手突袭战场](https://x.com/itxsarmadd/status/2104536535370457576) — @itxsarmadd · `Seedance` · 来源 `learnprompt`
+- [Seedance 电影级分手表演提示词](https://x.com/liyue_ai/status/2090378405288300626) — @liyue_ai · `Seedance 2.5` · 来源 `learnprompt`
+- [Hollywood Creature Transformation Short Film](https://x.com/auqibhabib/status/2098103270086725812) — auqibhabib · `Seedance 2.5` · 来源 `xianyu25`
+- [红眼少女极速营救人质](https://x.com/itsSaira_1/status/2101911598889857028) — @itsSaira_1 · `Seedance/Seedance Runway` · 来源 `learnprompt`
+- [母鸡护雏与老鹰夺粮](https://x.com/Zarnab_with_Ai/status/2102580065972486422) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [萌娃给胖爸爸涂妆扎蝴蝶结](https://x.com/Zarnab_with_Ai/status/2124820386949009778) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [女高中生紫电觉醒反击走廊霸凌](https://x.com/ItsMaryamAi/status/2117077642344284286) — @ItsMaryamAi · `Seedance 2.5` · 来源 `learnprompt`
+- [硬核卡特尔藏身处动作场景](https://x.com/The_Kremlinn/status/2095083714120229230) — @The_Kremlinn · `Seedance 2.5` · 来源 `learnprompt`
+- [粉发盲女跃落霓虹都市](https://x.com/laviniavelle/status/2092793943599755621) — @laviniavelle · `Seedance` · 来源 `learnprompt`
+- [古堡苏醒的吸血鬼与命定少女](https://x.com/ZaraIrahh/status/2094363532636590322) — @ZaraIrahh · `Seedance` · 来源 `learnprompt`
+- [艾子华丽变身后以短靴收尾](https://x.com/ElsaSofia__AI/status/2100179633266418072) — @ElsaSofia__AI · `Seedance` · 来源 `learnprompt`
+- [机械翼女英雄决战巨兽](https://x.com/Aiwithmaha/status/2104390191352103147) — @Aiwithmaha · `Seedance` · 来源 `learnprompt`
+- [卡通斗牛犬大战真人拳手](https://x.com/BaBELL81/status/2083562978730029228) — @BaBELL81 · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [吃披萨时偷捏腰，遭平底锅回击](https://x.com/YourAlphaMom/status/2131142850716762126) — @YourAlphaMom · `Seedance 2.5` · 来源 `learnprompt`
+- [Made this video with GPT IMAGE 2 + seedance 2.5](https://x.com/ElsaSofia__AI/status/2091483398972080172) — ElsaSofia__AI · `Seedance 2.5` · 来源 `xianyu25`
+- [雾都酒馆外的三十年代黑帮枪战](https://x.com/Xaroon_x/status/2117985869118239068) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [text to video 3D animation](https://x.com/sebatheepan/status/2084023216440246455) — sebatheepan · `Seedance 2.5` · 来源 `xianyu25`
+- [日系实拍超高速物理喜剧：10 项左右手与动作顺序精细指令实测（Seedance 2.6 满分 10/10 对比 2.5）](https://github.com/BeatAPI/awesome-seedance-2-6-prompts/blob/main/data/cases.json) — @akiyoshisan · `Seedance 2.6` · 来源 `beatapi`
+- [黑衣女子在白石采石场独战群敌](https://x.com/Zoyavelle/status/2111690502412390875) — @Zoyavelle · `Seedance 2.5` · 来源 `learnprompt`
+- [日本高中教室：女学生遭遇变搞笑动漫戏](https://x.com/mehwishkiran07/status/2112735092506513836) — mehwishkiran07 · `Seedance 2.5` · 来源 `xianyu25`
+- [雨中新西兰海岸旅程](https://x.com/Strength04_X/status/2097303258171949530) — @Strength04_X · `Seedance` · 来源 `learnprompt`
+- [雷雨楼梯间少女反击六名恶徒](https://x.com/ZaraIrahh/status/2110384148733116640) — @ZaraIrahh · `Seedance 2.5` · 来源 `learnprompt`
+- [POV: back in high school for 30 seconds and none of it is real.. made on Seedance 2.5..](https://x.com/socialwithaayan/status/2085696506376634586) — socialwithaayan · `Seedance 2.5` · 来源 `xianyu25`
+- [魔法笔点化夜间海滨栈道](https://x.com/Ciri_ai/status/2096441071534559403) — @Ciri_ai · `Seedance` · 来源 `learnprompt`
+- [年轻女子登机入座望向舷窗](https://x.com/Goodmanprotocol/status/2103533820263944679) — @Goodmanprotocol · `Seedance` · 来源 `learnprompt`
+- [Higgsfield Just Open-Sourced Zephyr: Special—The Latest Episode Of](https://x.com/Adam38363368936/status/2087359153274868095) — Adam38363368936 · `Seedance 2.5` · 来源 `xianyu25`
+- [雾中石柱峰露营者跳崖开伞](https://x.com/noorlewisx/status/2122179957447438525) — @noorlewisx · `Seedance 2.5` · 来源 `learnprompt`
+- [壮汉在大教堂变身月光守护者对峙巨魔](https://x.com/itsSaira_1/status/2109129359441457193) — @itsSaira_1 · `Seedance 2.5` · 来源 `learnprompt`
+- [天空神殿苍雷英雄击败双敌](https://x.com/Xaroon_x/status/2119073876311429532) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [地铁关门嘲笑引发的爆笑反击](https://x.com/AIwithSynthia/status/2098988104418050349) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [红衣青年在迷雾古林中躲避巨怪追击](https://x.com/Aiwithmaha/status/2107309003781087381) — @Aiwithmaha · `Seedance 2.0` · 来源 `learnprompt`
+- [雨夜水榭银金双剑对决](https://x.com/Xaroon_x/status/2121972843881881841) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [古墓炎武士击败银发暗影术士](https://x.com/Xaroon_x/status/2124506878919213056) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 2.5 on Higgsfield AI](https://x.com/mehvishs25/status/2087007129849012374) — mehvishs25 · `Seedance 2.5` · 来源 `xianyu25`
+- [微缩女子的巨型洗衣房冒险](https://x.com/AIwithkhan/status/2108180243244818861) — @AIwithkhan · `Seedance 2.5` · 来源 `learnprompt`
+- [影院插队恶霸被校服少女反杀](https://x.com/ItsMaryamAi/status/2113472675951591490) — ItsMaryamAi · `Seedance 2.5` · 来源 `xianyu25`
+- [午夜电梯里的镜像追猎](https://x.com/saniaspeaks_/status/2091483449815126134) — @saniaspeaks_ · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 一张照片让自己飞天的科幻史诗短片](https://x.com/johnAGI168/status/2088977887638516207) — @johnAGI168 · `Seedance` · 来源 `learnprompt`
+- [小女孩自剪刺猬头，妈妈惊倒在地](https://x.com/zeuuss_01/status/2129775260945768682) — @zeuuss_01 · `Seedance 2.0/Seedance Nano Banana` · 来源 `learnprompt`
+- [日本女孩松林独自露营，夜闻异响](https://x.com/ZorviaLux/status/2105892094032404502) — @ZorviaLux · `Seedance 2.5` · 来源 `learnprompt`
+- [One 30-second fight scene](https://x.com/AI_ShortFilm/status/2086468839391252981) — AI_ShortFilm · `Seedance 2.5` · 来源 `xianyu25`
+- [汽泡托起少女飞越水果山海](https://x.com/aaassa120/status/2098830419794030708) — @aaassa120 · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [女孩追赶冰淇淋车的夏日午后](https://x.com/aiwithaly/status/2104428091476988236) — @aiwithaly · `Seedance` · 来源 `learnprompt`
+- [执法记录仪里的路边草火](https://x.com/Strength04_X/status/2084820946595229811) — @Strength04_X · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Seedance 2.5 Prompt: Create A 30 Second Cinematic](https://x.com/bmx_ai13/status/2087315375050359100) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 生成 GoPro 钓鱼到烤鱼全流程](https://x.com/abxxai/status/2087189194720657649) — @abxxai · `Seedance 2.5` · 来源 `learnprompt`
+- [韩国村落里的黄昏日常](https://x.com/aiwithaly/status/2101886695624888440) — @aiwithaly · `Seedance` · 来源 `learnprompt`
+- [圣诞老人打开金色香水并飞越雪夜城市](https://x.com/Xaroon_x/status/2130312395847238038) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 灾难现场拍还是跑：第一视角短片](https://x.com/Just_sharon7/status/2089578815219785888) — @Just_sharon7 · `Seedance/Seedance Runway` · 来源 `learnprompt`
+- [银发剑客沙海御风决战](https://x.com/Noor_ul_ain43/status/2100085430976930255) — @Noor_ul_ain43 · `Seedance` · 来源 `learnprompt`
+- [赤红能量战甲英雄雨夜激战蒙面人](https://x.com/Xaroon_x/status/2110248837432439129) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [平价 Dua Lipa 风音乐短片](https://x.com/Alexneyef/status/2113394433765114365) — Alexneyef · `Seedance 2.5` · 来源 `xianyu25`
+- [突破叙事边界-30s连贯直出-输出-3](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/15-reference-generation-multimodal-tab1-group3-output) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [Modern Rural Aesthetics Healing Short Film Video Prompt](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts/blob/main/README.md) · `Seedance 2.0` · 来源 `youmind`
+- [混乱早晨动画短片](https://x.com/noorwithwifi/status/2080354151750668360) — @noorwithwifi · `Seedance 2.0` · 来源 `learnprompt`
+- [水上人形墙螃蟹蹲挑战](https://x.com/johnAGI168/status/2092536240436363328) — @johnAGI168 · `Seedance` · 来源 `learnprompt`
+- [First-Person Drone Flight](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_026) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [雨夜咖啡馆撞见恋人背叛](https://x.com/AIwithSynthia/status/2096439253970395531) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [Documentary Study 243738](https://x.com/underwoodxie96/status/2086077741821243738) — underwoodxie96 · `Seedance 2.5` · 来源 `xianyu25`
+- [夏日追赶冰淇淋车](https://x.com/Strength04_X/status/2094344709565296640) — @Strength04_X · `Seedance` · 来源 `learnprompt`
+- [雨夜门廊上的诡异南瓜灯与惊恐男子](https://x.com/nawalsehar/status/2115022630004851185) — @nawalsehar · `Seedance 2.5` · 来源 `learnprompt`
+- [欧洲老城的春日清晨](https://x.com/Strength04_X/status/2093317303916237120) — @Strength04_X · `Seedance` · 来源 `learnprompt`
+- [过山车假发闹剧：冻结与倒放的第二次演练](https://x.com/techhalla/status/2083585132917579834) — @techhalla · `Seedance 2.5` · 来源 `learnprompt`
+- [曼谷唐人街雨夜巷战：泰拳手迎战持械打手](https://x.com/yourPlugAI/status/2112760259886407861) — @yourPlugAI · `Seedance 2.5` · 来源 `learnprompt`
+- [韩式住宅外墙调情飞升闹剧](https://x.com/AIwithSynthia/status/2113112264459080190) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [Natural Run Through a Neighborhood](https://x.com/AI_VideoLab/status/2098222576678088840) — AI_VideoLab · `Seedance 2.5` · 来源 `xianyu25`
+- [2003 韩式迷你 DV 逛街约会](https://x.com/AIwithkhan/status/2112383970478522877) — AIwithkhan · `Seedance 2.5` · 来源 `xianyu25`
+- [i just figured out the best way to use](https://x.com/maxxmalist/status/2083951871069487592) — maxxmalist · `Seedance 2.5` · 来源 `xianyu25`
+- [蚊子生存游戏：黄裙模特身上的任务关卡](https://x.com/Just_sharon7/status/2128309430689382602) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [试驾 Roadster 胶片级汽车广告](https://x.com/Just_sharon7/status/2111825290150527310) — Just_sharon7 · `Seedance 2.5` · 来源 `xianyu25`
+- [通勤列车直达地狱深处](https://x.com/Ciri_ai/status/2089939087201558754) — @Ciri_ai · `Seedance` · 来源 `learnprompt`
+- [股市崩盘新闻直播](https://x.com/Strength04_X/status/2080895772531581198) — @Strength04_X · `Seedance 2.0` · 来源 `learnprompt`
+- [西部酒馆 25 秒多机位对峙（23 节点超级参考：7 角色 + 3 声纹 + 武器 + 3D 站位图实测）](https://github.com/BeatAPI/awesome-seedance-2-6-prompts/blob/main/data/cases.json) — @foretyyt · `Seedance 2.6` · 来源 `beatapi`
+- [猫咖员工变身忍术训练](https://x.com/airina_xyz/status/2113292071536939509) — airina_xyz · `Seedance 2.5` · 来源 `xianyu25`
+- [女子破窗反将嘲笑者拉出地铁](https://x.com/AIwithkhan/status/2097168171367338428) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [地下车库女子尸变追逐逃生者](https://x.com/AIwithSynthia/status/2113840061104206005) — @AIwithSynthia · `Seedance 2.5` · 来源 `learnprompt`
+- [印尼市集女子阻止骚扰者](https://x.com/Aqsahere_/status/2111793595611054174) — Aqsahere_ · `Seedance 2.5` · 来源 `xianyu25`
+- [The moon took a night off. Everything went wrong in](https://x.com/Dheepanratnam/status/2085111949629546768) — Dheepanratnam · `Seedance 2.5` · 来源 `xianyu25`
+- [大学物理课堂的斜轨小球实验](https://x.com/aiwithaayat/status/2102331859657253174) — @aiwithaayat · `Seedance` · 来源 `learnprompt`
+- [攀爬巨型火箭竖屏纪录片风](https://x.com/Ruslanchain/status/2110473985292931429) — Ruslanchain · `Seedance 2.5` · 来源 `xianyu25`
+- [女子超市捡罐后变出健美巨臂](https://x.com/Lianaalane/status/2113138774951772403) — @Lianaalane · `Seedance 2.0` · 来源 `learnprompt`
+- [首尔雪巷里的冬日清晨](https://x.com/oggii_0/status/2095764656694702168) — @oggii_0 · `Seedance` · 来源 `learnprompt`
+- [巴基斯坦老火车车厢激战](https://x.com/Zoyavelle/status/2104802751435911223) — @Zoyavelle · `Seedance` · 来源 `learnprompt`
+- [3.1. Giant Orange Cat Meme Style](https://x.com/johnAGI168/status/2020717903134204344?s=20) — johnAGI168 · `Seedance 2.0` · 来源 `zerolu`
+- [夜林迷途少女携发光宝石奔向空城堡](https://x.com/martinleblanc/status/2129923000984015019) — @martinleblanc · `Seedance` · 来源 `learnprompt`
+- [超市感染突袭：女子躲进货架](https://x.com/AIwithSynthia/status/2109987736665129021) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [白衣女子与同步黑衣人群](https://x.com/AIwithSynthia/status/2099340937684258828) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [饼干广告局部编辑：无缝替换成雪糕](https://mp.weixin.qq.com/s/bNtxe27sQfGVig40VCAd_Q?goodcase=doc2-biscuit-to-icecream-swap) — 卡尔 · `Seedance 2.5` · 来源 `learnprompt`
+- [窄巷摩托劫匪遇超能力少女](https://x.com/mehwishkiran07/status/2110551759718691309) — mehwishkiran07 · `Seedance 2.5` · 来源 `xianyu25`
+- [亚历克斯与失控的时空门](https://x.com/IsabellaHan_/status/2086853253791195538) — @IsabellaHan_ · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [is too spicy 🥵](https://x.com/AIwithSynthia/status/2084852008448905417) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [夜间追逐电影级镜头](https://x.com/bmx_ai13/status/2081091640857702427) — @bmx_ai13 · `Seedance 2.0` · 来源 `learnprompt`
+- [赖床少年穿错鞋的上学早晨](https://x.com/SeharShinwari/status/2091810238836220283) — @SeharShinwari · `Seedance` · 来源 `learnprompt`
+- [Cinematic Martial Arts in Asian Training Hall](https://x.com/bmx_ai13/status/2087666940974182553) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [First-Person POV Dragon Rider Cinematic](https://x.com/frametheory058/status/2087007818721423855) — @frametheory058 · `Seedance 2.5` · 来源 `learnprompt`
+- [地铁站破墙现身的武打女主](https://x.com/ayzalnooor24521/status/2099725642736845113) — @ayzalnooor24521 · `Seedance` · 来源 `learnprompt`
+- [街头篮球场的宿敌对决](https://x.com/abulu8/status/2101679333022851346) — @abulu8 · `Seedance` · 来源 `learnprompt`
+- [涩谷十字路口机械骷髅对决尸骨王](https://x.com/tokyo_Valentine/status/2110575409423323647) — tokyo_Valentine · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance：不会有人认为这是真的吧？😄](https://x.com/johnAGI168/status/2095025524586193105) — @johnAGI168 · `Seedance` · 来源 `learnprompt`
+- [Product Commercial Study 990763](https://x.com/beechinour/status/2085437314163990763) — beechinour · `Seedance 2.5` · 来源 `xianyu25`
+- [I tested inside , and the upgrade is immediately noticeable](https://x.com/doctorwasif/status/2085657903227105315) — doctorwasif · `Seedance 2.5` · 来源 `xianyu25`
+- [手绘定格动画：暴风雪场景](https://x.com/piotrbinkowski/status/2078515110855753844) — @piotrbinkowski · `Seedance 2.0` · 来源 `learnprompt`
+- [雨夜街头的追逐与挣扎](https://x.com/Lianaalane/status/2100088243492385019) — @Lianaalane · `Seedance` · 来源 `learnprompt`
+- [Redesign Character Clothing And Hairstyle](https://x.com/SimplyAnnisa/status/2089191425262928047) — SimplyAnnisa · `Seedance 2.5` · 来源 `xianyu25`
+- [One-shot rooftop chase](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-6-one-shot-rooftop-chase) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Lenin Vs Stalin. An Epic, Historically Accurate Fight!](https://x.com/sithdaddyx/status/2087360557724909580) — sithdaddyx · `Seedance 2.5` · 来源 `xianyu25`
+- [河畔神社夏祭夜游记](https://x.com/Chaemate_/status/2097142882519879822) — @Chaemate_ · `Seedance` · 来源 `learnprompt`
+- [地下铁站黑衣人徒手近战](https://x.com/Xaroon_x/status/2120755065527087593) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [白衣女子在山间碧湖高桩上腾跃](https://x.com/ayzalnooor24521/status/2113128549930729895) — @ayzalnooor24521 · `Seedance 2.0` · 来源 `learnprompt`
+- [猫咪自拍记录温馨的一天](https://x.com/ZaraIrahh/status/2091385137133219971) — @ZaraIrahh · `Seedance` · 来源 `learnprompt`
+- [浴袍奶奶徒手搬回巨型钢卷](https://x.com/Ciri_ai/status/2096959231434063990) — @Ciri_ai · `Seedance` · 来源 `learnprompt`
+- [彩衣少女穿行巨型ZAZA字母街区](https://x.com/ZaraIrahh/status/2125460637547409547) — @ZaraIrahh · `Seedance 2.5/Seedance Runway` · 来源 `learnprompt`
+- [韩式悬疑剧写实长镜头叙事](https://x.com/mehvishs25/status/2112025817442357339) — mehvishs25 · `Seedance 2.5` · 来源 `xianyu25`
+- [晴日便利店外的男女武术对决](https://x.com/Zoyavelle/status/2109502196824084591) — @Zoyavelle · `Seedance 2.5` · 来源 `learnprompt`
+- [暖灯下夜间护肤与次日晨间对镜](https://x.com/QAiStudio/status/2118337407657644323) — @QAiStudio · `Seedance 2.5` · 来源 `learnprompt`
+- [金发女子在警察训练室上演搞笑武打](https://x.com/sipteaandcoffee/status/2107512973292138801) — @sipteaandcoffee · `Seedance 2.5` · 来源 `learnprompt`
+- [未来公路上的机车与超跑追逐](https://x.com/itsSaira_1/status/2104064261005709551) — @itsSaira_1 · `Seedance` · 来源 `learnprompt`
+- [年轻女子在首尔老街的夏日午后](https://x.com/AIwithkhan/status/2116387431289344020) — @AIwithkhan · `Seedance 2.5` · 来源 `learnprompt`
+- [单人 K-POP MV · Y2K 糖果世界逐秒分镜](https://x.com/aiwarts/status/2085736621685764503) — @aiwarts · `Seedance 2.5` · 来源 `learnprompt`
+- [Video created with Seedance 2.5 on Cinematic Story Director Skill.](https://x.com/bmx_ai13/status/2086821369292169553) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [小女孩买下圣诞雪球，卖家由落寞到兴旺](https://x.com/Zarnab_with_Ai/status/2123607505645519104) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [The Elven Princess Greets the Orcs](https://x.com/aimikoda/status/2083822392212635938) — aimikoda · `Seedance 2.5` · 来源 `xianyu25`
+- [Created this with Seedance 2.5 on](https://x.com/Rosey_watson/status/2087024849839587451) — Rosey_watson · `Seedance 2.5` · 来源 `xianyu25`
+- [暖光卧室里的红发女孩甜美换妆](https://x.com/Chaemate_/status/2110646664872579102) — @Chaemate_ · `Seedance 2.5` · 来源 `learnprompt`
+- [红围巾女特工决战暗黑教室](https://x.com/Noor_ul_ain43/status/2104793144743108833) — @Noor_ul_ain43 · `Seedance` · 来源 `learnprompt`
+- [潮池石头人的笨拙舞蹈](https://x.com/arsalannazir07/status/2096791786807275583) — @arsalannazir07 · `Seedance` · 来源 `learnprompt`
+- [跆拳道 vs 印尼班卡西拉：30 秒 10 镜头动画打戏（自由提示词 vs Seedance 结构化语法实测对比）](https://github.com/BeatAPI/awesome-seedance-2-6-prompts/blob/main/data/cases.json) — @junwatu · `Seedance 2.6` · 来源 `beatapi`
+- [渔村少女驾艇抢救海啸受困者](https://x.com/Aqsahere_/status/2118187360525414673) — @Aqsahere_ · `Seedance 2.5` · 来源 `learnprompt`
+- [用一张角色图拍动画剑斗](https://x.com/ManuAGI01/status/2085932403596685821) — @ManuAGI01 · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Creative Video 235705](https://x.com/Soranlan/status/2086591561874235705) — Soranlan · `Seedance 2.5` · 来源 `xianyu25`
+- [丛林神庙水御伏击战](https://x.com/itxsarmadd/status/2103694941260222603) — @itxsarmadd · `Seedance` · 来源 `learnprompt`
+- [韩国女生辣味挑战崩溃实录](https://x.com/oggii_0/status/2094267751477232053) — @oggii_0 · `Seedance` · 来源 `learnprompt`
+- [狐狸在森林溪流边自拍漫游](https://x.com/MrDasOnX/status/2089969922617266257) — @MrDasOnX · `Seedance` · 来源 `learnprompt`
+- [雾夜森林中的狼人变身](https://x.com/AIwithWania/status/2101908482073252349) — @AIwithWania · `Seedance` · 来源 `learnprompt`
+- [飞行超跑收纳成机械背包（附提示词）](https://x.com/johnAGI168/status/2101647622582792500) — johnAGI168 · `Seedance 2.5` · 来源 `xianyu25`
+- [Animation Study 341887](https://x.com/ManuAGI01/status/2086035048701341887) — ManuAGI01 · `Seedance 2.5` · 来源 `xianyu25`
+- [女子通过Cars24卖掉前男友闲置的SUV](https://x.com/aniyaintel/status/2131037048337559717) — @aniyaintel · `Seedance 2.5` · 来源 `learnprompt`
+- [装甲女战士大战多臂外星机械兽](https://x.com/AvelyrahnAI/status/2092500591331385840) — @AvelyrahnAI · `Seedance` · 来源 `learnprompt`
+- [粉发少女废土丧尸追逐](https://x.com/TanLuAI/status/2083082840229675186) — TanLuAI · `Seedance 2.5` · 来源 `xianyu25`
+- [史诗冰雪奇幻：泰坦觉醒](https://x.com/abxxai/status/2081023473305162165) — @abxxai · `Seedance 2.0` · 来源 `learnprompt`
+- [音乐视频编舞与身份设定](https://x.com/aimikoda/status/2079968108303818827) — @aimikoda · `Seedance 2.0` · 来源 `learnprompt`
+- [三位韩国女生的深夜便利店拉面小聚](https://x.com/aiwithaayat/status/2109852187186827283) — @aiwithaayat · `Seedance 2.0` · 来源 `learnprompt`
+- [废墟街头火焰术引爆全城](https://x.com/itxabdullaa/status/2103698890516308313) — @itxabdullaa · `Seedance` · 来源 `learnprompt`
+- [韩高中坏女孩单挑全班](https://x.com/Noor_ul_ain43/status/2112367431293473220) — Noor_ul_ain43 · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 used](https://x.com/AIwithkhan/status/2087167673511616691) — AIwithkhan · `Seedance 2.5` · 来源 `xianyu25`
+- [红玩具鼠让女孩与病猫重获新生](https://x.com/AIwithSynthia/status/2097289309154091436) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [金色窗前父女温暖相拥](https://x.com/Zarnab_with_Ai/status/2104541346711343205) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [The Paper Boat](https://x.com/AIwithYazdan/status/2085931528115429699) — AIwithYazdan · `Seedance 2.5` · 来源 `xianyu25`
+- [害羞仓鼠捧玫瑰告白](https://x.com/Zarnab_with_Ai/status/2101493389115953586) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [皮克斯风：爸爸与宝宝的温馨家庭故事](https://x.com/Zarnab_with_Ai/status/2112729574614442212) — Zarnab_with_Ai · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.6 发布首波实测效果合集](https://x.com/xiaohu/status/2133054023091757178) — @xiaohu · `Seedance 2.6` · 来源 `hf`
+- [商场美食广场女子将挑衅男子摔进垃圾桶](https://x.com/AIwithkhan/status/2123306748694114466) — @AIwithkhan · `Seedance 2.5` · 来源 `learnprompt`
+- [全州韩屋村韩服茶旅日记](https://x.com/oggii_0/status/2091820691100496381) — @oggii_0 · `Seedance` · 来源 `learnprompt`
+- [暮光森林守护者与金色萤火](https://x.com/aynellex/status/2105147006356512789) — @aynellex · `Seedance` · 来源 `learnprompt`
+- [夜市街头炒面厨师火焰镜头](https://x.com/Islarosejhbv/status/2112262207413379429) — Islarosejhbv · `Seedance 2.5` · 来源 `xianyu25`
+- [耳机少女的日本漫游](https://x.com/AIwithSynthia/status/2094640515895460285) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [This video was 100%](https://x.com/jaynwabueze/status/2086138948049351093) — jaynwabueze · `Seedance 2.5` · 来源 `xianyu25`
+- [长安女侠飞檐走壁](https://x.com/Langby2/status/2086385886451974383) — @Langby2 · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Modern Action Comedy Video Prompt](https://x.com/pyona_ai/status/2088605198973583799) — @pyona_ai · `Seedance 2.0` · 来源 `learnprompt`
+- [影视 2](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/05-user-work-2-影视) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [雾竹林上空的仙侠双剑对决](https://x.com/HustleXR/status/2096600750705213461) — @HustleXR · `Seedance` · 来源 `learnprompt`
+- [Product Commercial Study 209333](https://x.com/bmx_ai13/status/2086483957219209333) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [球具室里蓝裙少女的花剑魔法战](https://x.com/AizaAi12/status/2116354072441970926) — @AizaAi12 · `Seedance 2.5` · 来源 `learnprompt`
+- [Apartment Arrival Storyboard Animation](https://x.com/Just_sharon7/status/2083912532692001128) — @Just_sharon7 · `Seedance 2.0` · 来源 `learnprompt`
+- [青衣女侠酒馆激战群卫](https://x.com/laviniavelle/status/2098987614581997681) — @laviniavelle · `Seedance` · 来源 `learnprompt`
+- [幼儿园里爸爸追问偷吃糖的萌娃](https://x.com/Zarnab_with_Ai/status/2107781626818383911) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [银发女战士挥舞烈焰长矛冲锋](https://x.com/Aiwithmaha/status/2109137173224337478) — @Aiwithmaha · `Seedance 2.0` · 来源 `learnprompt`
+- [幼兽变身载具追逐草原天空与海底](https://x.com/Viniai_/status/2124340476136525832) — @Viniai_ · `Seedance 2.5` · 来源 `learnprompt`
+- [烈焰翻锅的餐厅主厨](https://x.com/AynahhX/status/2102946546035945875) — @AynahhX · `Seedance` · 来源 `learnprompt`
+- [隧道追逐与海边旧梦：她拥抱怪物恋人](https://x.com/Just_sharon7/status/2106808592523571360) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [参考图驱动的 Seedance 成片长提示词](https://x.com/YourAlphaMom/status/2113390051358888287) — YourAlphaMom · `Seedance 2.5` · 来源 `xianyu25`
+- [寂静实验室外的感染者](https://x.com/ElsaSofia__AI/status/2100903709492613245) — @ElsaSofia__AI · `Seedance` · 来源 `learnprompt`
+- [天台落日前修好旧收音机](https://x.com/ChillaiKalan__/status/2099707127267049912) — @ChillaiKalan__ · `Seedance` · 来源 `learnprompt`
+- [雨夜豪车后座的霸总虐恋短剧](https://x.com/johnAGI168/status/2094792293941182498) — @johnAGI168 · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 抖音风机车炫酷转场竖屏短片](https://x.com/johnAGI168/status/2089727243471696233) — @johnAGI168 · `Seedance` · 来源 `learnprompt`
+- [20s Raw LA Helicopter Pursuit Local-News Style Test](https://x.com/ibboXBT/status/2133921757778292959) — @ibboXBT · `Seedance 2.6` · 来源 `hf`
+- [纽约一日角色一致自拍 Vlog](https://x.com/EvoLinkAi/status/2108809695087710283) — EvoLinkAi · `Seedance 2.5` · 来源 `xianyu25`
+- [男子漫游涩谷、富士与京都名胜](https://x.com/Xaroon_x/status/2125167395849568292) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [Fashion Film Study 261494](https://x.com/bmx_ai13/status/2086087282512261494) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [暮色中的英式豪宅区遭丧尸围困](https://x.com/JuliaClarky/status/2116066465379922312) — @JuliaClarky · `Seedance 2.5` · 来源 `learnprompt`
+- [MPTER AND COMPARISON](https://x.com/shirawiggles/status/2085814432895057958) — shirawiggles · `Seedance 2.5` · 来源 `xianyu25`
+- [咖啡馆女子制服挑衅男子后淡定喝咖啡](https://x.com/nawalsehar/status/2106975147806576802) — @nawalsehar · `Seedance 2.5` · 来源 `learnprompt`
+- [天台追逐被风吹跑的袜子](https://x.com/ChillaiKalan__/status/2099367954232254692) — @ChillaiKalan__ · `Seedance` · 来源 `learnprompt`
+- [五点下班的办公室潜行](https://x.com/Just_sharon7/status/2099440985872933199) — @Just_sharon7 · `Seedance` · 来源 `learnprompt`
+- [女子在晨光阳台喝咖啡做伸展](https://x.com/Just_sharon7/status/2111084235742413076) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [巨人与巨龙湖畔大战](https://x.com/hedo_ist/status/2083219828471382503) — @hedo_ist · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Cinematic Story Study 734483](https://x.com/AIwithSynthia/status/2085943905577734483) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [魔法画笔将城市交通变成动漫](https://x.com/Strength04_X/status/2095748874942263601) — @Strength04_X · `Seedance` · 来源 `learnprompt`
+- [First-Person Dragon Flight POV](https://x.com/aiagencykz/status/2087671010703409279) — aiagencykz · `Seedance 2.5` · 来源 `xianyu25`
+- [水上闯关决胜前意外落水](https://x.com/Inshrah_ali_/status/2098621065039647016) — @Inshrah_ali_ · `Seedance` · 来源 `learnprompt`
+- [摩托骑士公路追击绑匪营救女子](https://x.com/Xaroon_x/status/2115374004529664166) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [蓝发街头少女极速跃动](https://x.com/ChillaiKalan__/status/2095005119134020059) — @ChillaiKalan__ · `Seedance` · 来源 `learnprompt`
+- [日本夏日祭典自拍 Vlog](https://x.com/NorthImage/status/2078070232137297951) — @NorthImage · `Seedance 2.0` · 来源 `learnprompt`
+- [韩国情侣的慵懒夏日街区漫步](https://x.com/AIwithJessica/status/2096779054720639258) — @AIwithJessica · `Seedance` · 来源 `learnprompt`
+- [𝐒𝐞𝐞𝐝𝐚𝐧𝐜𝐞 𝟐.𝟓 For A Hip-Hop Music Video… In](https://x.com/TopMediai/status/2086996076842631488) — TopMediai · `Seedance 2.5` · 来源 `xianyu25`
+- [废墟神殿中白衣女神迎战紫甲魔神](https://x.com/JasanMillerAi/status/2119822912446415221) — @JasanMillerAi · `Seedance 2.5` · 来源 `learnprompt`
+- [Hollywood Haute Couture Fantasy Video Prompt](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts/blob/main/README.md) · `Seedance 2.0` · 来源 `youmind`
+- [Official BytePlus High-Dynamic Ski Jumps & Snow Spray Demo](https://x.com/BytePlusGlobal/status/2133910149974602235) — @BytePlusGlobal · `Seedance 2.6` · 来源 `hf`
+- [Seedance 2.5 Vs Minimax H3 Prompt Cat Fpv](https://x.com/yesand_ai/status/2084129984202096937) — yesand_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [少女淡定穿行蒙面人校园走廊](https://x.com/aiwithaayat/status/2103422559417217260) — @aiwithaayat · `Seedance` · 来源 `learnprompt`
+- [MiniMax H3 on vs. Seedance 2.5](https://x.com/ZabihullahAtal/status/2085574700927967648) — ZabihullahAtal · `Seedance 2.5` · 来源 `xianyu25`
+- [火凤凰与水龙之战](https://x.com/noorlewisx/status/2095039305555263672) — @noorlewisx · `Seedance 2.0` · 来源 `learnprompt`
+- [角斗场决斗动作](https://x.com/viperstudios4/status/2081137523536109682) — @viperstudios4 · `Seedance 2.0` · 来源 `learnprompt`
+- [沙漠废墟盲女与火僧对决](https://x.com/ElsaSofia__AI/status/2112861882344435764) — ElsaSofia__AI · `Seedance 2.5` · 来源 `xianyu25`
+- [冰夜屋顶魔法少女激战](https://x.com/laviniavelle/status/2096437174942204277) — @laviniavelle · `Seedance` · 来源 `learnprompt`
+- [Use code UMESH25 for 25% off any Runway plan 🎁 (affiliate code)](https://x.com/umesh_ai/status/2087130704710906242) — umesh_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [日落桥上女战士蓝能枪清退尸潮](https://x.com/laviniavelle/status/2121460273374802326) — @laviniavelle · `Seedance 2.5` · 来源 `learnprompt`
+- [Never mess with a spider girl](https://x.com/Just_sharon7/status/2086150537431658741) — Just_sharon7 · `Seedance 2.5` · 来源 `xianyu25`
+- [H3 Model Vs Seedance 2.5? Just T2V And](https://x.com/PixWizardry/status/2085493352502284575) — PixWizardry · `Seedance 2.5` · 来源 `xianyu25`
+- [互动网页定制九宫格巧克力礼盒](https://x.com/Just_sharon7/status/2133165887871922652) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [Multi-Scene Fast-Cut With Multiple People](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_010) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [10-Step Hyper-Detailed Action & Reference Test: Seedance 2.6 vs 2.5](https://x.com/akiyoshisan/status/2133776073276191079) — @akiyoshisan · `Seedance 2.6` · 来源 `hf`
+- [极限滑雪短片《THE RIDGE》](https://x.com/Diplomeme/status/2113293341857325346) — Diplomeme · `Seedance 2.5` · 来源 `xianyu25`
+- [莉娅清晨从露台走向乡间小路](https://x.com/Cupang1997/status/2091438364545446209) — @Cupang1997 · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [2050年粉发女子驾车穿行空中车流下](https://x.com/Just_sharon7/status/2112913908617158822) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [末日撤离信号下的外星真相](https://x.com/ZaraIrahh/status/2095400351142682842) — @ZaraIrahh · `Seedance` · 来源 `learnprompt`
+- [校园恶作剧反转：手机困在球门顶端](https://x.com/ZoyaAi_/status/2113486934781595986) — @ZoyaAi_ · `Seedance 2.5` · 来源 `learnprompt`
+- [粉发少女与身后的暗影守护者](https://x.com/Just_sharon7/status/2117969622658117900) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [首尔旧街的夏日约会回忆](https://x.com/AIwithSynthia/status/2104060877540610239) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [末日幸存者与感染犬](https://x.com/AIwithkhan/status/2095351192054595892) — @AIwithkhan · `Seedance 2.5` · 来源 `learnprompt`
+- [风暴虚空神社桥上的一镜到底突围](https://x.com/aimikoda/status/2089388854180512094) — @aimikoda · `Seedance` · 来源 `learnprompt`
+- [Try it now on](https://x.com/apiframe/status/2086470691000656068) — apiframe · `Seedance 2.5` · 来源 `xianyu25`
+- [黄超跑穿行迪拜天际线](https://x.com/AIwithAliya/status/2093022598187954484) — @AIwithAliya · `Seedance/Seedance GPT Image/Seedance Kling` · 来源 `learnprompt`
+- [聚光灯下的偶像舞台秀](https://x.com/Chaemate_/status/2103333680806760472) — @Chaemate_ · `Seedance/Seedance Nano Banana` · 来源 `learnprompt`
+- [韩国女大学生的一日校园生活](https://x.com/aiwithaly/status/2096818423846334683) — @aiwithaly · `Seedance` · 来源 `learnprompt`
+- [韩国女子在公寓尸潮中逃入电梯](https://x.com/QAiStudio/status/2117256134616818159) — @QAiStudio · `Seedance 2.5` · 来源 `learnprompt`
+- [三人山谷小镇晨间手机 Vlog](https://x.com/Alina_with_Ai/status/2103803520269082892) — Alina_with_Ai · `Seedance 2.5` · 来源 `xianyu25`
+- [首尔旧宅前的周日家务](https://x.com/Ciri_ai/status/2099379932082348417) — @Ciri_ai · `Seedance` · 来源 `learnprompt`
+- [废墟摩天楼中绿甲与黑甲对决](https://x.com/itsSaira_1/status/2126543654114267208) — @itsSaira_1 · `Seedance 2.5` · 来源 `learnprompt`
+- [魔法搅茶失控，烫嘴后吐回杯中](https://x.com/MahiraEhan/status/2112552026651668836) — @MahiraEhan · `Seedance 2.5` · 来源 `learnprompt`
+- [卧室里女生捂脸后对镜头讲话](https://x.com/maxxmalist/status/2118433993486205051) — @maxxmalist · `Seedance 2.5/Seedance GPT Image 2/Seedance Wan 3.0/Seedance Nano Banana Pro` · 来源 `learnprompt`
+- [Seedance 2.5 1080P 三十秒超写实奇幻大片](https://x.com/RuzainaMeer/status/2089595902818398461) — @RuzainaMeer · `Seedance` · 来源 `learnprompt`
+- [女子在雨后山间茶园跑酷激战十名蒙面人](https://x.com/Chaemate_/status/2113558308514922850) — @Chaemate_ · `Seedance 2.5` · 来源 `learnprompt`
+- [女子夜奔地铁滑入安全区闸门](https://x.com/doctorwasif/status/2117239135169908817) — @doctorwasif · `Seedance 2.5` · 来源 `learnprompt`
+- [风格化家庭动画](https://x.com/jaynwabueze/status/2083166430522921048) — jaynwabueze · `Seedance 2.5` · 来源 `xianyu25`
+- [粉发女子夜逃脚手架上的尸潮](https://x.com/Just_sharon7/status/2118368667708871112) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [雨天清晨赶往大学的咖啡日常](https://x.com/nawalsehar/status/2103337966416621703) — @nawalsehar · `Seedance` · 来源 `learnprompt`
+- [樱桃园宝宝龙摇树收获喜剧](https://x.com/AiWithSaira/status/2113090862808961506) — AiWithSaira · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance：Seedance 2.5 手机遥控变装👚📱](https://x.com/johnAGI168/status/2097320255139795072) — @johnAGI168 · `Seedance` · 来源 `learnprompt`
+- [电影感湿货市场洪水逃生](https://x.com/AiwithElisia/status/2091036019076272229) — @AiwithElisia · `Seedance 2.5` · 来源 `learnprompt`
+- [女孩与巨型白狗吉祥物的球场嬉戏](https://x.com/ayzalnooor24521/status/2107340030536741222) — @ayzalnooor24521 · `Seedance 2.0` · 来源 `learnprompt`
+- [首尔地铁女子泼咖啡反击，将施暴男子摔进垃圾桶](https://x.com/AIwithkhan/status/2113841913065615450) — @AIwithkhan · `Seedance 2.5` · 来源 `learnprompt`
+- [Bladesmith Competition Reality TV Video](https://x.com/techhalla/status/2084112771533189499) — @techhalla · `Seedance 2.5` · 来源 `learnprompt`
+- [工业工厂中的间谍激战](https://x.com/Xaroon_x/status/2092873962640519385) — @Xaroon_x · `Seedance` · 来源 `learnprompt`
+- [1950 年代韩国日常生活电影感短片](https://x.com/mehvishs25/status/2113103456848478247) — mehvishs25 · `Seedance 2.5` · 来源 `xianyu25`
+- [巨蛇枪手穿越奇幻西部小镇](https://x.com/itxsarmadd/status/2100432617912893711) — @itxsarmadd · `Seedance/Seedance GPT Image` · 来源 `learnprompt`
+- [日式动漫风格猪肉卷芦笋烹饪视频](https://x.com/tanabe_fragm/status/2076508810190225846) — @tanabe_fragm · `Seedance 2.0` · 来源 `learnprompt`
+- [✨Seedance 2.5 is LIVE on ToAPIs API](https://x.com/yourPlugAI/status/2087192875159232790) — yourPlugAI · `Seedance 2.5` · 来源 `xianyu25`
+- [京都秋日慢游旅行日志](https://x.com/Chaemate_/status/2099439262106083704) — @Chaemate_ · `Seedance` · 来源 `learnprompt`
+- [东京黄金时段 FPV 航拍穿越](https://x.com/AIwithkhan/status/2113109872707502464) — AIwithkhan · `Seedance 2.5` · 来源 `xianyu25`
+- [虚构体育场商业广告](https://x.com/tanabe_fragm/status/2083148734268121401) — tanabe_fragm · `Seedance 2.5` · 来源 `xianyu25`
+- [Crazy, right❓](https://x.com/johnAGI168/status/2086352306262413578) — johnAGI168 · `Seedance 2.5` · 来源 `xianyu25`
+- [京都女孩的悠闲午后](https://x.com/AIwithAliya/status/2096134503966388296) — @AIwithAliya · `Seedance` · 来源 `learnprompt`
+- [瀑布悬崖上的水系女战士与雷电战士对决](https://x.com/AvelyrahnAI/status/2109502116712820840) — @AvelyrahnAI · `Seedance 2.5` · 来源 `learnprompt`
+- [韩国校园操场舞蹈表演](https://x.com/sipteaandcoffee/status/2100615995127959764) — @sipteaandcoffee · `Seedance` · 来源 `learnprompt`
+- [冬夜沙发上的抢毯大战](https://x.com/abulu8/status/2124523191515414643) — @abulu8 · `Seedance 2.5` · 来源 `learnprompt`
+- [女探险家勇闯海岛遗迹](https://x.com/SimplyAnnisa/status/2101180666205577408) — @SimplyAnnisa · `Seedance` · 来源 `learnprompt`
+- [戴夫被一只愤怒的鸽子追赶](https://x.com/ContentStudioio/status/2086845291282551127) — @ContentStudioio · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Seedance 2.5 健身女孩训练 vlog 短片](https://x.com/johnAGI168/status/2089622062369243210) — @johnAGI168 · `Seedance` · 来源 `learnprompt`
+- [Single Prompt 15Sec On Seedance 2.5. Compared To](https://x.com/DejayJakin/status/2087004240975908940) — atlas_community · `Seedance 2.5` · 来源 `xianyu25`
+- [月夜竹林中的武士猫大战忍者](https://x.com/Elvorya/status/2106237323046486362) — @Elvorya · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 2.5 via](https://x.com/saniaspeaks_/status/2095728089015738826) — saniaspeaks_ · `Seedance 2.5` · 来源 `xianyu25`
+- [工业仓库超现实格斗慢镜对决](https://x.com/hxhxhx0916/status/2110911411295748373) — hxhxhx0916 · `Seedance 2.5` · 来源 `xianyu25`
+- [影院末场放映突发僵尸疫情](https://x.com/john_my07/status/2125121857737388449) — @john_my07 · `Seedance 2.5` · 来源 `learnprompt`
+- [橙虎战士在燃烧的城市废墟中激战](https://x.com/Aiwithmaha/status/2106938584431526162) — @Aiwithmaha · `Seedance 2.0` · 来源 `learnprompt`
+- [高山雪场女子单板腾跃](https://x.com/ayzalnooor24521/status/2094243156225315270) — @ayzalnooor24521 · `Seedance` · 来源 `learnprompt`
+- [女主播直播金库劫案逃亡](https://x.com/doctorwasif/status/2101176910244139187) — @doctorwasif · `Seedance` · 来源 `learnprompt`
+- [八十年代肥皂剧风浪漫短剧续篇](https://x.com/craftian_keskin/status/2110814116705423709) — craftian_keskin · `Seedance 2.5` · 来源 `xianyu25`
+- [一个近景拍完捏脸反应](https://x.com/liyue_ai/status/2091497718351097861) — @liyue_ai · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [九尾狐少女激战仓库佣兵](https://x.com/laviniavelle/status/2094609588142379101) — @laviniavelle · `Seedance` · 来源 `learnprompt`
+- [科罗拉多山顶棉花糖远程投喂](https://x.com/AIwithSynthia/status/2111817490997391634) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [📝プラットホームとプロンプトはリプ欄](https://x.com/zasuko_michiksa/status/2083950907642003695) — zasuko_michiksa · `Seedance 2.5` · 来源 `xianyu25`
+- [小女孩的紫色闪亮美甲与遥控器难题](https://x.com/Zarnab_with_Ai/status/2109231900430569762) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [韩国女孩的周一晨间相机分享](https://x.com/AIwithkhan/status/2096930655615758734) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [千禧年代韩国女孩生日聚会](https://x.com/saniaspeaks_/status/2105146792681832481) — @saniaspeaks_ · `Seedance` · 来源 `learnprompt`
+- [Live-Action Knowledge Explanation](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_022) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [小狗给小猫送花](https://x.com/MrDasOnX/status/2087099309057822971) — @MrDasOnX · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Analog Fitness Vlog Gym Diary](https://x.com/YourAlphaMom/status/2085035378151510274) — @YourAlphaMom · `Seedance 2.0` · 来源 `learnprompt`
+- [修女化身绿光天使迎战教堂恶魔](https://x.com/itsSaira_1/status/2108049177259462719) — @itsSaira_1 · `Seedance 2.5` · 来源 `learnprompt`
+- [江户村少女火球吓懵武士](https://x.com/Just_sharon7/status/2118644163008663764) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [绿能护盾少女对决水晶巨兽](https://x.com/Sadiya_50/status/2112017173107675360) — Sadiya_50 · `Seedance 2.5` · 来源 `xianyu25`
+- [This Week In The Ai Video Space Felt](https://x.com/AndyAI_/status/2084781471571874096) — AndyAI_ · `Seedance 2.5` · 来源 `xianyu25`
+- [绿野仙踪稻草人计划](https://x.com/samaote/status/2083175924477096246) — samaote · `Seedance 2.5` · 来源 `xianyu25`
+- [月下遗迹中的圣光女武神](https://x.com/AiwithSaif7/status/2098623698773196856) — @AiwithSaif7 · `Seedance/Seedance Midjourney` · 来源 `learnprompt`
+- [Vox 风格历史拼贴动画](https://x.com/MrLarus/status/2076610529615831169) — @MrLarus · `Seedance 2.0` · 来源 `learnprompt`
+- [Reference layer: Based on image, the rider's face, hair, build, and clothing stay](https://x.com/ai_for_success/status/2086080198072824057) — ai_for_success · `Seedance 2.5` · 来源 `xianyu25`
+- [复古DV视角下的晚间健身训练](https://x.com/AIwithWania/status/2105198136905933154) — @AIwithWania · `Seedance` · 来源 `learnprompt`
+- [I Used To Think Creating Cinematic Fantasy Battles](https://x.com/Caden_Flux/status/2086617993950454040) — Caden_Flux · `Seedance 2.5` · 来源 `xianyu25`
+- [女战士与机械巨兽末日突袭](https://x.com/AvelyrahnAI/status/2104086835081416893) — @AvelyrahnAI · `Seedance` · 来源 `learnprompt`
+- [末日爆炸前的餐厅狂吃](https://x.com/Aqsahere_/status/2096077108808470604) — @Aqsahere_ · `Seedance` · 来源 `learnprompt`
+- [说唱歌手参考图表演](https://x.com/EHuanglu/status/2083246033761694117) — EHuanglu · `Seedance 2.5` · 来源 `xianyu25`
+- [暴雨夜滑过装卸门逃生](https://x.com/nawalsehar/status/2100082784018821414) — @nawalsehar · `Seedance` · 来源 `learnprompt`
+- [2D Sticker Capybara Kitchen Prank](https://x.com/Soranlan/status/2081386564525953050) — @Soranlan · `Seedance 2.0` · 来源 `learnprompt`
+- [Who else is cooking superhero cats with Seedance 2.5?](https://x.com/Tim_AIProduct/status/2087164614903562528) — Tim_AIProduct · `Seedance 2.5` · 来源 `xianyu25`
+- [Physics, Weight & Momentum Evaluation on Seedance 2.6](https://x.com/BenGeskin/status/2133518616507085241) — @BenGeskin · `Seedance 2.6` · 来源 `hf`
+- [摩天楼顶直升机撤离](https://x.com/nawalsehar/status/2092119664482750814) — @nawalsehar · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 参考图人物超写实自拍视频](https://x.com/rovvmut_/status/2088872188321636593) — @rovvmut_ · `Seedance` · 来源 `learnprompt`
+- [人物随动作无缝变换角色](https://x.com/imtheboboo/status/2108131744008519943) — @imtheboboo · `Seedance 2.5` · 来源 `learnprompt`
+- [丧尸追逐化作金色田野相拥](https://x.com/Ciri_ai/status/2095154985487253543) — @Ciri_ai · `Seedance` · 来源 `learnprompt`
+- [夜市追踪与窄巷脱身](https://x.com/aiwithaly/status/2100462425308901480) — @aiwithaly · `Seedance` · 来源 `learnprompt`
+- [Korean Idol Backstage Fitting Vlog](https://x.com/doctorwasif/status/2081353850779550056) — @doctorwasif · `Seedance 2.0` · 来源 `learnprompt`
+- [粉发女子在夜间ATM厅制服持枪劫匪](https://x.com/Just_sharon7/status/2124793660151603212) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [武术巷战场景](https://x.com/KeorUnreal/status/2081477878349246776) — @KeorUnreal · `Seedance 2.0` · 来源 `learnprompt`
+- [Cinematic Story Study 771813](https://x.com/Dheepanratnam/status/2084576780392771813) — Dheepanratnam · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5：Nova Pulse: Zenith (ノヴァ・パルス：頂上) ⚡🔴](https://x.com/yourPlugAI/status/2113564718187037043) — @yourPlugAI · `Seedance 2.5` · 来源 `learnprompt`
+- [可口可乐时尚转场广告](https://x.com/johnAGI168/status/2079810430252331482) — @johnAGI168 · `Seedance 2.0` · 来源 `learnprompt`
+- [女冒险家逃离山村地下遗迹](https://x.com/AIwithSynthia/status/2101516770255270041) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [带有动画效果的 UGC 肉类广告](https://x.com/RuzainaMeer/status/2079141591449739775) — @RuzainaMeer · `Seedance 2.0` · 来源 `learnprompt`
+- [曼哈顿街战瞬间移动超级对决](https://x.com/tokyo_Valentine/status/2110703251947724854) — tokyo_Valentine · `Seedance 2.5` · 来源 `xianyu25`
+- [萌娃学爸爸剃须，泡沫胡子逗笑父母](https://x.com/Zarnab_with_Ai/status/2106560621932384657) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [霓虹楼顶双英雄封印时空裂隙](https://x.com/Zyrellix/status/2095067315608158324) — @Zyrellix · `Seedance` · 来源 `learnprompt`
+- [高端交车仪式 vlog（Luxury Car Delivery Vl](https://x.com/johnAGI168/status/2086424401247863196) — johnAGI168 · `Seedance 2.5` · 来源 `xianyu25`
+- [Live-Action Anime Adaptation: Water vs. Thunder Breathing Duel](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts/blob/main/README.md) · `Seedance 2.0` · 来源 `youmind`
+- [Nano Banana + Seedance 2.5 六十秒高中初恋微电影](https://x.com/Caden_Flux/status/2089154775829074074) — @Caden_Flux · `Seedance/Seedance Nano Banana` · 来源 `learnprompt`
+- [阳光下的清新洗衣日](https://x.com/CaliraVal/status/2091386310837862772) — @CaliraVal · `Seedance` · 来源 `learnprompt`
+- [Cinematic Story Study 433265](https://x.com/doctorwasif/status/2086315451970433265) — doctorwasif · `Seedance 2.5` · 来源 `xianyu25`
+- [未来载具变形垃圾车躲过追捕](https://x.com/Xaroon_x/status/2099012948232483096) — @Xaroon_x · `Seedance` · 来源 `learnprompt`
+- [韩国校园天台日落场景](https://x.com/Aqsahere_/status/2091001743035564070) — @Aqsahere_ · `Seedance 2.5` · 来源 `learnprompt`
+- [GPT Image 2 + Seedance 深海惊魂战机飞行员短片](https://x.com/Weeleey6/status/2089244905960821226) — @Weeleey6 · `Seedance/Seedance GPT Image` · 来源 `learnprompt`
+- [时尚女生分享新款日常通勤包](https://x.com/AIwithSynthia/status/2103689025676828948) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [My first test of ! ❤️‍](https://x.com/hedo_ist/status/2083142573401526392) — hedo_ist · `Seedance 2.5` · 来源 `xianyu25`
+- [暖光穹顶壁画室内漫游](https://x.com/nijokestu/status/2098459803777413432) — @nijokestu · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 生成菠萝披萨突袭执法记录仪长镜头](https://x.com/techhalla/status/2088036921184223468) — @techhalla · `Seedance 2.5` · 来源 `learnprompt`
+- [90 年代复古 VHS 健身 Vlog](https://x.com/you1873118/status/2081218658618188267) — @you1873118 · `Seedance 2.0` · 来源 `learnprompt`
+- [里约街头误拿包裹追逐战](https://x.com/john_my07/status/2099832403305079015) — @john_my07 · `Seedance` · 来源 `learnprompt`
+- [古堡中粉发少女持矛战骨蛛](https://x.com/Just_sharon7/status/2122037876124987416) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [夕阳下黑色轿车的追逐与枪战](https://x.com/Xaroon_x/status/2107838928992489968) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [第一视角凌空组装黑色兰博基尼](https://x.com/MissDelulu9/status/2091423578197737772) — @MissDelulu9 · `Seedance/Seedance Runway` · 来源 `learnprompt`
+- [影院跃入遗迹的魔法对决](https://x.com/AvelyrahnAI/status/2105158267437548020) — @AvelyrahnAI · `Seedance` · 来源 `learnprompt`
+- [白西装绅士的霓虹节拍漫步](https://x.com/abulu8/status/2102427507861725344) — @abulu8 · `Seedance` · 来源 `learnprompt`
+- [花天狂骨枯松心中决战](https://x.com/itxabdullaa/status/2102609881677107243) — @itxabdullaa · `Seedance` · 来源 `learnprompt`
+- [废墟街头少女变身机甲击败重甲机器人](https://x.com/laviniavelle/status/2127273617645789496) — @laviniavelle · `Seedance 2.5` · 来源 `learnprompt`
+- [小女儿送上亲子画，忙碌爸爸暖心拥抱](https://x.com/Zarnab_with_Ai/status/2105974631106818101) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [时代广场雨夜街头男女激烈对打](https://x.com/ZaraIrahh/status/2119659069829189987) — @ZaraIrahh · `Seedance 2.5` · 来源 `learnprompt`
+- [高中走廊念力控场一镜](https://x.com/AiWithIqra/status/2110555340857323774) — AiWithIqra · `Seedance 2.5` · 来源 `xianyu25`
+- [蓝色圆盘动漫英雄大战](https://x.com/voxelplot/status/2083207679204331800) — @voxelplot · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [壁炉旁的小龙用魔法把少女金发变成爆炸头](https://x.com/mehwishkiran07/status/2113088659658612746) — @mehwishkiran07 · `Seedance 2.5` · 来源 `learnprompt`
+- [晨光厨房里的咖啡与早餐小插曲](https://x.com/Just_sharon7/status/2109259050726920221) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [皮克斯风格奶昔故事板动画](https://x.com/gptproto/status/2071501518679998922) — @gptproto · `Seedance 2.0` · 来源 `learnprompt`
+- [奢华酒店大堂里的刺客近身格斗](https://x.com/Xaroon_x/status/2123060264694132917) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [GPT Image 2.6 + Seedance 2.5 雪夜情侣](https://x.com/ZaraIrahh/status/2119293619282567471) — @ZaraIrahh · `Seedance GPT Image 2.6/Seedance 2.5` · 来源 `learnprompt`
+- [从石器到星际能量的飞行进化](https://x.com/itsSaira_1/status/2099728570625188123) — @itsSaira_1 · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 地下停车场格斗 30s](https://x.com/ChillaiKalan__/status/2119303534537822246) — @ChillaiKalan__ · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 2.5 深夜厨房手机实录做饭](https://x.com/AIWithRay/status/2087544594384773346) — @AIWithRay · `Seedance 2.5` · 来源 `learnprompt`
+- [绿裙女子召唤烈焰树灵迎战恶魔群](https://x.com/itsSaira_1/status/2107685928647160275) — @itsSaira_1 · `Seedance 2.5` · 来源 `learnprompt`
+- [靛蓝染坊武侠对决](https://x.com/IqrasaifiAI/status/2113420140792393980) — IqrasaifiAI · `Seedance 2.5` · 来源 `xianyu25`
+- [天台少女以念力夺回项链、震慑霸凌者](https://x.com/Just_sharon7/status/2111459728216015154) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [@@=场景：严格参考悬崖废墟平台和未来城市夜景。废金属标准球台居中，周围有货箱、机械、电缆、发电机、轮胎、信号杆、管线、破布、粉紫矿物；远城灯火在薄雾中散焦，偶有飞](https://x.com/df_reno/status/2087157870895001791) — df_reno · `Seedance 2.5` · 来源 `xianyu25`
+- [黑暗骑士再起：洛杉矶直升机摩托追逐](https://x.com/neuralshockwave/status/2112724921487102084) — neuralshockwave · `Seedance 2.5` · 来源 `xianyu25`
+- [首尔秋日咖啡馆翻车Vlog](https://x.com/Ciri_ai/status/2094706780114952303) — @Ciri_ai · `Seedance` · 来源 `learnprompt`
+- [韩国束草渔村清晨探访](https://x.com/oggii_0/status/2095029762070900919) — @oggii_0 · `Seedance` · 来源 `learnprompt`
+- [仓库格斗：博美犬闯入武术大战](https://x.com/Adnan_Ai2/status/2112722878567444940) — Adnan_Ai2 · `Seedance 2.5` · 来源 `xianyu25`
+- [负伤女子与哥特教堂中的魔法异象](https://x.com/itsSaira_1/status/2110223060066521421) — @itsSaira_1 · `Seedance 2.5` · 来源 `learnprompt`
+- [空气净化器高端广告片（全文提示词）](https://x.com/Strength04_X/status/2109953303249621262) — Strength04_X · `Seedance 2.5` · 来源 `xianyu25`
+- [Try it here](https://x.com/SyntheSarah/status/2091007759130988559) — SyntheSarah · `Seedance 2.5` · 来源 `xianyu25`
+- [圆形竞技场少女枪战控场](https://x.com/Adnan_Ai2/status/2112364321502384575) — Adnan_Ai2 · `Seedance 2.5` · 来源 `xianyu25`
+- [绘画风水下沉船追逐](https://x.com/churvikv/status/2083161483349832163) — churvikv · `Seedance 2.5` · 来源 `xianyu25`
+- [Supermodel Woman Wrestling](https://x.com/MusicSatire/status/2085852721853432306) — MusicSatire · `Seedance 2.5` · 来源 `xianyu25`
+- [商场丧尸爆发中的保安与幸存者](https://x.com/auqibhabib/status/2104107269206237325) — @auqibhabib · `Seedance` · 来源 `learnprompt`
+- [雨中寺庙武术史诗](https://x.com/baqiceloudezhu/status/2083105322919731519) — baqiceloudezhu · `Seedance 2.5` · 来源 `xianyu25`
+- [校园霸凌反击武打短片](https://x.com/Just_sharon7/status/2109975160623378737) — Just_sharon7 · `Seedance 2.5` · 来源 `xianyu25`
+- [误入乡间小路邂逅宁静村庄](https://x.com/nawalsehar/status/2100801502990516476) — @nawalsehar · `Seedance` · 来源 `learnprompt`
+- [晨雾都市女孩获得座驾](https://x.com/im_shahid7/status/2111834601396342919) — im_shahid7 · `Seedance 2.5` · 来源 `xianyu25`
+- [女子梳妆后戴上粉色墨镜回眸](https://x.com/Caden_Flux/status/2106000754922184872) — @Caden_Flux · `Seedance 2.0` · 来源 `learnprompt`
+- [电影感滑翔伞旅行 Vlog](https://x.com/Goodmanprotocol/status/2081028788771815678) — @Goodmanprotocol · `Seedance 2.0` · 来源 `learnprompt`
+- [Martial Scene Swap: Cold Weapon Duel](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25cap_005) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [躲进木桶一路滚下山的海盗逃亡](https://x.com/NVTDanh/status/2089675418878329009) — @NVTDanh · `Seedance/Seedance Midjourney` · 来源 `learnprompt`
+- [高中餐厅少女觉醒翡翠超能力](https://x.com/Strength04_X/status/2096147092188311749) — @Strength04_X · `Seedance` · 来源 `learnprompt`
+- [少女与白狼的魔境之旅](https://x.com/ayzalnooor24521/status/2100036712873488488) — @ayzalnooor24521 · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [白领晨间咖啡穿越恐龙世界](https://x.com/Elvorya/status/2105171530703413334) — @Elvorya · `Seedance` · 来源 `learnprompt`
+- [雪崖上黑衣与银甲女武士对决](https://x.com/Just_sharon7/status/2117569022690762832) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [两个哭闹萌娃与疲惫爸爸的家庭喜剧](https://x.com/Zarnab_with_Ai/status/2114684135327633478) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [武侠客栈饺子对决](https://x.com/johnAGI168/status/2083430135152209926) — johnAGI168 · `Seedance 2.5` · 来源 `xianyu25`
+- [武士猫 vs 哈士奇功夫舞斗](https://x.com/Soaima_Ai/status/2113107241633300790) — Soaima_Ai · `Seedance 2.5` · 来源 `xianyu25`
+- [Dreamina Official Seedance 2.6 Multimodal Reference & Action Reel](https://x.com/dreamina_ai/status/2133910285727756380) — @dreamina_ai · `Seedance 2.6` · 来源 `hf`
+- [十二小时航班后机场补妆翻车](https://x.com/AIwithSynthia/status/2112153909892714880) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [林间守护者循灯发现古树秘境](https://x.com/itxabdullaa/status/2107792780395458733) — @itxabdullaa · `Seedance 2.5` · 来源 `learnprompt`
+- [咖啡厅蛋糕洒落后西装男血泊倒地](https://x.com/Just_sharon7/status/2121594031582908684) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [便利店薯片货架搞笑追逐](https://x.com/ItsMaryamAi/status/2112359424648265841) — ItsMaryamAi · `Seedance 2.5` · 来源 `xianyu25`
+- [魔法学院女巫与小生物八场戏](https://x.com/Adnan_Ai2/status/2110546385988919354) — Adnan_Ai2 · `Seedance 2.5` · 来源 `xianyu25`
+- [练习生的手持录像日记](https://x.com/doctorwasif/status/2085224480155279563) — @doctorwasif · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Seedance 2.5 蜘蛛反英雄游戏角色选择UI动画](https://x.com/pratishhhhh/status/2085679073632882880) — @pratishhhhh · `Seedance 2.5` · 来源 `learnprompt`
+- [首尔商场女子反击挑衅男的滑稽闹剧](https://x.com/AIwithkhan/status/2111296614904336739) — @AIwithkhan · `Seedance 2.5` · 来源 `learnprompt`
+- [无声手语之恋](https://x.com/abulu8/status/2092917994251075961) — @abulu8 · `Seedance` · 来源 `learnprompt`
+- [一滴不洒：80年代港风雨夜茶摊宗师打戏（30秒5图参考）](https://github.com/BeatAPI/awesome-seedance-2-6-prompts/blob/main/data/cases.json) — @MaAyyoub · `Seedance 2.6` · 来源 `beatapi`
+- [河狸与猩猩的水果大战](https://x.com/Zarnab_with_Ai/status/2105256819623129130) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [Bamboo Toy Car Transformation Vlog](https://x.com/john87445528/status/2084644638724395138) — @john87445528 · `Seedance 2.5` · 来源 `learnprompt`
+- [韩国夏夜市场的烧烤初尝](https://x.com/aiwithaly/status/2092843818664313185) — @aiwithaly · `Seedance` · 来源 `learnprompt`
+- [摩托手飞跃坍塌的金门大桥](https://x.com/Xaroon_x/status/2121182211361619988) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [十秒自救的女巫把自己变成了鸭子](https://x.com/AIwithNatalia/status/2089170554725265625) — @AIwithNatalia · `Seedance` · 来源 `learnprompt`
+- [Stormy Beach Cinematic Action Scene](https://x.com/YourAlphaMom/status/2097754490652754080) — YourAlphaMom · `Seedance 2.5` · 来源 `xianyu25`
+- [深夜拉面店时间停住，唯独食客继续吃面](https://x.com/techhalla/status/2118018432515903926) — @techhalla · `Seedance` · 来源 `learnprompt`
+- [幼儿开门学字母与单词](https://x.com/Zarnab_with_Ai/status/2104764823091490851) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [紫发女巫在暴雨古堡召唤水兽迎敌](https://x.com/laviniavelle/status/2107333176985317886) — @laviniavelle · `Seedance 2.5` · 来源 `learnprompt`
+- [复古餐厅时间冻结与倒放](https://x.com/techhalla/status/2083389002552664385) — @techhalla · `Seedance 2.5` · 来源 `learnprompt`
+- [Live-Action TV Commercial](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_012) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [地穴盐擂上蓝衣拳手对决巨汉](https://x.com/Mavern_0x/status/2126034759981699475) — @Mavern_0x · `Seedance 2.5/Seedance Sora` · 来源 `learnprompt`
+- [女子车手险胜山地自行车决赛](https://x.com/nawalsehar/status/2094294374381441152) — @nawalsehar · `Seedance` · 来源 `learnprompt`
+- [Seedance：缘一 VS 百鬼 ⚔️💥](https://x.com/Chengzilhy/status/2102586866302345657) — @Chengzilhy · `Seedance` · 来源 `learnprompt`
+- [实验室寄生体感染突袭](https://x.com/auqibhabib/status/2099725768310009982) — @auqibhabib · `Seedance` · 来源 `learnprompt`
+- [女骑手在海岸公路伸手触碰黑豹](https://x.com/itsSaira_1/status/2121817354279510226) — @itsSaira_1 · `Seedance 2.5` · 来源 `learnprompt`
+- [Red Hooded Mech Soldier In Desert Ruins](https://x.com/LudovicCreator/status/2084217894926258534) — LudovicCreator · `Seedance 2.5` · 来源 `xianyu25`
+- [紫发少女的校园篮球馆超能决战](https://x.com/AiwithElisia/status/2092484929523482818) — @AiwithElisia · `Seedance` · 来源 `learnprompt`
+- [青袍女僵尸以雷电符阵迎战妖兽](https://x.com/itsshara_ai/status/2128814137581125744) — @itsshara_ai · `Seedance 2.5` · 来源 `learnprompt`
+- [夏日度假村滑水道 Vlog](https://x.com/Chengzilhy/status/2083096545772405088) — Chengzilhy · `Seedance 2.5` · 来源 `xianyu25`
+- [废城街头的砍刀求生战](https://x.com/Xaroon_x/status/2116043962465079357) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [青蛙帽宝宝溜出婴儿床吓到爸爸](https://x.com/Zarnab_with_Ai/status/2117812036126257293) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [台北旧巷里的夏日晚行](https://x.com/harboriis/status/2097564633242779830) — @harboriis · `Seedance` · 来源 `learnprompt`
+- [1.1. Hollywood Professional Racing Movie Style](https://x.com/johnAGI168/status/2020515830874636716?s=20) — johnAGI168 · `Seedance 2.0` · 来源 `zerolu`
+- [双马尾女孩觉醒紫光力量反击霸凌](https://x.com/sipteaandcoffee/status/2105973783597350946) — @sipteaandcoffee · `Seedance 2.5` · 来源 `learnprompt`
+- [凌晨三点十七分，监控里出现另一个自己](https://x.com/navi_Ai2/status/2118712307001798888) — @navi_Ai2 · `Seedance 2.5` · 来源 `learnprompt`
+- [Boa Hancock Water Obstacle Race Prompt](https://x.com/Chengzilhy/status/2087458506123465088) — Chengzilhy · `Seedance 2.5` · 来源 `xianyu25`
+- [京都女孩的平凡一日](https://x.com/Just_sharon7/status/2096109540924141746) — @Just_sharon7 · `Seedance` · 来源 `learnprompt`
+- [30s Rainy Tea Master Fight Using 5 Multimodal Reference Sheets](https://x.com/MaAyyoub/status/2133274670426116439) — @MaAyyoub · `Seedance 2.6` · 来源 `hf`
+- [韩国惊悚片电梯恐怖续写提示词](https://x.com/navi_Ai2/status/2115811148796678209) — @navi_Ai2 · `Seedance 2.5` · 来源 `learnprompt`
+- [日本教室里的丧尸突袭](https://x.com/AIwithkhan/status/2100575957451153626) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [粉衣女侠在古殿中腾空御金光](https://x.com/aynellex/status/2108422475730309602) — @aynellex · `Seedance 2.5` · 来源 `learnprompt`
+- [火山爆发变成爆米花海](https://x.com/ElsaSofia__AI/status/2104753404627268008) — @ElsaSofia__AI · `Seedance` · 来源 `learnprompt`
+- [蛋白奶昔 UGC 广告](https://x.com/ivannaneuro_ai/status/2083193349549314298) — ivannaneuro_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [大巴扎特技追逐](https://x.com/artovista/status/2083199688614797714) — artovista · `Seedance 2.5` · 来源 `xianyu25`
+- [Midjourney v8.2 + GPT Image 2](https://x.com/aimikoda/status/2085803816553685091) — aimikoda · `Seedance 2.5` · 来源 `xianyu25`
+- [东京高速粉色喷气拖拉机狂飙](https://x.com/laviniavelle/status/2100806296949903511) — @laviniavelle · `Seedance` · 来源 `learnprompt`
+- [蓝色浴衣少女的夏日祭烟火夜](https://x.com/nawalsehar/status/2095743606698979637) — @nawalsehar · `Seedance` · 来源 `learnprompt`
+- [I’m genuinely impressed by how well Seedance 2.5 keeps the geography intact here！😍](https://x.com/VeraVCreates/status/2087005484146635022) — VeraVCreates · `Seedance 2.5` · 来源 `xianyu25`
+- [Duration: 20s | 16:9 | 24fps](https://x.com/tanabe_fragm/status/2083351092411445413) — tanabe_fragm · `Seedance 2.5` · 来源 `xianyu25`
+- [陨石中的装甲战士迎战机器人与第二次天降危机](https://x.com/NoOneIsHere2603/status/2106981270085656888) — @NoOneIsHere2603 · `Seedance 2.5` · 来源 `learnprompt`
+- [神话战士电影级 VFX 展示](https://x.com/noorwithwifi/status/2079150941648150607) — @noorwithwifi · `Seedance 2.0` · 来源 `learnprompt`
+- [竖版沉浸式枕边轻吻害羞对视](https://x.com/johnAGI168/status/2110709408661479760) — johnAGI168 · `Seedance 2.5` · 来源 `xianyu25`
+- [闭眼粉妆移至红唇与指尖近景](https://x.com/bobolv235824/status/2128119887948329117) — @bobolv235824 · `Seedance` · 来源 `learnprompt`
+- [一口汽水飞入果味天空](https://x.com/ShamiWeb3/status/2096388928416919829) — @ShamiWeb3 · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [Rain-Soaked Warehouse Fight Scene](https://x.com/JasonHeatony7/status/2088369662295695610) — JasonHeatony7 · `Seedance 2.5` · 来源 `xianyu25`
+- [雨天出门的意外小冒险](https://x.com/CaliraVal/status/2101908933078310950) — @CaliraVal · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 韩国女生露营 vlog 30s](https://x.com/saniaspeaks_/status/2119291884556169419) — @saniaspeaks_ · `Seedance 2.5` · 来源 `learnprompt`
+- [云海坠落宇航员唤醒巨型飞船](https://x.com/Xaroon_x/status/2101313046383821093) — @Xaroon_x · `Seedance` · 来源 `learnprompt`
+- [K-Pop 偶像一日录像机蒙太奇](https://x.com/doctorwasif/status/2083418162331345309) — doctorwasif · `Seedance 2.5` · 来源 `xianyu25`
+- [彩铅武士大闹书桌后归位](https://x.com/abulu8/status/2101376938258624640) — @abulu8 · `Seedance` · 来源 `learnprompt`
+- [Product Commercial Study 855712](https://x.com/bmx_ai13/status/2086166303425855712) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [走廊视频续写](https://x.com/Framer_X/status/2083213461824410026) — Framer_X · `Seedance 2.5` · 来源 `xianyu25`
+- [Ultra-realistic spontaneous vertical handheld footage recorded during fighting in](https://x.com/_STARPAR/status/2087131232945459303) — _STARPAR · `Seedance 2.5` · 来源 `xianyu25`
+- [晨光卧室里的母子拥抱](https://x.com/Zarnab_with_Ai/status/2104162259065086147) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [曼哈顿街头重力翻转的出租车追逐](https://x.com/Xaroon_x/status/2124806317655138351) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [梵高色板短片制作四步全提示词](https://x.com/hfranques_cine/status/2110695292505076210) — hfranques_cine · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国山村女大学生通勤日记](https://x.com/nawalsehar/status/2101906866921955737) — @nawalsehar · `Seedance` · 来源 `learnprompt`
+- [沙漠机甲轨道炮贯穿砂岩尖塔](https://x.com/yourPlugAI/status/2119085273304776971) — @yourPlugAI · `Seedance 2.5` · 来源 `learnprompt`
+- [智能手机旅行 Vlog：日本武道馆体验](https://x.com/SimplyAnnisa/status/2093978574692679983) — @SimplyAnnisa · `Seedance 2.5` · 来源 `learnprompt`
+- [亡母来电阻止雨夜山路车祸](https://x.com/RuzainaMeer/status/2097193955230405007) — @RuzainaMeer · `Seedance` · 来源 `learnprompt`
+- [季风雨夜里忙碌的茶摊](https://x.com/Dheepanratnam/status/2087052653549305933) — @Dheepanratnam · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Seedance 仙侠飞行特效提示词](https://x.com/GrayNoteLab/status/2117525735158276381) — @GrayNoteLab · `Seedance 2.0` · 来源 `learnprompt`
+- [女高中生盗取钻石项链逃上列车](https://x.com/saniaspeaks_/status/2099700182388801793) — @saniaspeaks_ · `Seedance` · 来源 `learnprompt`
+- [1980s Japanese Game-Show Obstacle Course Broadcast](https://x.com/Naiknelofar788/status/2088690280979718295) — Naiknelofar788 · `Seedance 2.5` · 来源 `xianyu25`
+- [Made With Seedance 2.5 in](https://x.com/AllaAisling/status/2086993468677668920) — AllaAisling · `Seedance 2.5` · 来源 `xianyu25`
+- [Fight Test Same Prompt For All Seedance Models](https://x.com/Dani__oros/status/2086247019157565524) — Dani__oros · `Seedance 2.5` · 来源 `xianyu25`
+- [《寻找李连杰》Seedance 2.6 动作迁移武打短片（3分36秒）](https://x.com/CuiMao/status/2133056097275797732) — @CuiMao · `Seedance 2.6` · 来源 `hf`
+- [舞蹈室里对镜练舞的年轻女孩](https://x.com/mehvishs25/status/2129428168599855445) — @mehvishs25 · `Seedance 2.5` · 来源 `learnprompt`
+- [霓虹夜幕下的屋顶金库劫案](https://x.com/doctorwasif/status/2100181300049232193) — @doctorwasif · `Seedance` · 来源 `learnprompt`
+- [暮色雨林中的狼人变身与巨兽决斗](https://x.com/Xaroon_x/status/2116895635114717388) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [夏季饮品商业电影感短片](https://x.com/AIwithSynthia/status/2081383131668701519) — @AIwithSynthia · `Seedance 2.0` · 来源 `learnprompt`
+- [少女以粉色闪电激战曼哈顿巨型章鱼](https://x.com/itsSaira_1/status/2107349100698259868) — @itsSaira_1 · `Seedance 2.5` · 来源 `learnprompt`
+- [八十年代肥皂剧风浪漫短剧](https://x.com/craftian_keskin/status/2110682848726339785) — craftian_keskin · `Seedance 2.5` · 来源 `xianyu25`
+- [游乐园时间静止：假牙恶作剧](https://x.com/aiwarts?gc=doc2-time-freeze-park) — 卡尔 · `Seedance 2.5` · 来源 `learnprompt`
+- [雨夜唐人街少林老僧金刃破围](https://x.com/yourPlugAI/status/2120375618294469004) — @yourPlugAI · `Seedance 2.5` · 来源 `learnprompt`
+- [→ Zero uncanny valley](https://x.com/magnific/status/2086795511152152696) — magnific · `Seedance 2.5` · 来源 `xianyu25`
+- [艾莎午夜烘焙可颂与空咖啡杯](https://x.com/ElsaSofia__AI/status/2095105440392818697) — @ElsaSofia__AI · `Seedance` · 来源 `learnprompt`
+- [科普 9](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/12-user-work-9-科普) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [青春机车竞速回忆](https://x.com/johnAGI168/status/2071973758294749672) — johnAGI168 · `Seedance 2.5` · 来源 `xianyu25`
+- [红帆船勇士对抗漩涡巨人](https://x.com/MadMax_Series/status/2093000650938335426) — @MadMax_Series · `Seedance` · 来源 `learnprompt`
+- [男友视角的关西MiniDV旅行回忆](https://x.com/oggii_0/status/2099002039141626186) — @oggii_0 · `Seedance` · 来源 `learnprompt`
+- [定格油画动画](https://x.com/ai_animer/status/2078023536992735573) — @ai_animer · `Seedance 2.0` · 来源 `learnprompt`
+- [雪中神社的浪人与纸鹤决斗](https://x.com/yourPlugAI/status/2092269036167934445) — @yourPlugAI · `Seedance` · 来源 `learnprompt`
+- [粉发少女黄昏港口逃脱武装追击](https://x.com/Just_sharon7/status/2119088751699763477) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [安卓酒保安慰心碎顾客](https://x.com/abulu8/status/2109960599027535945) — abulu8 · `Seedance 2.5` · 来源 `xianyu25`
+- [雨夜咖啡馆的背叛对峙](https://x.com/AIwithSynthia/status/2096604916014023117) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.6 vs 2.5 High-Intensity Fight Choreography Reel](https://x.com/alifcoder/status/2133657317455642702) — @alifcoder · `Seedance 2.6` · 来源 `hf`
+- [4.1. Surrealistic Documentary Style](https://x.com/johnAGI168/status/2020788951678607813?s=20) — johnAGI168 · `Seedance 2.0` · 来源 `zerolu`
+- [铜发女子在阳光玻璃温室中跳韩流舞](https://x.com/Chaemate_/status/2110278863691325907) — @Chaemate_ · `Seedance 2.5` · 来源 `learnprompt`
+- [黏土龙烤火的定格短片](https://x.com/magnific/status/2086771389479227781) — @magnific · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [少女携信穿越镜像威尼斯](https://x.com/laviniavelle/status/2101881835290845251) — @laviniavelle · `Seedance` · 来源 `learnprompt`
+- [两段镜头接起的晨练日记](https://x.com/ElsaSofia__AI/status/2092207601991999741) — @ElsaSofia__AI · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [梅林元素功夫表演](https://x.com/aimikoda/status/2054460932068200517) — @aimikoda · `Seedance 2.0/Seedance Veo/Seedance Kling` · 来源 `learnprompt`
+- [受欺凌少女在神社庭院御风反击](https://x.com/Chaemate_/status/2107786193085882582) — @Chaemate_ · `Seedance 2.5` · 来源 `learnprompt`
+- [韩国女孩的台湾旅行三十秒](https://x.com/Just_sharon7/status/2099847404266918037) — @Just_sharon7 · `Seedance` · 来源 `learnprompt`
+- [1977 波士顿丧尸爆发](https://x.com/Bou_bee/status/2083092357248106686) — @Bou_bee · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [GPT Image 2 + Seedance 真人实拍混二维手绘动画](https://x.com/Sairah_0/status/2089556355384512991) — @Sairah_0 · `Seedance/Seedance GPT Image` · 来源 `learnprompt`
+- [屠龙断岳 🆚 倚天涤尘🔪](https://x.com/johnAGI168/status/2086814865922965824) — johnAGI168 · `Seedance 2.5` · 来源 `xianyu25`
+- [女大学生在意外降雪的清晨踏雪上学](https://x.com/nawalsehar/status/2107345257495138416) — @nawalsehar · `Seedance 2.5` · 来源 `learnprompt`
+- [疾驰列车上的英雄决战](https://x.com/abulu8/status/2099790126629208401) — @abulu8 · `Seedance` · 来源 `learnprompt`
+- [日本乡村车站盗窃逃亡](https://x.com/AIwithkhan/status/2099464101525393596) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [前排女孩记录狂热演唱会](https://x.com/Diplomeme/status/2102613869365772296) — @Diplomeme · `Seedance` · 来源 `learnprompt`
+- [狗狗抢镜的镜前自拍](https://x.com/Strength04_X/status/2097616213371478242) — @Strength04_X · `Seedance` · 来源 `learnprompt`
+- [I honestly didn't expect Seedance 2.5 to hold this together so well.😍](https://x.com/VeraVCreates/status/2087004800462557485) — VeraVCreates · `Seedance 2.5` · 来源 `xianyu25`
+- [校园阵雨中的一把伞](https://x.com/nawalsehar/status/2096832969453543579) — @nawalsehar · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Action Dialogue Test: 'Shoot! Just Like I Taught You!'](https://x.com/BubbleBrain/status/2133753335291490786) — @BubbleBrain · `Seedance 2.6` · 来源 `hf`
+- [艾莎的欧洲城市夏日漫步](https://x.com/ElsaSofia__AI/status/2096554912448659864) — @ElsaSofia__AI · `Seedance` · 来源 `learnprompt`
+- [暗黑奇幻斗兽场双女主史诗决战：30 秒 20+ 镜头角色锁定与高速打戏实测（Seedance 2.6）](https://github.com/BeatAPI/awesome-seedance-2-6-prompts/blob/main/data/cases.json) — @GumVue · `Seedance 2.6` · 来源 `beatapi`
+- [报纸丛中的勃艮第红时尚女郎](https://x.com/AIwithNatalia/status/2103481825096278257) — @AIwithNatalia · `Seedance` · 来源 `learnprompt`
+- [月下紫晶巨剑少女与废墟法阵](https://x.com/XNXX_EN/status/2132536006666793083) — @XNXX_EN · `Seedance 2.5` · 来源 `learnprompt`
+- [耳机女英雄以念力操纵车辆击退尸潮](https://x.com/ZentrixHQ/status/2116844865279451613) — @ZentrixHQ · `Seedance 2.5` · 来源 `learnprompt`
+- [Multi-Character Ensemble Scene](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_003) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [金毛犬差一点就把球捡回来了](https://x.com/NexlowX/status/2086925555933540574) — @NexlowX · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Made possible with Seedance 2.5.](https://x.com/saniaspeaks_/status/2093552631650386343) — saniaspeaks_ · `Seedance 2.5` · 来源 `xianyu25`
+- [练习生岁月录像机蒙太奇](https://x.com/doctorwasif/status/2083539372478251247) — doctorwasif · `Seedance 2.5` · 来源 `xianyu25`
+- [迷你女子的浴室求生大逃亡](https://x.com/AIwithkhan/status/2110699529041310046) — @AIwithkhan · `Seedance 2.5` · 来源 `learnprompt`
+- [三位女孩漫游日本传统市场](https://x.com/Lianaalane/status/2093213626664706410) — @Lianaalane · `Seedance` · 来源 `learnprompt`
+- [1-Week Early Access Cinematic Showcase & Pricing Review](https://x.com/WolfRiccardo/status/2133522883905196493) — @WolfRiccardo · `Seedance 2.6` · 来源 `hf`
+- [变身蜘蛛侠：单人照片生成超英变身长镜头](https://x.com/aiwarts?gc=doc2-spiderman-transform) — 卡尔 · `Seedance 2.5` · 来源 `learnprompt`
+- [东京武士大战石巨人](https://x.com/tanabe_fragm/status/2083098671609241666) — tanabe_fragm · `Seedance 2.5` · 来源 `xianyu25`
+- [迷你厨师的煎饼大冒险](https://x.com/AIwithSynthia/status/2105129836750786993) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [第一次世界大战空战电影](https://x.com/df_reno/status/2083482898129449091) — df_reno · `Seedance 2.5` · 来源 `xianyu25`
+- [沙漠公路未来飞车空中追逐](https://x.com/Soaima_Ai/status/2112182974062166442) — Soaima_Ai · `Seedance 2.5` · 来源 `xianyu25`
+- [落日鬼镇枪手快枪解救人质](https://x.com/Xaroon_x/status/2118289645855269290) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [小樱战水晶巨狼：多风格切换与 1 秒 1 切悬崖高密度打斗实测（Seedance 2.6 vs 2.5 同图同词对比）](https://github.com/BeatAPI/awesome-seedance-2-6-prompts/blob/main/data/cases.json) — @akiyoshisan · `Seedance 2.6` · 来源 `beatapi`
+- [首尔巷弄里女子关切走近女学生](https://x.com/ayzalnooor24521/status/2106974434234138683) — @ayzalnooor24521 · `Seedance 2.5` · 来源 `learnprompt`
+- [法式牛角包制作过程](https://x.com/TechieBySA/status/2053523775702925768) — @TechieBySA · `Seedance 2.0/Seedance Veo/Seedance Kling` · 来源 `learnprompt`
+- [雨夜霓虹惊悚片](https://x.com/jerrod_lew/status/2083170370870477083) — jerrod_lew · `Seedance 2.5` · 来源 `xianyu25`
+- [洗澡时快递上门，男子裹毛巾赶到门口](https://x.com/AIwithZeeshi/status/2107317166995546481) — @AIwithZeeshi · `Seedance 2.5` · 来源 `learnprompt`
+- [Frozen Diner Breakfast Heist](https://x.com/techhalla/status/2085313653662707968) — techhalla · `Seedance 2.5` · 来源 `xianyu25`
+- [微缩女子穿越巨型超市的冒险](https://x.com/AIwithkhan/status/2111657888733442529) — @AIwithkhan · `Seedance 2.5` · 来源 `learnprompt`
+- [巴黎顶层公寓里的五套时装造型](https://x.com/codewithhajra/status/2117859525734674842) — @codewithhajra · `Seedance 2.5` · 来源 `learnprompt`
+- [韩式烤肉烹饪流程](https://x.com/Strength04_X/status/2070471862522695793) — @Strength04_X · `Seedance 2.0` · 来源 `learnprompt`
+- [韩国武术庭院中的女武者](https://x.com/AIwithMinal/status/2100444829880914240) — @AIwithMinal · `Seedance` · 来源 `learnprompt`
+- [越南神话海战](https://x.com/Xizital/status/2083117163909710053) — Xizital · `Seedance 2.5` · 来源 `xianyu25`
+- [自行车快递员穿梭都市](https://x.com/Elvorya/status/2102622012351131832) — @Elvorya · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 Is Getting Scary Good At Ugc](https://x.com/ImaStudio_ai/status/2087363557717671983) — ImaStudio_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [黑鳞巨龙掠过中世纪古城市集](https://x.com/AIwithZeeshi/status/2117835941050224975) — @AIwithZeeshi · `Seedance 2.5` · 来源 `learnprompt`
+- [首尔清晨小馆的泡菜汤时光](https://x.com/Just_sharon7/status/2104819017655648545) — @Just_sharon7 · `Seedance` · 来源 `learnprompt`
+- [地铁末班车丧尸爆发](https://x.com/manibuildsAI/status/2113288076932108770) — manibuildsAI · `Seedance 2.5` · 来源 `xianyu25`
+- [Live-Action Fantasy Soul Sword Vs Soul Hammer](https://x.com/louis_vuis/status/2089153438366232919) — louis_vuis · `Seedance 2.5` · 来源 `xianyu25`
+- [一本书和一个健身球引发的走廊闹剧](https://x.com/Naiknelofar788/status/2086137358358040994) — @Naiknelofar788 · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [萌宠自拍变小猫突袭现场](https://x.com/Strength04_X/status/2096540586866270337) — @Strength04_X · `Seedance` · 来源 `learnprompt`
+- [拖拉机舞动作迁移](https://x.com/TanLuAI/status/2083109850985468125) — @TanLuAI · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [霓虹雨夜能量核心劫掠](https://x.com/AIwithWania/status/2104539047213576643) — @AIwithWania · `Seedance` · 来源 `learnprompt`
+- [日本高中感染者围困逃生](https://x.com/SadiaMalik182/status/2102278921161208273) — @SadiaMalik182 · `Seedance` · 来源 `learnprompt`
+- [Made with Seedance 2.5 cinematic visuals, realistic physics, and insane VFX.](https://x.com/NoOneIsHere2603/status/2087048124523254024) — NoOneIsHere2603 · `Seedance 2.5` · 来源 `xianyu25`
+- [1970 年代地中海女性纪录片](https://x.com/hey_am_cherry/status/2083561941004685471) — @hey_am_cherry · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Character Multi-Scene Travel](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_030) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [三位闺蜜的精品店购物与绿裙试穿](https://x.com/AIwithWania/status/2108420649467457557) — @AIwithWania · `Seedance 2.5` · 来源 `learnprompt`
+- [Bundy 一家棒球提示词试跑](https://x.com/neuralshockwave/status/2113422236719907283) — neuralshockwave · `Seedance 2.5` · 来源 `xianyu25`
+- [John Wick 对决金正恩动画](https://x.com/TechieBySA/status/2112222038396211614) — TechieBySA · `Seedance 2.5` · 来源 `xianyu25`
+- [青柠西装女子静立躁动人群](https://x.com/john_my07/status/2100115896111161691) — @john_my07 · `Seedance` · 来源 `learnprompt`
+- [6.3. Chinese Viral CEO Drama Style (Vertical Format)](https://x.com/johnAGI168/status/2020688711172620665?s=20) — johnAGI168 · `Seedance 2.0` · 来源 `zerolu`
+- [高中走廊少女超能力觉醒](https://x.com/itsSaira_1/status/2102994561144434785) — @itsSaira_1 · `Seedance` · 来源 `learnprompt`
+- [Stylized RPG Boss Battle Parody: Dad LV 100](https://x.com/Grow_withAI/status/2133653757787619571) — @Grow_withAI · `Seedance 2.6` · 来源 `hf`
+- [粉发女孩的夜间体能训练挑战](https://x.com/Just_sharon7/status/2104153857542553754) — @Just_sharon7 · `Seedance` · 来源 `learnprompt`
+- [拆解爆款圣诞老人短片并补全结局](https://x.com/tec_aryan/status/2133594838285332682) — @tec_aryan · `Seedance 2.0` · 来源 `learnprompt`
+- [三位闺蜜的野生动物园欢乐游记](https://x.com/AIwithWania/status/2106971093592691077) — @AIwithWania · `Seedance 2.5` · 来源 `learnprompt`
+- [因為現在可以無限用 來生成 720P 15秒短片, 所以, 便聽 勸](https://x.com/Langby2/status/2086168781236388128) — Langby2 · `Seedance 2.5` · 来源 `xianyu25`
+- [Tri-Color Silhouette Action Piece in White, Black & Red](https://x.com/KanaWorks_AI/status/2133916962069873035) — @KanaWorks_AI · `Seedance 2.6` · 来源 `hf`
+- [西部复仇短片：红衣枪手对峙骷髅面具](https://x.com/craftian_keskin/status/2112504100101456038) — craftian_keskin · `Seedance 2.5` · 来源 `xianyu25`
+- [双人 K-pop MV 逐镜分镜](https://x.com/Just_sharon7/status/2083422886686031982) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [喜马拉雅寺院武侠奇幻对决](https://x.com/ElsaSofia__AI/status/2112727017368191409) — ElsaSofia__AI · `Seedance 2.5` · 来源 `xianyu25`
+- [女警在荒漠峡谷追捕飞车逃犯](https://x.com/aiwithaly/status/2112391782164287977) — @aiwithaly · `Seedance 2.5` · 来源 `learnprompt`
+- [韩国夏日骑车购物日常](https://x.com/nawalsehar/status/2093215704946467157) — @nawalsehar · `Seedance` · 来源 `learnprompt`
+- [蓝发女武者在昏暗仓库迎战群敌](https://x.com/MissDelulu9/status/2114222496769864105) — @MissDelulu9 · `Seedance 2.5` · 来源 `learnprompt`
+- [韩国乡村骑行与溪边分享](https://x.com/nawalsehar/status/2099368044287947194) — @nawalsehar · `Seedance` · 来源 `learnprompt`
+- [沙漠悬浮板遗迹穿越](https://x.com/digitalwindai/status/2083219991856304394) — digitalwindai · `Seedance 2.5` · 来源 `xianyu25`
+- [精灵村落天降裁决焦林雷光激战](https://x.com/Cia0_exe/status/2110929553162133823) — Cia0_exe · `Seedance 2.5` · 来源 `xianyu25`
+- [神秘学独角动画短片](https://x.com/Sen_Jyu00/status/2083141723493150999) — Sen_Jyu00 · `Seedance 2.5` · 来源 `xianyu25`
+- [古风舞者人物传记](https://x.com/MrLarus/status/2083558691895209987) — @MrLarus · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [韩国女生在中国庭院学功夫](https://x.com/saniaspeaks_/status/2093665693015388426) — @saniaspeaks_ · `Seedance` · 来源 `learnprompt`
+- [CapCut JP Early Seedance 2.6 Character & Motion Stability Test](https://x.com/KanaWorks_AI/status/2133915447800287734) — @KanaWorks_AI · `Seedance 2.6` · 来源 `hf`
+- [写实风格中国辣条商业广告](https://x.com/kentdhani/status/2080945278392406294) — @kentdhani · `Seedance 2.0` · 来源 `learnprompt`
+- [韩高中霸凌变超自然反击](https://x.com/AiWithSaira/status/2112367469973450820) — AiWithSaira · `Seedance 2.5` · 来源 `xianyu25`
+- [expression, motion, light. different class from 2.0.](https://x.com/Iancu_ai/status/2085751213534937224) — Iancu_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [Berry splash loop](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-47-berry-splash-loop) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [南极冰海中的女旅者与企鹅](https://x.com/ChillaiKalan__/status/2128022699192803586) — @ChillaiKalan__ · `Seedance 2.5` · 来源 `learnprompt`
+- [可控编辑 3 输出](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/35-prompt-comparison-3-output) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [露天擂台上的卡波耶拉与功夫](https://x.com/pyona_ai/status/2086824785628262757) — @pyona_ai · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [产检焦虑的父亲与黄书包宝宝](https://x.com/Zarnab_with_Ai/status/2120348100263035383) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [黑衣女剑士街头迎战巨型角兽](https://x.com/laviniavelle/status/2125096392628560268) — @laviniavelle · `Seedance 2.5` · 来源 `learnprompt`
+- [飞踢转场奔向午夜机车](https://x.com/Just_sharon7/status/2099332819768291755) — @Just_sharon7 · `Seedance` · 来源 `learnprompt`
+- [雨夜便利店外，女子巧退三名恶汉](https://x.com/aiwithaly/status/2106981702677451248) — @aiwithaly · `Seedance 2.5` · 来源 `learnprompt`
+- [金翼少女与钢铁侠的高空交锋](https://x.com/itsSaira_1/status/2103734886511128914) — @itsSaira_1 · `Seedance` · 来源 `learnprompt`
+- [夜街橡胶脸搞怪变形](https://x.com/johnAGI168/status/2091182791467684197) — @johnAGI168 · `Seedance` · 来源 `learnprompt`
+- [捡到钱立刻花掉的街头反转喜剧](https://x.com/john87445528/status/2097656268856905862) — @john87445528 · `Seedance` · 来源 `learnprompt`
+- [凌晨三点法国夜生活 POV](https://x.com/patrickassale/status/2083470287954399523) — patrickassale · `Seedance 2.5` · 来源 `xianyu25`
+- [首尔清晨铁道旁的女孩](https://x.com/Ciri_ai/status/2091403033817272690) — @Ciri_ai · `Seedance` · 来源 `learnprompt`
+- [辣妹叼着吐司慌乱飞行通勤](https://x.com/im_shahid7/status/2096105857402699891) — @im_shahid7 · `Seedance` · 来源 `learnprompt`
+- [迷雾森林中的女小丑挥棒击碎南瓜灯](https://x.com/iam_mian7/status/2116450954296074371) — @iam_mian7 · `Seedance 2.5` · 来源 `learnprompt`
+- [乌鸦拥抱灰猫后结伴同行](https://x.com/soulful__ai/status/2103056454395855115) — @soulful__ai · `Seedance` · 来源 `learnprompt`
+- [黑裙女子在鬼村遭南瓜怪物追逐](https://x.com/AIwithSynthia/status/2115064426315530749) — @AIwithSynthia · `Seedance 2.5` · 来源 `learnprompt`
+- [黑衣女巫在朝鲜王朝夜市击退持刀围攻](https://x.com/soulful__ai/status/2116805070599880923) — @soulful__ai · `Seedance 2.5` · 来源 `learnprompt`
+- [银镖直穿温室花丛击中彩绘花窗](https://x.com/Aqsahere_/status/2127386601680687114) — @Aqsahere_ · `Seedance 2.5` · 来源 `learnprompt`
+- [Restaurant reaction](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-24-restaurant-reaction) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [雪夜古寺双雄决战](https://x.com/Xaroon_x/status/2098778827283394729) — @Xaroon_x · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 地下设施超写实动作戏](https://x.com/AiwithElisia/status/2089580979560337437) — @AiwithElisia · `Seedance` · 来源 `learnprompt`
+- [Created With Seedance 2.5 Prompt: Ultra-Realistic Cinematic Sci-Fi](https://x.com/Adenstar31/status/2085920085966045313) — Adenstar31 · `Seedance 2.5` · 来源 `xianyu25`
+- [Nuanced Acting Stress Test: Reacting to an Unexpected Breakup](https://x.com/BubbleBrain/status/2133915740088733748) — @BubbleBrain · `Seedance 2.6` · 来源 `hf`
+- [错巷铅笔线稿爆发格斗](https://x.com/Iancu_ai/status/2110730979073728889) — Iancu_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [微缩女子的家电卖场跑酷冒险](https://x.com/AIwithSynthia/status/2115416926092746987) — @AIwithSynthia · `Seedance 2.5` · 来源 `learnprompt`
+- [绘本生物洪水逃亡](https://x.com/AiMeowing/status/2083332412558172377) — AiMeowing · `Seedance 2.5` · 来源 `xianyu25`
+- [雨夜市集家庭动画](https://x.com/jaynwabueze/status/2083137457000775828) — jaynwabueze · `Seedance 2.5` · 来源 `xianyu25`
+- [首尔夜市街头美食：韩式动作短片](https://x.com/ItsMaryamAi/status/2112720982557261908) — ItsMaryamAi · `Seedance 2.5` · 来源 `xianyu25`
+- [棕熊幼崽驾驶复古蓝车穿越农场](https://x.com/Lianaalane/status/2099404551199809774) — @Lianaalane · `Seedance` · 来源 `learnprompt`
+- [寄居蟹 Tuck 海底寻壳故事](https://x.com/Bored2AI/status/2110757419223744722) — Bored2AI · `Seedance 2.5` · 来源 `xianyu25`
+- [High-Intensity Fight Sequence Stress Test on Seedance 2.6](https://x.com/Emr_jesy/status/2133745536692023336) — @Emr_jesy · `Seedance 2.6` · 来源 `hf`
+- [纸尿裤玩家见GTA下载还需十四小时崩溃](https://x.com/Zyvex_0x/status/2123082883556335933) — @Zyvex_0x · `Seedance 2.5` · 来源 `learnprompt`
+- [暴雨夜玻璃天桥上的红光搏斗](https://x.com/ChillaiKalan__/status/2124520687234847213) — @ChillaiKalan__ · `Seedance 2.5` · 来源 `learnprompt`
+- [Post-Apocalyptic Rocket Buggy Action](https://x.com/Zyrellix/status/2092438692820295703) — Zyrellix · `Seedance 2.5` · 来源 `xianyu25`
+- [黑色卡通霓虹巷战：兔子对决黑帮双煞](https://x.com/yourPlugAI/status/2113995327183138938) — @yourPlugAI · `Seedance 2.5` · 来源 `learnprompt`
+- [偶像腿日训练后的踉跄健身日记](https://x.com/QAiStudio/status/2102992059938587000) — @QAiStudio · `Seedance` · 来源 `learnprompt`
+- [硬核科幻动漫剪辑](https://x.com/itsPixieVerse/status/2081161446671651074) — @itsPixieVerse · `Seedance 2.0` · 来源 `learnprompt`
+- [Crystal Ball Match-Cut Beat Film](https://ark.volcengine.com/promotion?modelName=seedance-2-5) — Volcengine_Ark · `Seedance 2.5` · 来源 `xianyu25`
+- [尊严白饭胜过不义之财短片](https://x.com/ZentrixHQ/status/2111825708578214075) — ZentrixHQ · `Seedance 2.5` · 来源 `xianyu25`
+- [迷你气象员在书桌上失控造天气](https://x.com/Sheldon056/status/2127992657708462458) — @Sheldon056 · `Seedance 2.5` · 来源 `learnprompt`
+- [2003年首尔女孩买菜浇花的日常清晨](https://x.com/AIwithkhan/status/2110223635667439793) — @AIwithkhan · `Seedance 2.5` · 来源 `learnprompt`
+- [暮色霓虹废城中的机甲与异兽激战](https://x.com/laviniavelle/status/2109504064186982604) — @laviniavelle · `Seedance 2.5` · 来源 `learnprompt`
+- [5.2. Nezha and Ao Bing Ice-Fire Clash (Space-Time Folding)](https://x.com/Adam38363368936/status/2020530975072264442) — Adam38363368936 · `Seedance 2.0` · 来源 `zerolu`
+- [图书馆里被霸凌的女学生红眼觉醒反击](https://x.com/QAiStudio/status/2117947303965384993) — @QAiStudio · `Seedance 2.5` · 来源 `learnprompt`
+- [Pixar 风格海盗厨师 ASMR 喜剧短片：Seedance 2.5 逐秒分镜 Prompt](https://x.com/AiwithNomi/status/2099872759866380704) — @AiwithNomi · `Seedance` · 来源 `learnprompt`
+- [Mountain Dew Spark 涂鸦广告](https://x.com/Caden_Flux/status/2093959770579554517) — @Caden_Flux · `Seedance 2.0` · 来源 `learnprompt`
+- [女骑手穿越险峻山径抵达山谷](https://x.com/aiwithaly/status/2092111337686262077) — @aiwithaly · `Seedance` · 来源 `learnprompt`
+- [意式餐厅里的番茄酱意面风波](https://x.com/Elvorya/status/2106974836887318797) — @Elvorya · `Seedance 2.5` · 来源 `learnprompt`
+- [河畔梦幻野餐的翻车现场](https://x.com/Ciri_ai/status/2093569691830899091) — @Ciri_ai · `Seedance` · 来源 `learnprompt`
+- [森林弓箭手击退强盗救下女子](https://x.com/Xaroon_x/status/2123291707462807715) — @Xaroon_x · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 2.5 Prompt: Create A Single Continuous 15](https://x.com/bmx_ai13/status/2086208833295163421) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [粉发女学生走廊反击金发恶霸](https://x.com/Just_sharon7/status/2122318706965459290) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [金发女子高跟鞋踢出精彩进球](https://x.com/Alexneyef/status/2099607916789563863) — @Alexneyef · `Seedance` · 来源 `learnprompt`
+
+### 动漫 / 风格化（17）
+
+- [赛博装甲自由落体](https://x.com/opener_ai/status/2083542433078624470) — opener_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [白猫与青年在晨光公寓相拥](https://x.com/ayzalnooor24521/status/2096085776735912274) — @ayzalnooor24521 · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [小女孩在幼儿园认识水果与英文名称](https://x.com/Zarnab_with_Ai/status/2108381024417993043) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [故障艺术风格多维度人脸变形](https://x.com/Ushizaru_LAB/status/2081258810405175362) — @Ushizaru_LAB · `Seedance 2.0` · 来源 `learnprompt`
+- [六只萌趣雏鸟的星期动画](https://x.com/Zarnab_with_Ai/status/2107426089652117759) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [烤肉串与冰镇石榴饮的制作](https://x.com/aiwithlumi/status/2095496077764100446) — @aiwithlumi · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [5.4. X Bookmarks Pick: 10 Must-Try Animation Styles](https://x.com/Framer_X/status/2028144981631029408) — Framer_X · `Seedance 2.0` · 来源 `zerolu`
+- [日式动画风格麻婆豆腐烹饪过程](https://x.com/ozuozuai99/status/2078854293818622124) — @ozuozuai99 · `Seedance 2.0` · 来源 `learnprompt`
+- [GPT Image 2 and Seedance 2.5](https://x.com/Sairah_0/status/2087136847734734939) — Sairah_0 · `Seedance 2.5` · 来源 `xianyu25`
+- [动漫 DJ 女孩俱乐部表演](https://x.com/Yuupapa_free/status/2080550617043587535) — @Yuupapa_free · `Seedance 2.0` · 来源 `learnprompt`
+- [5.3. Otter Mecha Anime Battle (Mech vs. Octopus)](https://x.com/emollick/status/2021412306291392535?s=20) — emollick · `Seedance 2.0` · 来源 `zerolu`
+- [5.6. Tournament of Power with Famous Anime Characters](https://x.com/NACHOS2D_/status/2021295886978908547?s=20) — NACHOS2D_ · `Seedance 2.0` · 来源 `zerolu`
+- [动漫花卉书签 ASMR](https://x.com/noorwithwifi/status/2076415711375970372) — @noorwithwifi · `Seedance 2.0` · 来源 `learnprompt`
+- [手绘 2D 日本料理动画](https://x.com/riotboy2024/status/2092217560788000816) — @riotboy2024 · `Seedance 2.0` · 来源 `learnprompt`
+- [暗黑奇幻动漫召唤仪式](https://x.com/ontm0422ai/status/2080913136178397407) — @ontm0422ai · `Seedance 2.0` · 来源 `learnprompt`
+- [魔幻都市奇幻战斗动画](https://x.com/haruuraeadss/status/2080976327231107259) — @haruuraeadss · `Seedance 2.0` · 来源 `learnprompt`
+- [小鸭的森林漂流与动物伙伴相助](https://x.com/Zyrellix/status/2108047742425600244) — @Zyrellix · `Seedance 2.5` · 来源 `learnprompt`
+
+### 广告 / 商业（120）
+
+- [Photorealistic Fitness Girl Vlog](https://x.com/ModengSir/status/2089872722000269726) — ModengSir · `Seedance 2.5` · 来源 `xianyu25`
+- [Children's Science Animation](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_021) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [The Product Layer Is The Unlock. Dreamina Is](https://x.com/ColawMide/status/2084834620139614549) — ColawMide · `Seedance 2.5` · 来源 `xianyu25`
+- [Chocolate hero shot](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-17-chocolate-hero-shot) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [🚨 Seedance 2.5 Is Live And The Jump](https://x.com/robrtcode/status/2085128210052690277) — robrtcode · `Seedance 2.5` · 来源 `xianyu25`
+- [美的](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/midea.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [Zephyr: Special Isn’T Just A New Episode—It’S An](https://x.com/johnAGI168/status/2087365136801575179) — johnAGI168 · `Seedance 2.5` · 来源 `xianyu25`
+- [Ai Video Is Starting To Feel Like A](https://x.com/xIrissy/status/2084743818939977818) — xIrissy · `Seedance 2.5` · 来源 `xianyu25`
+- [The Standout Feature Is Omni Reference. You Can](https://x.com/I_amShiti/status/2084135846727586267) — I_amShiti · `Seedance 2.5` · 来源 `xianyu25`
+- [粉色唇蜜开箱试色与咖啡桌展示](https://x.com/Aiwithmaha/status/2102952087823044888) — @Aiwithmaha · `Seedance` · 来源 `learnprompt`
+- [SONORA 耳机官网 UI/UX 动效视频](https://x.com/aiwarts?gc=doc3-ui-motion-sonora) — 卡尔 · `Seedance 2.5` · 来源 `learnprompt`
+- [镰仓海边的温柔夏日午后](https://x.com/AIwithAliya/status/2097192902829171098) — @AIwithAliya · `Seedance` · 来源 `learnprompt`
+- [城市漫游中的LUMIO相机体验](https://x.com/AIwithkhan/status/2104895614412837085) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 Is Live Inside Ecomrads. We'Ve Been](https://x.com/eComrads/status/2084725664322896198) — eComrads · `Seedance 2.5` · 来源 `xianyu25`
+- [橘猫萌宠抖音主页与吃喝玩乐短片](https://x.com/wuyi_ai/status/2133100564472885737) — @wuyi_ai · `Seedance/Seedance Nano Banana/Seedance Kling` · 来源 `learnprompt`
+- [触感剪纸风格产品展示](https://x.com/thesocialalpha_/status/2073075642996777159) — @thesocialalpha_ · `Seedance 2.0` · 来源 `learnprompt`
+- [同一游戏过场的三档画质对照](https://x.com/phosphenq/status/2124936619295723931) — @phosphenq · `Seedance 2.5` · 来源 `learnprompt`
+- [Everything In This Video Was Created Using Seedance](https://x.com/elicoleman__/status/2087360219362005241) — elicoleman__ · `Seedance 2.5` · 来源 `xianyu25`
+- [Reply "SEEDANCE" and I'll send it. (must be following)](https://x.com/Aliyan_smartUGC/status/2087147278406463805) — Aliyan_smartUGC · `Seedance 2.5` · 来源 `xianyu25`
+- [Home Renovation Plan Demo](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_019) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [吉卜力风格 Starbucks 广告](https://x.com/noorwithwifi/status/2080914390782779861) — @noorwithwifi · `Seedance 2.0` · 来源 `learnprompt`
+- [E-Commerce SKU Batch Reuse](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_017) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [广汽传祺](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/gac-trumpchi.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [Coffee packaging ad](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-14-coffee-packaging-ad) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Ai Video Is Moving Beyond Short Clips And](https://x.com/WesRoth/status/2084081819394232388) — WesRoth · `Seedance 2.5` · 来源 `xianyu25`
+- [实验室寄生感染危机](https://x.com/AIwithSynthia/status/2101161634022474024) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 1280 X 720 Vs Comfyui Minimax](https://x.com/EndFolding79421/status/2086582658520306059) — EndFolding79421 · `Seedance 2.5` · 来源 `xianyu25`
+- [Similar Structure As My Seedance 2.5 Prompt! Sectioning](https://x.com/anallya92020521/status/2087365015221522850) — YelimLee0526 · `Seedance 2.5` · 来源 `xianyu25`
+- [I Genuinely Didn’T Expect This To Work 🎬](https://x.com/cAI_works/status/2086567656623047041) — atlas_community · `Seedance 2.5` · 来源 `xianyu25`
+- [2.2. Perfume MG Animation Style](https://x.com/BFAVicky/status/2020267913316561195?s=20) — BFAVicky · `Seedance 2.0` · 来源 `zerolu`
+- [I Found This Prompt From And Had To](https://x.com/fauxfeast/status/2087340886015316264) — fauxfeast · `Seedance 2.5` · 来源 `xianyu25`
+- [Luxury watch reveal](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-11-luxury-watch-reveal) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Crisp Ultrafine Letterboxed 3D CGI Cinema](https://x.com/BrentLynch/status/2087711427331338395) — BrentLynch · `Seedance 2.5` · 来源 `xianyu25`
+- [Yoooo Wtfff, For A First Try This Is](https://x.com/taironslop/status/2086639757505818706) — atlas_community · `Seedance 2.5` · 来源 `xianyu25`
+- [广告宣传 5](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/08-user-work-5-广告宣传) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [Futuristic Luxury Electric Car Commercial](https://x.com/IqrasaifiAI/status/2097837462512951458) — IqrasaifiAI · `Seedance 2.5` · 来源 `xianyu25`
+- [Product Video Ad with Close-Up Headphone Shot](https://x.com/AliceAICreator/status/2089173407971811749) — AliceAICreator · `Seedance 2.5` · 来源 `xianyu25`
+- [Hyper-realistic 30-Second Miniature Philippines Drone Showcase (Tilt-Shift &](https://x.com/martindacol/status/2086790979454210205) — martindacol · `Seedance 2.5` · 来源 `xianyu25`
+- [动漫角色拆开错位圣诞礼物](https://x.com/Nabilidosoo/status/2131849908822974700) — @Nabilidosoo · `Seedance 25/Seedance Nano Banana` · 来源 `learnprompt`
+- [Ran Another Test On Seedance 2.5 — Rainy](https://x.com/onluxlimited/status/2085561012586250308) — onluxlimited · `Seedance 2.5` · 来源 `xianyu25`
+- [Ugc In Seedance 2.5 - I’M Obsessed 🤯🤌](https://x.com/ivannaneuro_ai/status/2085112698602180646) — ivannaneuro_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [Para Ecommerce Y Dtc, El Desafío No Es](https://x.com/porquettfin/status/2086956785638769101) — porquettfin · `Seedance 2.5` · 来源 `xianyu25`
+- [Sizzling Burger Reveal And Fry Toss](https://x.com/nativeadsai/status/2087705213021135352) — nativeadsai · `Seedance 2.5` · 来源 `xianyu25`
+- [首尔周五晨间散步](https://x.com/AIwithkhan/status/2103329257149898940) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [出租车分手戏：仿真人微表情连续情绪演变视频（Seedance 2.5）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247519871&idx=1&sn=6c800d0dfcb8afb69c418751cdfd0d3b&gc=scene-taxi-breakup) — 袋鼠帝 · `Seedance 2.5` · 来源 `learnprompt`
+- [游戏实机展示《Magnet Riot》主菜单到冲刺](https://x.com/aiwarts?gc=doc3-game-realtime-magnetriot) — 卡尔 · `Seedance 2.5` · 来源 `learnprompt`
+- [长城汽车](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/great-wall-motor.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [Start Doing This Before Anyone Does It Already](https://x.com/karankendre/status/2086211501191524675) — karankendre · `Seedance 2.5` · 来源 `xianyu25`
+- [Quieres Hacer Ugc Con Ia Que No Parezca](https://x.com/Nozelcode/status/2086206712261075411) — Nozelcode · `Seedance 2.5` · 来源 `xianyu25`
+- [高端巧克力棒 UGC 广告提示词](https://x.com/abs_uiux/status/2080969538032611779) — @abs_uiux · `Seedance 2.0` · 来源 `learnprompt`
+- [Ai Video Is Shifting From Flashy Demos To](https://x.com/kate_osita_/status/2085060661630185850) — kate_osita_ · `Seedance 2.5` · 来源 `xianyu25`
+- [屋顶训练室女子晚间健身](https://x.com/kingofdairyque/status/2089951161789092255) — @kingofdairyque · `Seedance` · 来源 `learnprompt`
+- [2.3. Replicate Blog: Time-Coded Perfume Commercial](https://github.com/ZeroLu/awesome-seedance/blob/main/README.md) — How to make remarkable videos with Seedance 2.0 · `Seedance 2.0` · 来源 `zerolu`
+- [Seedance 2.5 手持旋转舞者测试](https://x.com/ai_artworkgen/status/2113419663891898398) — ai_artworkgen · `Seedance 2.5` · 来源 `xianyu25`
+- [Fragrance in moonlight](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-18-fragrance-in-moonlight) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [广告宣传 5](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/ugc/16-9/169-2.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [首尔老街买面包与棉花糖的一天](https://x.com/AIwithkhan/status/2104057858765791389) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [凯迪拉克](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/cadillac.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [俯视镜头下的深夜独居女人](https://x.com/mehvishs25/status/2103675623030108474) — @mehvishs25 · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.6 vs Kling 4.5 One-Take Runway Camera Comparison](https://x.com/renoiseai/status/2133348915760218439) — @renoiseai · `Seedance 2.6` · 来源 `hf`
+- [Dreamina Is The Best Place To Use Seedance](https://x.com/SaniBulaAI/status/2084834541508927501) — SaniBulaAI · `Seedance 2.5` · 来源 `xianyu25`
+- [Honey pour](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-44-honey-pour) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [写实风格无线耳机广告](https://x.com/hiapi_ai/status/2081294040415482322) — @hiapi_ai · `Seedance 2.0` · 来源 `learnprompt`
+- [Is Seedance 2.5 Really A Beast? 👺 Let'S](https://x.com/BrentLynch/status/2085152679601623085) — BrentLynch · `Seedance 2.5` · 来源 `xianyu25`
+- [Instagram 风模特 MILA 健身瑜伽广告](https://x.com/YourAlphaMom/status/2112652614944837939) — YourAlphaMom · `Seedance 2.5` · 来源 `xianyu25`
+- [Llevo Meses Tirando Tomas Por La Boca El](https://x.com/liambraus/status/2085109000379716021) — liambraus · `Seedance 2.5` · 来源 `xianyu25`
+- [粉彩毛毯系列的温馨动态广告](https://x.com/Just_sharon7/status/2132454965176152273) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [超高速 FPV 传送门之旅](https://x.com/johnAGI168/status/2083178644130640005) — johnAGI168 · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 vs Kling 4.0 韩式美甲店 MiniDV](https://x.com/doctorwasif/status/2118582705550192878) — @doctorwasif · `Seedance 2.5/Seedance Kling 4.0` · 来源 `learnprompt`
+- [How To Create The Most Realistic Ai Ugc](https://x.com/jacobrodri_/status/2086960044956934223) — jacobrodri_ · `Seedance 2.5` · 来源 `xianyu25`
+- [When Your Followers Choose The Outfit And Somehow](https://x.com/Rosey_watson/status/2086281029913133211) — Rosey_watson · `Seedance 2.5` · 来源 `xianyu25`
+- [霓虹游戏城里走进墨镜店试戴](https://x.com/nijokestu/status/2124944765581922734) — @nijokestu · `Seedance 2.5` · 来源 `learnprompt`
+- [I'M Genuinely Impressed By How Well Seedance 2.5](https://x.com/miracle_byte/status/2087319910431039979) — miracle_byte · `Seedance 2.5` · 来源 `xianyu25`
+- [It's insane what Seedance 2.5 can do 🤯](https://x.com/Mayz1169/status/2086809649039479241) — Mayz1169 · `Seedance 2.5` · 来源 `xianyu25`
+- [街头球场变向突破暴扣](https://x.com/im_shahid7/status/2092933907218092451) — @im_shahid7 · `Seedance/Seedance GPT Image` · 来源 `learnprompt`
+- [双鹿电池](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/pairdeer.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [30-Shot Prompt. 30 Seconds. Two Keyframes. One Seedance](https://x.com/AI_ShortFilm/status/2085194368529653982) — AI_ShortFilm · `Seedance 2.5` · 来源 `xianyu25`
+- [Take Ai Videos Further With Advanced Editing Workflows](https://x.com/patricklawsonai/status/2085078385055969637) — patricklawsonai · `Seedance 2.5` · 来源 `xianyu25`
+- [I Used Seedance 2.5 To One-Shot This 30](https://x.com/eptwts/status/2085448732561010831) — eptwts · `Seedance 2.5` · 来源 `xianyu25`
+- [I've spent a lot of time with over the past](https://x.com/Sweet_Afterlife/status/2086529483075428749) — Sweet_Afterlife · `Seedance 2.5` · 来源 `xianyu25`
+- [Ad 15S Ai Video Generation Is Here, Created](https://x.com/shiropapa4622/status/2087357656482848957) — shiropapa4622 · `Seedance 2.5` · 来源 `xianyu25`
+- [像素衣橱里的秋日森林系换装](https://x.com/MissDelulu9/status/2094272120289415188) — @MissDelulu9 · `Seedance` · 来源 `learnprompt`
+- [定格动画：薯片堆叠](https://x.com/abs_uiux/status/2074744763505324502) — @abs_uiux · `Seedance 2.0` · 来源 `learnprompt`
+- [Hey Resilia, Are You Accepting Ugc Influencers For](https://x.com/0xROAS/status/2086205249593790959) — 0xROAS · `Seedance 2.5` · 来源 `xianyu25`
+- [This mockup was generated using Nano banana pro and I animated it with Seedance 2.5](https://x.com/realtinabrown_/status/2095786754930344327) — realtinabrown_ · `Seedance 2.5` · 来源 `xianyu25`
+- [Free Seedream on Renoise is such a nice surprise. 🤯](https://x.com/Mayz1169/status/2087168054568558738) — Mayz1169 · `Seedance 2.5` · 来源 `xianyu25`
+- [海尔家电](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/haier.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [花海中重演的离别记忆](https://x.com/AIwithWania/status/2102283267957506141) — @AIwithWania · `Seedance` · 来源 `learnprompt`
+- [Localization For Overseas Ads](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_018) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [Raw Footage Vs. Finished Product. This Is How](https://x.com/WonderStudiosX/status/2084738823364219317) — WonderStudiosX · `Seedance 2.5` · 来源 `xianyu25`
+- [背包男子在罪恶都市商店看手表](https://x.com/RAVIKUMARSAHU78/status/2124935794762854549) — @RAVIKUMARSAHU78 · `Seedance 2.5` · 来源 `learnprompt`
+- [The Workflow Is Refreshingly Simple: Ai Video →](https://x.com/I_amShiti/status/2084135992337076269) — I_amShiti · `Seedance 2.5` · 来源 `xianyu25`
+- [模特与单品同步360度旋转](https://x.com/AI__TSUBAKI/status/2102459655700287648) — @AI__TSUBAKI · `Seedance/Seedance GPT Image` · 来源 `learnprompt`
+- [🚨 Seedance 2.5 Is Live And The Gap](https://x.com/LeoCreaIA/status/2085117366841524723) — LeoCreaIA · `Seedance 2.5` · 来源 `xianyu25`
+- [大地香水广告：玻璃瓶、喷雾与模特](https://x.com/Caromuffet/status/2130718861339337195) — @Caromuffet · `Seedance 2.5` · 来源 `learnprompt`
+- [Extended Scene: Warm Living Room Life](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25cap_001) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 Video-To-Video Makes The Production Pipeline Easier](https://x.com/higgsfield_ai/status/2084765169159442505) — higgsfield_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [Can A Single Reference Image Stay Consistent Through](https://x.com/Charzkie0826/status/2085089055952519445) — Charzkie0826 · `Seedance 2.5` · 来源 `xianyu25`
+- [联合利华 · Snuggle Bear](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/snuggle-bear.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [Viral Video Reuse](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_016) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [圣诞老人健身逆袭变肌肉猛男](https://x.com/mrdejie/status/2094622082474852770) — @mrdejie · `Seedance` · 来源 `learnprompt`
+- [夜行卧铺列车感染爆发](https://x.com/doctorwasif/status/2095373753983369666) — @doctorwasif · `Seedance` · 来源 `learnprompt`
+- [2.1. MUJI Brand Promotional Video](https://x.com/op7418/status/2021260675960504802?s=20) — op7418 · `Seedance 2.0` · 来源 `zerolu`
+- [Nail polish commercial](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-39-nail-polish-commercial) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Stylized 3D Animation: Old Man and Pigeon](https://x.com/AIwithJames/status/2087756963258278211) — @AIwithJames · `Seedance 2.0` · 来源 `learnprompt`
+- [手持吸尘器客厅演示的对照重制](https://x.com/Weeleey6/status/2122979083831120124) — @Weeleey6 · `Seedance` · 来源 `learnprompt`
+- [Day-to-night storefront](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-98-day-to-night-storefront) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Sparkling drink commercial](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-20-sparkling-drink-commercial) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [罪恶城电器店里角色拿起橙色产品](https://x.com/viipin8/status/2124909560129523752) — @viipin8 · `Seedance 2.5` · 来源 `learnprompt`
+- [A 24 Year Old In Amsterdam Told Her](https://x.com/ToniaCryptoKiss/status/2086570557265567922) — ToniaCryptoKiss · `Seedance 2.5` · 来源 `xianyu25`
+- [Car Material Control — copy prompt](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-2) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Headphone sound visualization](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-16-headphone-sound-visualization) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Morning routine reel](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-23-morning-routine-reel) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [夜间女特工从望远镜改为展示眼罩](https://x.com/Stefanbradleyy/status/2121487045755625578) — @Stefanbradleyy · `Seedance 2.5` · 来源 `learnprompt`
+- [游戏店女店员展示耳机与音箱](https://x.com/Alifkhanzxx/status/2124942301915177307) — @Alifkhanzxx · `Seedance 2.5` · 来源 `learnprompt`
+- [深夜药店的扭曲异变](https://x.com/AIwithkhan/status/2101329280651391384) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [Product photo orbit](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-92-product-photo-orbit) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [阳台俯瞰雾中高桥与飞艇](https://x.com/antibokeh_/status/2122009890436636795) — @antibokeh_ · `Seedance 2.5/Seedance Kling` · 来源 `learnprompt`
+- [How Chinese Ai Model Grow And Earn？Seedance Has](https://x.com/NiNibili/status/2084146621206696341) — NiNibili · `Seedance 2.5` · 来源 `xianyu25`
+- [Unboxing first impression](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-27-unboxing-first-impression) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+
+### 特效 / 实验（12）
+
+- [雪夜末班，乘客向老站长挥手告别](https://x.com/0x_zyven/status/2124517107631267844) — @0x_zyven · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 2.5 视频续写实验：首帧之后生成有意义新内容](https://x.com/_lexers/status/2089734616890360165) — @_lexers · `Seedance` · 来源 `learnprompt`
+- [屋顶小茶壶机器人用胸口蓝光救起坠星](https://x.com/0xDripz/status/2124484464424484898) — @0xDripz · `Seedance 2.5` · 来源 `learnprompt`
+- [Fabric-to-dress metamorphosis](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-38-fabric-to-dress-metamorphosis) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 Vs Minimax H3 Prompt Time-Lapse Effect](https://x.com/yesand_ai/status/2084129993052021093) — yesand_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [老达卡钟表匠随怀表回到五十年前](https://x.com/0xDripz/status/2124847642455036396) — @0xDripz · `Seedance 2.5` · 来源 `learnprompt`
+- [展厅里为人形机器人套上马斯克面具](https://x.com/EugBass/status/2132083176344330592) — @EugBass · `Seedance 2.5` · 来源 `learnprompt`
+- [Liquid metal dancer](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-75-liquid-metal-dancer) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [后期特效 3](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/06-user-work-3-后期特效) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [后期特效 3](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/ugc/1-1/11-1.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [十人偶像演唱会](https://x.com/WORLDCOINPEPE/status/2083199858928955627) — WORLDCOINPEPE · `Seedance 2.5` · 来源 `xianyu25`
+- [视觉特效 1](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/ugc/16-9/169-1.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+
+### 电影 / 剧情（956）
+
+- [日本映画『グレート・フラッド』のメイキング映像がついに一般公開されました。このようなシーンがどのように作られているのかがわかります。 But Here'S Th](https://x.com/mrdejie/status/2086264600304243069) — mrdejie · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 Philippines: I Made A Coffee Commercial](https://x.com/PinoyAIFilms11/status/2086274886067237222) — PinoyAIFilms11 · `Seedance 2.5` · 来源 `xianyu25`
+- [静谧城市骑行](https://x.com/noorwithwifi/status/2074956913075491029) — noorwithwifi · `Seedance 2.5` · 来源 `xianyu25`
+- [克娄巴特拉接见罗马使节](https://x.com/VeraVCreates/status/2083758894770540828) — @VeraVCreates · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [深夜电梯中的丧尸镜像与女子逃生](https://x.com/AIwithSynthia/status/2105862212422074725) — @AIwithSynthia · `Seedance 2.5` · 来源 `learnprompt`
+- [Esto Es Lo Que Realmente Hace Que Dreamina](https://x.com/MatiasSchrank/status/2085198829490430224) — MatiasSchrank · `Seedance 2.5` · 来源 `xianyu25`
+- [Two Versions, One Nightmare. I Ran The Same](https://x.com/ShamiWeb3/status/2086246280234221724) — ShamiWeb3 · `Seedance 2.5` · 来源 `xianyu25`
+- [Electric car reveal](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-15-electric-car-reveal) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Pixel-art night market](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-85-pixel-art-night-market) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Authentic iPhone Match-Day Experience Reel](https://x.com/ZunairaSaeedAi/status/2097870562349744351) — ZunairaSaeedAi · `Seedance 2.5` · 来源 `xianyu25`
+- [One-Shot Journey Through a Suitcase](https://x.com/AllaAisling/status/2089474884023812103) — AllaAisling · `Seedance 2.5` · 来源 `xianyu25`
+- [女子自拍掉落手机，从热带海滩来到瑞士雪山](https://x.com/ZaraIrahh/status/2111047780722688154) — @ZaraIrahh · `Seedance 2.5` · 来源 `learnprompt`
+- [土耳其鸡蛋 Mini-DV 食谱 Vlog](https://x.com/buraktuyan/status/2083502111401107610) — buraktuyan · `Seedance 2.5` · 来源 `xianyu25`
+- [Mythmime Beaten Up By Loosepussy And Beebitch At](https://x.com/SoftRenderAi/status/2085889557375967474) — SoftRenderAi · `Seedance 2.5` · 来源 `xianyu25`
+- [Flux 3 From Is Now Live On Remora](https://x.com/passionandfury/status/2084808337443487819) — passionandfury · `Seedance 2.5` · 来源 `xianyu25`
+- [Conveyor Sushi Rice Finds Its Match](https://x.com/hahazwei/status/2085219893180563470) — hahazwei · `Seedance 2.5` · 来源 `xianyu25`
+- [京剧手艺传承](https://x.com/johnAGI168/status/2071574387866697765) — johnAGI168 · `Seedance 2.5` · 来源 `xianyu25`
+- [Capcut Just Unlocked Seedance 2.5, Combining Video Generation](https://x.com/JibrilQanqadar/status/2084150826222948384) — JibrilQanqadar · `Seedance 2.5` · 来源 `xianyu25`
+- [Thirty Second Selfie Day In The Life](https://x.com/onofumi_AI/status/2083560874443432048) — onofumi_AI · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 Is Honestly Kind Of Insane. At](https://x.com/Ciri_ai/status/2084090838318305697) — Ciri_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [Jewelry light study](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-34-jewelry-light-study) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Character turnaround](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-99-character-turnaround) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国女孩的晨间美容与咖啡时光](https://x.com/aiwithaayat/status/2100070781174907387) — @aiwithaayat · `Seedance` · 来源 `learnprompt`
+- [Seedance 网红风十五秒生活方式短片](https://x.com/sophiaparkerr_/status/2088966649659764899) — @sophiaparkerr_ · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 did well](https://x.com/AIwithSynthia/status/2087155449196077118) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [飞行特斯拉送麦当劳到重庆洪崖洞](https://x.com/ImaStudio_ai/status/2113446623196172488) — ImaStudio_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 韩国女生写实人像短片](https://x.com/iamahmedfaraz66/status/2089198029496889755) — @iamahmedfaraz66 · `Seedance` · 来源 `learnprompt`
+- [1/ Ive Been Testing Dreamina Seedance 2.5, And](https://x.com/kimmonismus/status/2085450717805097038) — kimmonismus · `Seedance 2.5` · 来源 `xianyu25`
+- [女子在动物园拍照时遭狮子突袭](https://x.com/Aiwithmaha/status/2111646777187450940) — @Aiwithmaha · `Seedance 2.0` · 来源 `learnprompt`
+- [电影感酸种面包烘焙延时摄影](https://x.com/Caden_Flux/status/2070862852735594771) — @Caden_Flux · `Seedance 2.0` · 来源 `learnprompt`
+- [少女与温柔粉龙的奇幻邂逅](https://x.com/AizaAi12/status/2112729285056499763) — AizaAi12 · `Seedance 2.5` · 来源 `xianyu25`
+- [夕阳海滩上小猫赠玫瑰相拥](https://x.com/Zarnab_with_Ai/status/2101633366311219260) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [突破叙事边界-更多参考输入-参考视频-2-6](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part1/tab2/group2/reference6.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [视觉特效 1](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/04-user-work-1-视觉特效) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [郊区奶奶 3D 短片温情日常](https://x.com/Zarnab_with_Ai/status/2112370323320619487) — Zarnab_with_Ai · `Seedance 2.5` · 来源 `xianyu25`
+- [巴黎都市女孩 Vlog](https://x.com/loicRambo/status/2083152233445704000) — loicRambo · `Seedance 2.5` · 来源 `xianyu25`
+- [突破叙事边界-更多参考输入-参考视频-2-5](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part1/tab2/group2/reference5.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [Crea Vídeos Con Ia Que Tengan Una Historia](https://x.com/TUPROFESORIA/status/2085096634300723637) — TUPROFESORIA · `Seedance 2.5` · 来源 `xianyu25`
+- [金色液流环绕的焕亮面霜广告](https://x.com/laviniavelle/status/2095713859000729956) — @laviniavelle · `Seedance` · 来源 `learnprompt`
+- [卷发女孩的纽约秋日漫步](https://x.com/CaliraVal/status/2100476402940215610) — @CaliraVal · `Seedance/Seedance Veo/Seedance Kling/Seedance Runway/Seedance Sora` · 来源 `learnprompt`
+- [影视 4](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/07-user-work-4-影视) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [Bytedance Quietly Released The Official Seedance 2.5 Prompt](https://x.com/jasonugc/status/2085464158238093425) — jasonugc · `Seedance 2.5` · 来源 `xianyu25`
+- [千年静止机位风景变迁](https://x.com/sebatheepan/status/2083290634731864190) — sebatheepan · `Seedance 2.5` · 来源 `xianyu25`
+- [突破叙事边界-30s连贯直出-输出-3](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part1/tab1/group3/output.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [This Entire Cinematic Ramen Sequence Was Created With](https://x.com/oggii_0/status/2084118983507312869) — oggii_0 · `Seedance 2.5` · 来源 `xianyu25`
+- [突破叙事边界-更多参考输入-参考视频-2-7](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part1/tab2/group2/reference7.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [吊扇下躺在波斯地毯上的女子变装](https://x.com/Zoyavelle/status/2108060187840180394) — @Zoyavelle · `Seedance 2.5` · 来源 `learnprompt`
+- [To Understand A Model, I Usually Do A](https://x.com/tarumainfo/status/2085906536732508406) — tarumainfo · `Seedance 2.5` · 来源 `xianyu25`
+- [卧室梳妆与红裙变装日记](https://x.com/CaliraVal/status/2105534258932781142) — @CaliraVal · `Seedance` · 来源 `learnprompt`
+- [F*Ck It. I'M Leaking My Entire Seedance 2.5](https://x.com/DeRonin_/status/2086209495609540867) — DeRonin_ · `Seedance 2.5` · 来源 `xianyu25`
+- [红发女子身着驼色大衣漫步曼哈顿秋日街头](https://x.com/AIwithZeeshi/status/2115664609361174991) — @AIwithZeeshi · `Seedance 2.5` · 来源 `learnprompt`
+- [列车玻璃门后的感染者突袭](https://x.com/doctorwasif/status/2098081350205194721) — @doctorwasif · `Seedance` · 来源 `learnprompt`
+- [Two Versions, One Perfect Moment. I Ran The](https://x.com/ShamiWeb3/status/2086646796600930602) — ShamiWeb3 · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 Ugc Is Changing Ai Video Generation](https://x.com/tanocortez/status/2084809071694405870) — tanocortez · `Seedance 2.5` · 来源 `xianyu25`
+- [可爱兔兔厨师动漫烹饪](https://x.com/Jiade05/status/2080643134011412961) — @Jiade05 · `Seedance 2.0` · 来源 `learnprompt`
+- [Seedance 2.5, Higgsfield'Da Yayında Seedance 2.5 Artık Higgsfield](https://x.com/thebitigai/status/2086253018367086607) — atlas_community · `Seedance 2.5` · 来源 `xianyu25`
+- [Jon Erwin《少年华盛顿》](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/young-washington.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [优雅女性轻嗅蔚蓝香水](https://x.com/AiwithElisia/status/2100818214754128101) — @AiwithElisia · `Seedance` · 来源 `learnprompt`
+- [受伤女舞者在舞蹈室角落独自休息](https://x.com/Lianaalane/status/2109876446089134244) — @Lianaalane · `Seedance 2.0` · 来源 `learnprompt`
+- [UGC on is just crazy](https://x.com/AIwithSynthia/status/2086286356201066501) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [母亲抢走男孩的可丽饼座位](https://x.com/Just_sharon7/status/2091529113425297759) — @Just_sharon7 · `Seedance/Seedance GPT Image` · 来源 `learnprompt`
+- [因為一時沖動就訂閱了 的 year plan. 其中送了 15sec](https://x.com/Langby2/status/2086099681537654814) — Langby2 · `Seedance 2.5` · 来源 `xianyu25`
+- [Check Out The Cinematic Camera Movement &Amp; Realism](https://x.com/yapper_so/status/2085549351032791530) — yapper_so · `Seedance 2.5` · 来源 `xianyu25`
+- [女子藏身地牢守护三只幼龙](https://x.com/Adnan_Ai2/status/2113945930185732358) — @Adnan_Ai2 · `Seedance 2.5` · 来源 `learnprompt`
+- [Couture Dance — copy prompt](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-1) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Isometric city loop](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-89-isometric-city-loop) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [散落乐谱间静卧的忧郁女子](https://x.com/ariaxawan/status/2112549449138651280) — @ariaxawan · `Seedance 2.0` · 来源 `learnprompt`
+- [Seedance 2.5 E Minimax-H3 Acabaram De Sair. Um](https://x.com/thedoomguy_ai/status/2087366255577592266) — thedoomguy_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [6.2. Chinese Mini-Drama Style (Rainy Night Emotional Scene)](https://x.com/johnAGI168/status/2020687040853975223?s=20) — johnAGI168 · `Seedance 2.0` · 来源 `zerolu`
+- [Cinematic Luxury Perfume Commercial](https://x.com/TaliaAariz/status/2097791048147677313) — TaliaAariz · `Seedance 2.5` · 来源 `xianyu25`
+- [粉发女子夜乘粉色越野开香槟射弓](https://x.com/Just_sharon7/status/2118010900435161225) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [Created With Seedance 2.0 On Prompt: A High-Definition](https://x.com/iamrealsnow/status/2085560726912147897) — iamrealsnow · `Seedance 2.5` · 来源 `xianyu25`
+- [皮衣女子驾白玛莎拉蒂夜抵天际线](https://x.com/codewithhajra/status/2120033593682518407) — @codewithhajra · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 2.5 Is Coming To Opengradient! Generate Up](https://x.com/OpenGradient/status/2085476226983203136) — OpenGradient · `Seedance 2.5` · 来源 `xianyu25`
+- [哥哥陪妹妹度过的温暖一天](https://x.com/Hope_Ai01/status/2120162089880940636) — @Hope_Ai01 · `Seedance 2.5` · 来源 `learnprompt`
+- [韩国乡村女子的农场晨间日常](https://x.com/aiwithaly/status/2097556131623432569) — @aiwithaly · `Seedance` · 来源 `learnprompt`
+- [Young Woman in Pastel Top and Pajamas](https://x.com/AIwithSynthia/status/2092089543034081524) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [超治愈 ASMR Vlog](https://x.com/sebatheepan/status/2080942778293313949) — @sebatheepan · `Seedance 2.0` · 来源 `learnprompt`
+- [Gameplay Study 381511](https://x.com/bmx_ai13/status/2086304211839381511) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [Historic French-British Battlefield Chaos](https://x.com/tatipatta_art/status/2088430276208951618) — tatipatta_art · `Seedance 2.5` · 来源 `xianyu25`
+- [废墟卧室中的白发女子与巨型黑猫](https://x.com/Zyrellix/status/2097594855946113177) — @Zyrellix · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 Can Be A Badass!🤯 Just Because](https://x.com/BrentLynch/status/2086286343693631774) — BrentLynch · `Seedance 2.5` · 来源 `xianyu25`
+- [古林旅者邂逅金角白独角兽](https://x.com/juliaevee/status/2105150663047135672) — @juliaevee · `Seedance` · 来源 `learnprompt`
+- [Snow leopard ridge](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-61-snow-leopard-ridge) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Pov: You Rolled Down The Window... And This](https://x.com/jiangjiajia999/status/2084799517720007075) — jiangjiajia999 · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 十五秒五镜头人物短片](https://x.com/iamahmedfaraz66/status/2089683226696577531) — @iamahmedfaraz66 · `Seedance` · 来源 `learnprompt`
+- [突破叙事边界-更多参考输入-参考视频-2-3](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part1/tab2/group2/reference3.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [Seedance 参考图角色的墨镜耳机 UGC 短片](https://x.com/AIwithkhan/status/2089686478100341051) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [滑板公园能量饮料 UGC 广告](https://x.com/iamrealsnow/status/2110576964163788824) — iamrealsnow · `Seedance 2.5` · 来源 `xianyu25`
+- [战壕里戴钢盔的橘猫士兵](https://x.com/Aiwithmaha/status/2105847315609293134) — @Aiwithmaha · `Seedance 2.0` · 来源 `learnprompt`
+- [A Swing. A Slip And A Drive Right](https://x.com/Jenny_MommaLion/status/2085908889321803859) — Jenny_MommaLion · `Seedance 2.5` · 来源 `xianyu25`
+- [Penguin dive](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-69-penguin-dive) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [清晨女子健身房力量训练](https://x.com/Lianaalane/status/2093553083104350554) — @Lianaalane · `Seedance` · 来源 `learnprompt`
+- [Product Commercial Study 171692](https://x.com/AnatoliKopadze/status/2086063513907171692) — AnatoliKopadze · `Seedance 2.5` · 来源 `xianyu25`
+- [Young Indonesian Woman in Casual Outfit](https://x.com/RishuaVR/status/2092089148685652233) — RishuaVR · `Seedance 2.5` · 来源 `xianyu25`
+- [昭和时代复古客厅场景](https://x.com/SanShiroH_X/status/2081189582553657528) — @SanShiroH_X · `Seedance 2.0` · 来源 `learnprompt`
+- [水花与白花环绕的奢华保湿霜](https://x.com/Aiwithmaha/status/2101887507059351894) — @Aiwithmaha · `Seedance` · 来源 `learnprompt`
+- [Macro Rescue in a Water Droplet](https://x.com/Zarnab_with_Ai/status/2089906950192722017) — Zarnab_with_Ai · `Seedance 2.5` · 来源 `xianyu25`
+- [Unveiling Pure Luxury: The Ultimate Red Ferrari Experience](https://x.com/rovvmut_/status/2085304872522698838) — rovvmut_ · `Seedance 2.5` · 来源 `xianyu25`
+- [Bon Park《Volcano High》](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/volcano-high.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [Dreamina Seedance 2.5 Might Have Just Pushed Ai](https://x.com/I_amShiti/status/2084135745749717441) — I_amShiti · `Seedance 2.5` · 来源 `xianyu25`
+- [枪口下闪回的金色恋歌](https://x.com/Just_sharon7/status/2103857991917433061) — @Just_sharon7 · `Seedance` · 来源 `learnprompt`
+- [I Genuinely Don'T Understand Why I'M The Only](https://x.com/EXM7777/status/2084727961417371875) — EXM7777 · `Seedance 2.5` · 来源 `xianyu25`
+- [Horse through lavender](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-68-horse-through-lavender) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [拓展多语种呈现-多语种表达-输出-2](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/30-reference-generation-continuous-tab1-group2-output) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [What If You Stop Asking Ai To Make](https://x.com/hey_am_cherry/status/2087372771588489708) — hey_am_cherry · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 六十秒健身日常 day-in-life vlog](https://x.com/ZaraIrahh/status/2089569072526823464) — @ZaraIrahh · `Seedance` · 来源 `learnprompt`
+- [富有情感的日语对话动画](https://x.com/sakisuta_/status/2088559545174175836) — @sakisuta_ · `Seedance 2.5` · 来源 `learnprompt`
+- [突破叙事边界-更多参考输入-参考视频-1-6](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part1/tab2/group1/reference6.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [This Is No Routine Ai‑Video Iteration. One Model](https://x.com/SaniBulaAI/status/2085195093863272693) — SaniBulaAI · `Seedance 2.5` · 来源 `xianyu25`
+- [雨天清晨窗边享用自制三明治](https://x.com/iamahmedfaraz66/status/2124518482918486393) — @iamahmedfaraz66 · `Seedance 2.0` · 来源 `learnprompt`
+- [通勤女性疲惫而匆忙的一天](https://x.com/noorlewisx/status/2101902128986075593) — @noorlewisx · `Seedance` · 来源 `learnprompt`
+- [Stop wasting credits on random](https://x.com/irham_el/status/2086318113264705676) — irham_el · `Seedance 2.5` · 来源 `xianyu25`
+- [首尔清晨迟到的喷嚏](https://x.com/iamahmedfaraz66/status/2104055932485251394) — @iamahmedfaraz66 · `Seedance` · 来源 `learnprompt`
+- [Seamless poster-to-film loop](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-100-seamless-poster-to-film-loop) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [One Prompt. Three Ai Video Models. 🎬 We](https://x.com/OiiOii_AI/status/2086241044635754882) — OiiOii_AI · `Seedance 2.5` · 来源 `xianyu25`
+- [Two Chinese Video Models Launched Hours Apart, One](https://x.com/AI_in_Asia/status/2084113013175460222) — AI_in_Asia · `Seedance 2.5` · 来源 `xianyu25`
+- [Otter breakfast](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-67-otter-breakfast) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [女子夜逃地下通道](https://x.com/Lianaalane/status/2100886741972640200) — @Lianaalane · `Seedance` · 来源 `learnprompt`
+- [电影感韩国市场购物之旅](https://x.com/ayzalnooor24521/status/2095356156487127394) — @ayzalnooor24521 · `Seedance 2.0` · 来源 `learnprompt`
+- [Streetwear night campaign](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-37-streetwear-night-campaign) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [韩巷夏日骑行的女孩](https://x.com/AIwithkhan/status/2091175465037746522) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [雨日独居女孩的静谧时光](https://x.com/Lianaalane/status/2096105365419209139) — @Lianaalane · `Seedance` · 来源 `learnprompt`
+- [年轻女子抵达机场登机启程](https://x.com/CaliraVal/status/2097601187734561047) — @CaliraVal · `Seedance` · 来源 `learnprompt`
+- [Tokyo rain walk](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-53-tokyo-rain-walk) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [茶中蓝焰凤凰唤醒女子战甲飞跃霓虹都市](https://x.com/laviniavelle/status/2107709472944906671) — @laviniavelle · `Seedance 2.5` · 来源 `learnprompt`
+- [Surreal Bioluminescent Gown Fashion Film](https://x.com/bmx_ai13/status/2089563688919351513) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 仿早期遗失录像质感三十秒短片](https://x.com/itxabdullaa/status/2088923820744917355) — @itxabdullaa · `Seedance` · 来源 `learnprompt`
+- [高端热带饮品 UGC 广告](https://x.com/AIwithSynthia/status/2076908363913613653) — @AIwithSynthia · `Seedance 2.0` · 来源 `learnprompt`
+- [夜泳池巨美人鱼红唇当蹦床](https://x.com/devgetsit/status/2127416878171562468) — @devgetsit · `Seedance 2.5` · 来源 `learnprompt`
+- [头巾女孩与小鸭兔子的月夜提灯漫游](https://x.com/Zyrellix/status/2106604455151980846) — @Zyrellix · `Seedance 2.5` · 来源 `learnprompt`
+- [Autumn train journey](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-59-autumn-train-journey) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Puppy In An Animal Shelter](https://x.com/JasonHeatony7/status/2088724839561347248) — JasonHeatony7 · `Seedance 2.5` · 来源 `xianyu25`
+- [石屋炉火旁，女子悄悄喂养粉色幼龙](https://x.com/Adnan_Ai2/status/2113451899013996748) — @Adnan_Ai2 · `Seedance 2.5` · 来源 `learnprompt`
+- [Anime rooftop wind](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-83-anime-rooftop-wind) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [直升机追踪洛杉矶街头越野摩托特技骑手](https://x.com/CharaspowerAI/status/2111517673276240251) — @CharaspowerAI · `Seedance 2.5` · 来源 `learnprompt`
+- [韩屋烛影驱邪仪式](https://x.com/doctorwasif/status/2097533759944090052) — @doctorwasif · `Seedance` · 来源 `learnprompt`
+- [A 30-second cinematic parkour commercial about focus, movement, and pushing beyond the edge.](https://x.com/CorpPuddin04/status/2085775928752513060) — CorpPuddin04 · `Seedance 2.5` · 来源 `xianyu25`
+- [神力视界《化龙祭》](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/hua-long-ji.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [Anime Fashion Fiction Driven by Midjourney Niji v8 Reference](https://x.com/westkast/status/2133560869149642976) — @westkast · `Seedance 2.6` · 来源 `hf`
+- [水世界品牌概念之旅](https://x.com/johnAGI168/status/2071429324394332446) — @johnAGI168 · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Mediterranean boat](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-54-mediterranean-boat) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [模特与穿搭单品同步旋转展示](https://x.com/AIwithkhan/status/2101148067458347258) — @AIwithkhan · `Seedance/Seedance GPT Image` · 来源 `learnprompt`
+- [Sci-Fi Desert Planet Movie Trailer Montage](https://x.com/restofart/status/2088043186677542968) — restofart · `Seedance 2.5` · 来源 `xianyu25`
+- [Close-Up Emotional Monologue In Kitchen](https://x.com/clarkrhuz/status/2087723707443843262) — clarkrhuz · `Seedance 2.5` · 来源 `xianyu25`
+- [Iced matcha ritual](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-45-iced-matcha-ritual) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 细条纹西装的职场女性气场短片](https://x.com/noorlewisx/status/2089217062040453196) — @noorlewisx · `Seedance` · 来源 `learnprompt`
+- [久别重逢的老朋友](https://x.com/mehvishs25/status/2113475010933489784) — mehvishs25 · `Seedance 2.5` · 来源 `xianyu25`
+- [乡间行车与审讯室里的紧张对谈](https://x.com/aiwithaayat/status/2106971134449320256) — @aiwithaayat · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 2.5 韩剧家庭晚餐悬疑](https://x.com/doctorwasif/status/2118934466953712026) — @doctorwasif · `Seedance 2.5` · 来源 `learnprompt`
+- [Y Que Le Dicen A La Wera: "Pues](https://x.com/azteklegend/status/2084764805089407262) — azteklegend · `Seedance 2.5` · 来源 `xianyu25`
+- [从文字描述到电影感成片的制作流程](https://x.com/navi_Ai2/status/2127400802214187475) — @navi_Ai2 · `Seedance 2.5` · 来源 `learnprompt`
+- [The Future Is Cyber. While Waiting For Seedance](https://x.com/katamaris4ever/status/2085452101279203483) — katamaris4ever · `Seedance 2.5` · 来源 `xianyu25`
+- [Japanese Summer Evening Slice-of-Life](https://x.com/RizwanAly07/status/2092808426024022269) — RizwanAly07 · `Seedance 2.5` · 来源 `xianyu25`
+- [Cappadocia sunrise](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-51-cappadocia-sunrise) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Pasta preparation](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-41-pasta-preparation) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [鹅卵石街巷街头吉他手金时](https://x.com/DanielMathmobc/status/2110935230488121543) — DanielMathmobc · `Seedance 2.5` · 来源 `xianyu25`
+- [Hey There Everyone! I'M The Chaos Angel Sakura!](https://x.com/CHelleaven/status/2085867659367776512) — CHelleaven · `Seedance 2.5` · 来源 `xianyu25`
+- [微型女仆攀梯为女子扣高跟鞋](https://x.com/Just_sharon7/status/2133758170170548237) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [后西游记](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/hou-xi-you-ji.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [Croissant layers](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-42-croissant-layers) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [One Gesture... And An Entire Medieval Market Freezes](https://x.com/CharaspowerAI/status/2085063424619216999) — CharaspowerAI · `Seedance 2.5` · 来源 `xianyu25`
+- [I Can'T Stop Playing With Minimax H3. It'S](https://x.com/Smallzero/status/2087000126116319622) — Smallzero · `Seedance 2.5` · 来源 `xianyu25`
+- [金色晨光中的都市晨间日常](https://x.com/noorlewisx/status/2104433592751587494) — @noorlewisx · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 Vous Offre Encore Plus De Possibilités](https://x.com/PolloAIFR/status/2086630199001547099) — PolloAIFR · `Seedance 2.5` · 来源 `xianyu25`
+- [Not Going To Lie, Seedance 2.5 Being On](https://x.com/n__deborah/status/2084150186474119296) — n__deborah · `Seedance 2.5` · 来源 `xianyu25`
+- [三十人家庭晚餐](https://x.com/aimikoda/status/2083415174556307528) — aimikoda · `Seedance 2.5` · 来源 `xianyu25`
+- [午前漫步韩国小巷](https://x.com/john_my07/status/2087119362486620321) — @john_my07 · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [英国乡村一日：街头美食与雨中归家](https://x.com/Lianaalane/status/2125089432965632262) — @Lianaalane · `Seedance 2.0` · 来源 `learnprompt`
+- [云端世界第一人称坠落](https://x.com/zeng_wt/status/2083096037200220208) — zeng_wt · `Seedance 2.5` · 来源 `xianyu25`
+- [The Seeds Of The Plague Have Taken Root](https://x.com/niet1108_ai/status/2086634960010760277) — niet1108_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [4K Seedance 2.0 - Reference to Video](https://comfy.org/workflows/5a3df986f9f8-5a3df986f9f8/) — Purz · `Seedance 2.0` · 来源 `learnprompt`
+- [韩国城市一日 Vlog](https://x.com/aivoxyy/status/2083596849768993075) — aivoxyy · `Seedance 2.5` · 来源 `xianyu25`
+- [実写でフォトリアリスティック、重厚でシネマティックな映像美](https://x.com/hii_roto/status/2083739321467871501) — hii_roto · `Seedance 2.5` · 来源 `xianyu25`
+- [Owl takeoff](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-66-owl-takeoff) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [It'S Model Week! Three New Cinematic Ai Video](https://x.com/yapper_so/status/2084740571986596087) — yapper_so · `Seedance 2.5` · 来源 `xianyu25`
+- [30 Seconds. One Prompt. Zero Film Crew. Our](https://x.com/dexter_koh/status/2085093435544133713) — dexter_koh · `Seedance 2.5` · 来源 `xianyu25`
+- [POV：隐藏海底王国（短提示词）](https://x.com/Sharjeelai_786/status/2101270223139848271) — Sharjeelai_786 · `Seedance 2.5` · 来源 `xianyu25`
+- [Portal in the subway](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-74-portal-in-the-subway) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Photorealistic cinematic 3D character render, physically-based rendering with](https://x.com/itsPixieVerse/status/2086951922024825338) — itsPixieVerse · `Seedance 2.5` · 来源 `xianyu25`
+- [用迷你摄像机记录压花](https://x.com/Strength04_X/status/2084269139556761919) — @Strength04_X · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [女子脚下的山丘化作雾中巨龙](https://x.com/KrishnaBio1/status/2113420145800450388) — @KrishnaBio1 · `Seedance 2.5` · 来源 `learnprompt`
+- [Ai Video Is Evolving Fast. I Tested Powered](https://x.com/codemindtanvir/status/2085901090621698475) — codemindtanvir · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国青年夏日街区的一天](https://x.com/Aqib__786Ai/status/2092122339463090626) — @Aqib__786Ai · `Seedance` · 来源 `learnprompt`
+- [现代咖啡馆里的暖调咖啡时光](https://x.com/Lianaalane/status/2102330407404572896) — @Lianaalane · `Seedance` · 来源 `learnprompt`
+- [魔法学院食堂：金发女巫整治霸凌](https://x.com/Alina_with_Ai/status/2112730616768950339) — Alina_with_Ai · `Seedance 2.5` · 来源 `xianyu25`
+- [Karakoram Motorcycle Commercial](https://x.com/AI_with_Antonio/status/2088599346908365227) — @AI_with_Antonio · `Seedance 2.5` · 来源 `learnprompt`
+- [Underwater Animal Orchestra](https://x.com/thisismariaa25/status/2087112692809060493) — @thisismariaa25 · `Seedance 2.5` · 来源 `learnprompt`
+- [机器人举字牌摄影棚喜剧](https://x.com/BrentLynch/status/2083278991948128425) — BrentLynch · `Seedance 2.5` · 来源 `xianyu25`
+- [把视频提示词指南做成 Claude 技能](https://x.com/twoclipping/status/2085247950700020061) — @twoclipping · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [I Built Something You Can'T Buy From Me](https://x.com/AnthonyLoera_/status/2086232025904906362) — AnthonyLoera_ · `Seedance 2.5` · 来源 `xianyu25`
+- [电影感巴黎时尚广告大片：五镜头街拍](https://x.com/Just_sharon7/status/2083793251132186998) — @Just_sharon7 · `Seedance 2.0` · 来源 `learnprompt`
+- [韩国女孩的夏日西瓜日常](https://x.com/aiwithaly/status/2092464281404965030) — @aiwithaly · `Seedance` · 来源 `learnprompt`
+- [Cinematic Arctic Adventure Travel Documentary](https://x.com/jzaib4269/status/2092079387072250075) — jzaib4269 · `Seedance 2.5` · 来源 `xianyu25`
+- [粉卫衣少女的首尔街头时尚](https://x.com/ZaidVex/status/2122541444124885193) — @ZaidVex · `Seedance 2.5` · 来源 `learnprompt`
+- [石院晾衣女子与被布罩住的小龙](https://x.com/ayzalnooor24521/status/2108503425277391053) — @ayzalnooor24521 · `Seedance 2.0` · 来源 `learnprompt`
+- [Portrait micro-motion](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-91-portrait-micro-motion) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Travel reveal short](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-26-travel-reveal-short) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [波兰自然风光与文化之旅](https://x.com/KinasRemek/status/2102728913579327722) — @KinasRemek · `Seedance` · 来源 `learnprompt`
+- [Someone Ran An Ai Avatar To A Wedding](https://x.com/cookwithmrz/status/2085068412078694742) — cookwithmrz · `Seedance 2.5` · 来源 `xianyu25`
+- [Photographer Prepares Equipment Vlog](https://x.com/ElsaSofia__AI/status/2092418643212795940) — ElsaSofia__AI · `Seedance 2.5` · 来源 `xianyu25`
+- [Lightning Sorceress Transformation](https://x.com/LudovicCreator/status/2083976170932989982) — LudovicCreator · `Seedance 2.5` · 来源 `xianyu25`
+- [Vintage summer editorial](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-40-vintage-summer-editorial) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国乡村清晨出门散步](https://x.com/ayzalnooor24521/status/2101151635309564095) — @ayzalnooor24521 · `Seedance` · 来源 `learnprompt`
+- [韩国女生的社区健身房晨练](https://x.com/sipteaandcoffee/status/2104887547243774358) — @sipteaandcoffee · `Seedance` · 来源 `learnprompt`
+- [I Can'T Believe This Is How Far Ai](https://x.com/beechinour/status/2087359288649949620) — beechinour · `Seedance 2.5` · 来源 `xianyu25`
+- [Cinematic Story Study 765916](https://x.com/AIwithSynthia/status/2084488867705765916) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [萌娃偷搬面粉袋，洒出厨房小闹剧](https://x.com/Zarnab_with_Ai/status/2109109590067675629) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [creators are going to love this](https://x.com/mikenevermiss/status/2086056247191605556) — mikenevermiss · `Seedance 2.5` · 来源 `xianyu25`
+- [Maritime Museum Multilingual Narration](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_025) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [白龙帮女孩爆玉米花（全文提示词）](https://x.com/Alina_with_Ai/status/2109949664363675839) — Alina_with_Ai · `Seedance 2.5` · 来源 `xianyu25`
+- [Short 3D Bergaya 30 Detik. Generasi Tunggal. Referensi](https://x.com/Cencencahya12/status/2087317814218760515) — Cencencahya12 · `Seedance 2.5` · 来源 `xianyu25`
+- [黏土动画猫咪世界大变身](https://x.com/noorwithwifi/status/2078535850745626926) — @noorwithwifi · `Seedance 2.0` · 来源 `learnprompt`
+- [宝宝爬出卧室亲吻爸爸](https://x.com/Zarnab_with_Ai/status/2103436558422638792) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [The Video Lab - The Rivalry Between Two](https://x.com/RobotCleopatra/status/2085459960532451729) — RobotCleopatra · `Seedance 2.5` · 来源 `xianyu25`
+- [First-Person Cinematic Travel Vlog Montage](https://x.com/Shorelyn_/status/2088113339851546923) — Shorelyn_ · `Seedance 2.5` · 来源 `xianyu25`
+- [We Generated This Scene With Just One Trial](https://x.com/FutureStacked/status/2085079876609134948) — FutureStacked · `Seedance 2.5` · 来源 `xianyu25`
+- [紫发少女体育馆水系反击](https://x.com/ItsMaryamAi/status/2113095071696552347) — ItsMaryamAi · `Seedance 2.5` · 来源 `xianyu25`
+- [Orbital greenhouse](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-71-orbital-greenhouse) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [蓝衣女孩在健身房垫上苦练核心](https://x.com/YourAlphaMom/status/2133642717741654149) — @YourAlphaMom · `Seedance 2.5/Seedance Kling` · 来源 `learnprompt`
+- [I Turned Alexa Grey Into The Lead Of](https://x.com/MonetizationDon/status/2086585814624919552) — MonetizationDon · `Seedance 2.5` · 来源 `xianyu25`
+- [Elderly Couple Rainy Night Argument](https://x.com/MaAyyoub/status/2092758224483057997) — MaAyyoub · `Seedance 2.5` · 来源 `xianyu25`
+- [废墟教室里的末日少女](https://x.com/noorlewisx/status/2099739612155621444) — @noorlewisx · `Seedance` · 来源 `learnprompt`
+- [企鹅宝宝飞扑拥抱家人](https://x.com/Zarnab_with_Ai/status/2101989437181988957) — @Zarnab_with_Ai · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [平面图叠影的现代住宅室内漫游](https://x.com/everestchris6/status/2120175941616128277) — @everestchris6 · `Seedance/Seedance GPT Image 2.5` · 来源 `learnprompt`
+- [雨夜霓虹中走向黎明的女歌手](https://x.com/CaliraVal/status/2099725385571389852) — @CaliraVal · `Seedance` · 来源 `learnprompt`
+- [This Was Seedance 2.5 Kinda A Weird Prompt](https://x.com/GrimfelOfficial/status/2085159815685284340) — GrimfelOfficial · `Seedance 2.5` · 来源 `xianyu25`
+- [小水獭与蓝色新朋友分享冰淇淋](https://x.com/Zarnab_with_Ai/status/2097643808620196091) — @Zarnab_with_Ai · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [少女以异能摧毁坦克军团](https://x.com/itsSaira_1/status/2101205826895827053) — @itsSaira_1 · `Seedance` · 来源 `learnprompt`
+- [雪地白马上倒立弯弓射中粉气球](https://x.com/EugBass/status/2133177417275453805) — @EugBass · `Seedance 2.5` · 来源 `learnprompt`
+- [Creator desk transformation](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-21-creator-desk-transformation) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Creepy Hallway Horror Scene](https://x.com/Dariusdagenius/status/2097779993510019483) — Dariusdagenius · `Seedance 2.5` · 来源 `xianyu25`
+- [Underwater turtle](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-65-underwater-turtle) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Habis Motoran Jauh Akhirnya Sampai Di Depan Bangunan](https://x.com/NeoHideyoshi/status/2087007696705003956) — NeoHideyoshi · `Seedance 2.5` · 来源 `xianyu25`
+- [中式庭院里萌娃挥锤变出小猫惊呆白兔](https://x.com/laviniavelle/status/2110585994445770795) — @laviniavelle · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 2.5 山林徒步电影感跟拍短片](https://x.com/nawalsehar/status/2089219802598658291) — @nawalsehar · `Seedance` · 来源 `learnprompt`
+- [黑暗中世纪骑士动画提示词](https://x.com/itsSaira_1/status/2125830511646081486) — @itsSaira_1 · `Seedance 2.5` · 来源 `learnprompt`
+- [韩国女孩在首尔老街区的午后漫步](https://x.com/aiwithaly/status/2106238790666989717) — @aiwithaly · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 双角色 2D 动漫：小风筝的十四秒冒险](https://x.com/Lianaalane/status/2089563357074559014) — @Lianaalane · `Seedance` · 来源 `learnprompt`
+- [Realistic Early-2000s Korean MiniDV Video](https://x.com/john_my07/status/2092455222350405757) — john_my07 · `Seedance 2.5` · 来源 `xianyu25`
+- [Cats Chasing via Red Mini Motorcycle](https://x.com/Just_sharon7/status/2084901309988425731) — @Just_sharon7 · `Seedance 2.0` · 来源 `learnprompt`
+- [Seedance 2.5 + GPT Image 2 using](https://x.com/jin_okiru/status/2086127492453253535) — jin_okiru · `Seedance 2.5` · 来源 `xianyu25`
+- [韩系女子晨光护肤时刻](https://x.com/Aiwithmaha/status/2101138386132386252) — @Aiwithmaha · `Seedance` · 来源 `learnprompt`
+- [遥控器穿越泰坦尼克与恐龙世界](https://x.com/Alina_with_Ai/status/2110553760804319427) — Alina_with_Ai · `Seedance 2.5` · 来源 `xianyu25`
+- [雾林中的女子化身黑豹](https://x.com/itsSaira_1/status/2106596983565898079) — @itsSaira_1 · `Seedance 2.5` · 来源 `learnprompt`
+- [韩国女孩的乡间周日晨光](https://x.com/Ciri_ai/status/2092839994499174581) — @Ciri_ai · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [粉发女孩的慵懒游乐场漫游](https://x.com/Just_sharon7/status/2100983315381829840) — @Just_sharon7 · `Seedance` · 来源 `learnprompt`
+- [3D Animated Advertisement](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_013) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国女孩的社区健身房日常](https://x.com/AIwithkhan/status/2104408252670939438) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [列车车厢丧尸感染爆发](https://x.com/doctorwasif/status/2093550743945105687) — @doctorwasif · `Seedance` · 来源 `learnprompt`
+- [圣诞夜视频通话后她奔入雪中相拥](https://x.com/marryevan999/status/2132727858049208355) — @marryevan999 · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 参考图角色的房间自拍短片](https://x.com/AIwithSynthia/status/2089681501852237971) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [Seedance2.5 Pr Video① 30S Ai Video Generation Is](https://x.com/Cubic2014/status/2087370005898043846) — Cubic2014 · `Seedance 2.5` · 来源 `xianyu25`
+- [中世纪村庄里少女与白龙生火做饭](https://x.com/ZoyaAi_/status/2113998714842779948) — @ZoyaAi_ · `Seedance 2.5` · 来源 `learnprompt`
+- [敞篷车情侣海边看日落并拍照](https://x.com/codewithhajra/status/2119668766841672041) — @codewithhajra · `Seedance 2.5` · 来源 `learnprompt`
+- [首尔时尚女孩的日常与夜游](https://x.com/nawalsehar/status/2117122775060275551) — @nawalsehar · `Seedance 2.5` · 来源 `learnprompt`
+- [Retro-future cartoon](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-87-retro-future-cartoon) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [窗台红丝绒上沉睡幼龙睁眼](https://x.com/0xOgi/status/2110815532609847462) — 0xOgi · `Seedance 2.5` · 来源 `xianyu25`
+- [女孩出门一天后回家遇见橘猫](https://x.com/Zarnab_with_Ai/status/2125054727545385263) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [韩国山间夏日露营](https://x.com/nawalsehar/status/2092482623490916552) — @nawalsehar · `Seedance` · 来源 `learnprompt`
+- [It‘S Hot, Isn’T It? We‘Ve Prepared This For](https://x.com/picassong_art/status/2084115359028891940) — picassong_art · `Seedance 2.5` · 来源 `xianyu25`
+- [突破叙事边界-更多参考输入-参考视频-1-1](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part1/tab2/group1/reference1.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [Sau Khi Tôi Học Được Cách Pha Chế](https://x.com/john87445528/status/2084793296816066724) — john87445528 · `Seedance 2.5` · 来源 `xianyu25`
+- [Sushi precision](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-43-sushi-precision) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Lip color transformation](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-36-lip-color-transformation) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [蓝图叠映的现代住宅室内漫游](https://x.com/luqman_talks/status/2124456662874648732) — @luqman_talks · `Seedance/Seedance GPT Image 2.5` · 来源 `learnprompt`
+- [日本街头对话口型测试](https://x.com/tanabe_fragm/status/2083085216449741212) — tanabe_fragm · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国女子雨雪漫游伦敦巴黎莫斯科](https://x.com/HustleXR/status/2092492677384437909) — @HustleXR · `Seedance` · 来源 `learnprompt`
+- [男孩与幼龙的热带奇遇](https://x.com/aaassa120/status/2098468425421259070) — @aaassa120 · `Seedance` · 来源 `learnprompt`
+- [韩国职场女性疲惫的一天](https://x.com/Aiwithmaha/status/2110206983999726004) — @Aiwithmaha · `Seedance 2.0` · 来源 `learnprompt`
+- [清晨天台瑜伽，邻童探头嬉笑](https://x.com/doctorwasif/status/2122201520599122207) — @doctorwasif · `Seedance 2.5` · 来源 `learnprompt`
+- [Fire-grilled vegetables](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-46-fire-grilled-vegetables) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 咖啡机竖屏UGC广告](https://x.com/SadiaMalik182/status/2085947010293883115) — @SadiaMalik182 · `Seedance 2.5` · 来源 `learnprompt`
+- [GPT Image 2 + Seedance 看饿人的吃播短片](https://x.com/Just_sharon7/status/2089737554061148465) — @Just_sharon7 · `Seedance/Seedance GPT Image` · 来源 `learnprompt`
+- [冬日雪乡小屋里的小鸡、蘑菇餐与炉边黑猫](https://x.com/ZarnishNael/status/2124737082237309297) — @ZarnishNael · `Seedance 2.5` · 来源 `learnprompt`
+- [太空飞船驾驶舱 FPV 太空航行](https://x.com/LudovicCreator/status/2080593896451473497) — @LudovicCreator · `Seedance 2.0` · 来源 `learnprompt`
+- [𝐒𝐞𝐞𝐝𝐚𝐧𝐜𝐞𝟐.𝟓 Terlalu Kuat Banget Sampe Ngakak 😂 Coba](https://x.com/Cencencahya12/status/2086587944778014920) — Cencencahya12 · `Seedance 2.5` · 来源 `xianyu25`
+- [🍳 A Spicy Kitchen Skit, Two Ai Engines](https://x.com/ChangningL29508/status/2086279239423410239) — ChangningL29508 · `Seedance 2.5` · 来源 `xianyu25`
+- [传奇骑士堡垒之战](https://x.com/CharaspowerAI/status/2080306973220725206) — @CharaspowerAI · `Seedance 2.0` · 来源 `learnprompt`
+- [三国志10週くらい回ってやっぱり関羽がかっこいい！！ ナレーションあってるかどうかわからんＷｗ 【Pr / Seaart Creator Mission】 30](https://x.com/ohno_nori_on_x/status/2085879101093753244) — ohno_nori_on_x · `Seedance 2.5` · 来源 `xianyu25`
+- [Parking Lot Energy Hits Different After Midnight](https://x.com/bmx_ai13/status/2086041732068868579) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [First Seedance 2.5 Generation On Some Notes: 🎵](https://x.com/godswayfoundinc/status/2085887653132607917) — godswayfoundinc · `Seedance 2.5` · 来源 `xianyu25`
+- [Sketch-to-building reveal](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-97-sketch-to-building-reveal) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [首屏视频 2](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/02-first-screen-2) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [Created With Seedance 2.5 On Flovaai 🎬 50-Second](https://x.com/Madhuribhai/status/2087373094185050119) — Madhuribhai · `Seedance 2.5` · 来源 `xianyu25`
+- [东京夜空直升机之旅](https://x.com/noorlewisx/status/2093567063357088065) — @noorlewisx · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5. Wan 3.0. Minimax H3. Three Of](https://x.com/wavespeed_ai/status/2087366157489803693) — wavespeed_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [Film: *Empresses in the Palace* 甄嬛传 Segment: The Jinghong Dance 惊鸿舞](https://x.com/ibestools/status/2086739067014967532) — ibestools · `Seedance 2.5` · 来源 `xianyu25`
+- [女子在夜间粉色球场滑着滑板打网球](https://x.com/AIwithNatalia/status/2107056982163402833) — @AIwithNatalia · `Seedance 2.5` · 来源 `learnprompt`
+- [Good Morning Everyone. Seedance 2.5 Prompt: High Quality](https://x.com/bmx_ai13/status/2085177285603455460) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [与日本女孩的一日浪漫约会](https://x.com/noorlewisx/status/2093198693717647820) — @noorlewisx · `Seedance` · 来源 `learnprompt`
+- [水淹植物档案馆攀爬](https://x.com/bmx_ai13/status/2083276955634589734) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [雨夜车窗上的指尖](https://x.com/AIwithMinal/status/2093560634822762971) — @AIwithMinal · `Seedance` · 来源 `learnprompt`
+- [时尚 UGC 广告](https://x.com/Diplomeme/status/2079455816772649210) — @Diplomeme · `Seedance 2.0` · 来源 `learnprompt`
+- [手工绘本动画](https://x.com/AiMeowing/status/2083260086215184449) — AiMeowing · `Seedance 2.5` · 来源 `xianyu25`
+- [微型滑手穿越巨人暮色山丘](https://x.com/Just_sharon7/status/2103420922376163808) — @Just_sharon7 · `Seedance` · 来源 `learnprompt`
+- [Photorealistic Countryside Mystery Short Film](https://x.com/Strength04_X/status/2089178334353576020) — Strength04_X · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5: One-Take Video, Full Films 1. 30S](https://x.com/VALVETONLINE/status/2084115422874304592) — VALVETONLINE · `Seedance 2.5` · 来源 `xianyu25`
+- [Making these kinds of uniquely styled videos has gotten so much fun lately.](https://x.com/opener_ai/status/2086104050270113956) — opener_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [地下车库中黑色液态金属化为宝马跑车](https://x.com/itsSaira_1/status/2109495654607446267) — @itsSaira_1 · `Seedance 2.5` · 来源 `learnprompt`
+- [奢华美妆护肤 ASMR](https://x.com/sebatheepan/status/2080999511195828239) — @sebatheepan · `Seedance 2.0` · 来源 `learnprompt`
+- [Seedance 2.5 日本夏日祭浴衣自拍 vlog](https://x.com/im_shahid7/status/2087407192031068528) — @im_shahid7 · `Seedance 2.5` · 来源 `learnprompt`
+- [1989年西柏林街头日常](https://x.com/oggii_0/status/2097563915354063328) — @oggii_0 · `Seedance` · 来源 `learnprompt`
+- [🚨 Dola AI is giving FREE AI video credits](https://x.com/SarahAnnabels/status/2085416588480823385) — SarahAnnabels · `Seedance 2.5` · 来源 `xianyu25`
+- [从起床到与狗狗晨间散步](https://x.com/Caden_Flux/status/2092895039546384441) — @Caden_Flux · `Seedance` · 来源 `learnprompt`
+- [First-to-last frame season change](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-96-first-to-last-frame-season-change) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Modern house walkthrough](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-58-modern-house-walkthrough) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [女孩被萌犬追成街头跑酷](https://x.com/MissDelulu9/status/2092578120591446348) — @MissDelulu9 · `Seedance` · 来源 `learnprompt`
+- [沙发上嬉闹亲吻的兔子情侣](https://x.com/Zarnab_with_Ai/status/2099683790717325390) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [Pure Superhero Comedy At The Airport. Made Using](https://x.com/rahulnanda86/status/2086620480270909900) — rahulnanda86 · `Seedance 2.5` · 来源 `xianyu25`
+- [Mirror Selfie Goals Unlocked. Chic Cutout Crop +](https://x.com/bmx_ai13/status/2087360923824804343) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [6.1. Chinese New Year Gala Style: Zhen Huan & Hu Fei Show](https://x.com/johnAGI168/status/2020027994429911370?s=20) — johnAGI168 · `Seedance 2.0` · 来源 `zerolu`
+- [复古汽水广告 Crimson Cola](https://x.com/DjajaYerry75/status/2080666062690140315) — @DjajaYerry75 · `Seedance 2.0` · 来源 `learnprompt`
+- [绘画风海啸毁灭场景](https://x.com/Framer_X/status/2083538430987047131) — Framer_X · `Seedance 2.5` · 来源 `xianyu25`
+- [Desert night sky](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-56-desert-night-sky) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Personified IP Character Film](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_031) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [俄罗斯冰雪城市冬日旅行](https://x.com/Xaroon_x/status/2098642605735125046) — @Xaroon_x · `Seedance` · 来源 `learnprompt`
+- [都市女性从晨起到入眠的一天](https://x.com/noorlewisx/status/2102628377463275651) — @noorlewisx · `Seedance` · 来源 `learnprompt`
+- [Ash-Born Sisters in Mythic Short Film](https://x.com/bmx_ai13/status/2089488191455895665) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [Higgsfield ha publicado The Cully Hill Boys al completo](https://x.com/Nozelcode/status/2087199584774705224) — Nozelcode · `Seedance 2.5` · 来源 `xianyu25`
+- [爆汁生煎包的酥脆出锅时刻](https://x.com/Lianaalane/status/2096903888813330826) — @Lianaalane · `Seedance` · 来源 `learnprompt`
+- [Clay bakery morning](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-82-clay-bakery-morning) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Skincare serum](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-12-skincare-serum) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [mini DV 咖啡 ASMR vlog](https://x.com/Strength04_X/status/2083094742682787939) — @Strength04_X · `Seedance 2.5` · 来源 `learnprompt`
+- [阳光厨房里的巧克力蛋糕烘焙](https://x.com/AiwithElisia/status/2095381006031503710) — @AiwithElisia · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [Interior daylight motion](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-94-interior-daylight-motion) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Alpine cabin reveal](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-52-alpine-cabin-reveal) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [The Biggest Limitation Of Ai Video Has Never](https://x.com/I_amShiti/status/2084135805061382354) — I_amShiti · `Seedance 2.5` · 来源 `xianyu25`
+- [手工烘焙坊电影感商业广告](https://x.com/AIwithAliya/status/2090780603872624826) — @AIwithAliya · `Seedance 2.5` · 来源 `learnprompt`
+- [I Kept Waiting For An Ai Video Workflow](https://x.com/JoyJuliet_AI/status/2084834704583455221) — JoyJuliet_AI · `Seedance 2.5` · 来源 `xianyu25`
+- [Dreamina Seedance 2.5 From Is Now Available On](https://x.com/OpenRouter/status/2086260287683092792) — OpenRouter · `Seedance 2.5` · 来源 `xianyu25`
+- [Felt Animals — copy prompt](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-3) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Haribon, The King Of Birds, Rises Again Through](https://x.com/tanocortez/status/2087006006027116701) — tanocortez · `Seedance 2.5` · 来源 `xianyu25`
+- [江畔野餐偷吃炸鸡的虎帽猫](https://x.com/Zyrellix/status/2100081464469787115) — @Zyrellix · `Seedance` · 来源 `learnprompt`
+- [August 2 Video. Another Random-Ass Bilibili Video. It'S](https://x.com/KxRLTHELG/status/2084143180224852239) — KxRLTHELG · `Seedance 2.5` · 来源 `xianyu25`
+- [突破叙事边界-秒级画面掌控-输出-1](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part1/tab3/group1/output.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [电影感护肤美妆 Vlog](https://x.com/IsabellaHan_/status/2081055849556877749) — @IsabellaHan_ · `Seedance 2.0` · 来源 `learnprompt`
+- [堵车中的未来白车腾空绕烟圈飞行](https://x.com/noorlewisx/status/2118217361899782368) — @noorlewisx · `Seedance 2.5` · 来源 `learnprompt`
+- [Stop Using Seedance 2.5 For Every Shot We](https://x.com/gmi_cloud/status/2086975500485116208) — gmi_cloud · `Seedance 2.5` · 来源 `xianyu25`
+- [Quiet Countryside Summer Love Story](https://x.com/AIwithJessica/status/2097866141226205619) — AIwithJessica · `Seedance 2.5` · 来源 `xianyu25`
+- [Seven Shot Bedroom Candid Cat Call Doorbell](https://x.com/oggii_0/status/2085640281941307648) — oggii_0 · `Seedance 2.5` · 来源 `xianyu25`
+- [Cinematic Ai Video In Just 3 Steps! Workflow](https://x.com/Mitchico83/status/2084117502943191347) — Mitchico83 · `Seedance 2.5` · 来源 `xianyu25`
+- [少女在日本山巅记录春日风光](https://x.com/ayzalnooor24521/status/2093192618599755890) — @ayzalnooor24521 · `Seedance` · 来源 `learnprompt`
+- [突破叙事边界-30s连贯直出-输出-2](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part1/tab1/group2/output.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [I Mean I Did Learn That Seedance 2.5](https://x.com/SerialXAI/status/2086580609389084928) — SerialXAI · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国女孩的动物园初体验](https://x.com/saniaspeaks_/status/2093313802104439062) — @saniaspeaks_ · `Seedance` · 来源 `learnprompt`
+- [雪乡木屋里的冬日清晨](https://x.com/noorlewisx/status/2100460643874943066) — @noorlewisx · `Seedance` · 来源 `learnprompt`
+- [🎬🤖 Menurut Pembuat Postingan, Banyak Orang Akan Menyia-Nyiakan](https://x.com/stellarprtcol/status/2085908858548125949) — stellarprtcol · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 Is Insane For Cinematic Type Shots](https://x.com/chrisjarou/status/2086239890576978270) — chrisjarou · `Seedance 2.5` · 来源 `xianyu25`
+- [1.2. Denis Villeneuve Style Epic Desert Scene](https://x.com/johnAGI168/status/2020794007291404726?s=20) — johnAGI168 · `Seedance 2.0` · 来源 `zerolu`
+- [触碰碎晶的厨房幻变](https://x.com/laviniavelle/status/2100431886543978896) — @laviniavelle · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [Seedance 2.5 Is Insane. Built This 15-Second Ramayana](https://x.com/saikiranutthun1/status/2087346415488127164) — saikiranutthun1 · `Seedance 2.5` · 来源 `xianyu25`
+- [早春晴朗](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/zao-chun-qing-lang.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [韩国女孩的海滨咖啡漫游](https://x.com/aiwithaayat/status/2110600258871013510) — @aiwithaayat · `Seedance 2.5` · 来源 `learnprompt`
+- [The Cat That Changes Pose Every Time](https://x.com/pan_soramame_da/status/2085493871639994803) — pan_soramame_da · `Seedance 2.5` · 来源 `xianyu25`
+- [Justice awakens. The scales of truth begin to move.](https://x.com/FaithAifilm/status/2086732642649887120) — FaithAifilm · `Seedance 2.5` · 来源 `xianyu25`
+- [Elephant family crossing](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-63-elephant-family-crossing) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Dreamina Just Made Waves By Becoming The First](https://x.com/anumali21/status/2086285362104770964) — anumali21 · `Seedance 2.5` · 来源 `xianyu25`
+- [K-Pop 偶像后台 Vlog](https://x.com/AI__TSUBAKI/status/2081399474971373885) — @AI__TSUBAKI · `Seedance 2.0` · 来源 `learnprompt`
+- [首屏视频 1](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/01-first-screen-1) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [黑宝马车旁的车库时尚写真](https://x.com/MissDelulu9/status/2122893591681085545) — @MissDelulu9 · `Seedance 2.5` · 来源 `learnprompt`
+- [3D White Model Storyboard Preview](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_004) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [印尼女子的庭院闲暇与摩托车清洁日常](https://x.com/ai_anelia/status/2117239438942306560) — @ai_anelia · `Seedance 2.5` · 来源 `learnprompt`
+- [四川锦瑞和邦影业《杨戬》PV](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/yang-jian.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [Another Trial Using Seedance 2.5 With An Insane](https://x.com/martindacol/status/2084145439176036502) — martindacol · `Seedance 2.5` · 来源 `xianyu25`
+- [萌娃逛商场抱巨熊，跌倒获暖心帮助](https://x.com/Zarnab_with_Ai/status/2112502546770297161) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [白棚木椅与红棒棒糖时装写真](https://x.com/MissDelulu9/status/2127976693298352393) — @MissDelulu9 · `Seedance 2.5/Seedance Runway` · 来源 `learnprompt`
+- [秋日长椅上送花后的温柔拥抱](https://x.com/aiwithaly/status/2120750548609597605) — @aiwithaly · `Seedance 2.5` · 来源 `learnprompt`
+- [PROMPT [Character Reference Mapping] @ Image 1 is [Character Name], use @ Audio 1](https://x.com/ObsceneSelene/status/2087215968720486583) — ObsceneSelene · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国女孩的秋日山林徒步与登顶之旅](https://x.com/alixbuilds/status/2116381998499721651) — @alixbuilds · `Seedance 2.5` · 来源 `learnprompt`
+- [戴耳机的女子漫步都市，静享天台落日](https://x.com/AIwithkhan/status/2107081013583089797) — @AIwithkhan · `Seedance 2.5` · 来源 `learnprompt`
+- [折叠成球的威尼斯送信之旅](https://x.com/Just_sharon7/status/2100541954685895043) — @Just_sharon7 · `Seedance` · 来源 `learnprompt`
+- [机场插队者遭柔道翻摔](https://x.com/ItsMaryamAi/status/2112014524517851537) — ItsMaryamAi · `Seedance 2.5` · 来源 `xianyu25`
+- [Hand-painted train](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-81-hand-painted-train) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [夜班列车感染爆发实录](https://x.com/doctorwasif/status/2098639106712784933) — @doctorwasif · `Seedance` · 来源 `learnprompt`
+- [韩国女孩在首尔老街迎接冬日初雪](https://x.com/nawalsehar/status/2106251329085874184) — @nawalsehar · `Seedance 2.5` · 来源 `learnprompt`
+- [从蓝图到房屋的延时摄影变换](https://x.com/craftian_keskin/status/2075669026508853393) — @craftian_keskin · `Seedance 2.0` · 来源 `learnprompt`
+- [Hummingbird slow motion](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-62-hummingbird-slow-motion) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [One Of The Biggest Problems In Ai Video](https://x.com/heyearly__bird/status/2086603438415032803) — heyearly__bird · `Seedance 2.5` · 来源 `xianyu25`
+- [Fashion Brand Short Film](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_014) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [¡Llamando A Todos Los Creadores Visuales Y Editores](https://x.com/Adamaestr0_/status/2085057953598759159) — Adamaestr0_ · `Seedance 2.5` · 来源 `xianyu25`
+- [雨夜车站的奇妙邂逅](https://x.com/Elvorya/status/2104799320558256490) — @Elvorya · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 Shipped With Big Claims. Worth Checking](https://x.com/FlashBoardsAI/status/2086993843899994603) — FlashBoardsAI · `Seedance 2.5` · 来源 `xianyu25`
+- [Paper-cut forest](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-84-paper-cut-forest) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [未来街头时装七套造型变换](https://x.com/itxabdullaa/status/2105517564277436767) — @itxabdullaa · `Seedance/Seedance Runway` · 来源 `learnprompt`
+- [影视 8](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/11-user-work-8-影视) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [Anime-Style Avocado Toast Preparation In Kitchen](https://x.com/Sairah_0/status/2088827610902168020) — Sairah_0 · `Seedance 2.5` · 来源 `xianyu25`
+- [汤姆·索亚粉刷篱笆场景](https://x.com/airina_xyz/status/2081078057386021026) — @airina_xyz · `Seedance 2.0` · 来源 `learnprompt`
+- [月球咖啡馆对话](https://x.com/digitalwindai/status/2083281155286085911) — digitalwindai · `Seedance 2.5` · 来源 `xianyu25`
+- [日式恐怖根茎蔬菜村](https://x.com/BaBELL81/status/2083081164416561264) — BaBELL81 · `Seedance 2.5` · 来源 `xianyu25`
+- [纽约街头的金色时刻](https://x.com/Zyrellix/status/2100435436128882760) — @Zyrellix · `Seedance/Seedance Kling/Seedance Runway/Seedance Sora` · 来源 `learnprompt`
+- [Vlog Study 019109](https://x.com/doctorwasif/status/2083779989414019109) — doctorwasif · `Seedance 2.5` · 来源 `xianyu25`
+- [庭院吊床与清洗摩托的午后](https://x.com/doctorwasif/status/2099836703729172540) — @doctorwasif · `Seedance` · 来源 `learnprompt`
+- [Surreal Feather Petal Gown Fashion Film](https://x.com/TaliaAariz/status/2098169450830713007) — TaliaAariz · `Seedance 2.5` · 来源 `xianyu25`
+- [Dreamina Just Launched Seedance 2.5 (Including The Us)](https://x.com/alexconia/status/2084757534616035493) — alexconia · `Seedance 2.5` · 来源 `xianyu25`
+- [text to video 30s](https://x.com/sebatheepan/status/2083768136172552259) — sebatheepan · `Seedance 2.5` · 来源 `xianyu25`
+- [The Midnight Library. Seedance 2 On Prompt: Style](https://x.com/IqrasaifiAI/status/2085115378171081054) — IqrasaifiAI · `Seedance 2.5` · 来源 `xianyu25`
+- [梅树下掉落的心上人](https://x.com/Chaemate_/status/2105611129867395458) — @Chaemate_ · `Seedance` · 来源 `learnprompt`
+- [Wordless Narrative](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_001) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [高端口红美妆广告](https://x.com/AIwithSynthia/status/2077621815598592445) — @AIwithSynthia · `Seedance 2.0` · 来源 `learnprompt`
+- [夏夜乡村集市烟火漫游](https://x.com/nawalsehar/status/2097901351049294063) — @nawalsehar · `Seedance` · 来源 `learnprompt`
+- [I just nailed this video with Seedance 2.5 model](https://x.com/AIwithkhan/status/2086801478245859522) — AIwithkhan · `Seedance 2.5` · 来源 `xianyu25`
+- [一张分镜表生成三十秒成片](https://x.com/ichelpark/status/2110809251056861636) — ichelpark · `Seedance 2.5` · 来源 `xianyu25`
+- [I Made This 30 Seconds Ai Short Film](https://x.com/tanocortez/status/2084124907336589690) — tanocortez · `Seedance 2.5` · 来源 `xianyu25`
+- [健身房更衣室训练前准备](https://x.com/QAiStudio/status/2093565477192917480) — @QAiStudio · `Seedance` · 来源 `learnprompt`
+- [Seedance 单板滑雪地形公园流畅滑行短片](https://x.com/nawalsehar/status/2088854230626865490) — @nawalsehar · `Seedance` · 来源 `learnprompt`
+- [少女教巨龙用小火烤爱心面包](https://x.com/ElsaSofia__AI/status/2113089111699673461) — @ElsaSofia__AI · `Seedance 2.5` · 来源 `learnprompt`
+- [Bytedance'S Seedance 2.5 Makes 30-Second Videos With Audio](https://x.com/IPopov/status/2084107074938544279) — IPopov · `Seedance 2.5` · 来源 `xianyu25`
+- [溪畔白裙少女的夏日野餐](https://x.com/aiwithaayat/status/2100423982898115050) — @aiwithaayat · `Seedance` · 来源 `learnprompt`
+- [迪拜金色时刻飞行超跑脱困](https://x.com/mehwishkiran07/status/2112001612655071694) — mehwishkiran07 · `Seedance 2.5` · 来源 `xianyu25`
+- [Ai Video Isn’T Just Getting Prettier. It’S Learning](https://x.com/OmarAlshal/status/2086248825031668163) — OmarAlshal · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.0 Vs Seedance 2.5 Vs Minimax H3](https://x.com/atlas_cloud_ai/status/2084828944436711679) — atlas_cloud_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [声音：演员现场原声，精准口型同步](https://x.com/johnAGI168/status/2085751495153107144) — johnAGI168 · `Seedance 2.5` · 来源 `xianyu25`
+- [少女滑板穿行海滨山城](https://x.com/CaliraVal/status/2099357883133726827) — @CaliraVal · `Seedance` · 来源 `learnprompt`
+- [Knitted ocean](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-88-knitted-ocean) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [✨ Ai Video Creation Just Reached Another Level](https://x.com/IA_VisualLabs/status/2085147664262303759) — IA_VisualLabs · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国女大学生充实的一天](https://x.com/ayzalnooor24521/status/2099369971206013374) — @ayzalnooor24521 · `Seedance` · 来源 `learnprompt`
+- [High-Quality Replicas, Made With Seedance 2.5 I Forgot](https://x.com/ChangningL29508/status/2084764334518133190) — ChangningL29508 · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 双角色 3D 卡通：小蝴蝶的十四秒](https://x.com/ayzalnooor24521/status/2089559741718548578) — @ayzalnooor24521 · `Seedance` · 来源 `learnprompt`
+- [Crear Videos Con Ia Ya No Consiste Solo](https://x.com/EnzoSanchezIA/status/2085113603397738917) — EnzoSanchezIA · `Seedance 2.5` · 来源 `xianyu25`
+- [🎬 Ai Video Generation Is Evolving Faster Than](https://x.com/sarahwilliamsAI/status/2084119181402996842) — sarahwilliamsAI · `Seedance 2.5` · 来源 `xianyu25`
+- [游戏 7](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/10-user-work-7-游戏) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [九种语言鲜花接力](https://x.com/johnAGI168/status/2071957758467801512) — johnAGI168 · `Seedance 2.5` · 来源 `xianyu25`
+- [复古饮品女孩快节奏广告](https://x.com/soulful__ai/status/2103844376120340877) — @soulful__ai · `Seedance` · 来源 `learnprompt`
+- [万圣节时尚美妆大片 THE NIGHT BELONGS TO YOU](https://x.com/ImaStudio_ai/status/2113111408078643327) — ImaStudio_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [Cinematic Story Study 143211](https://x.com/Strength04_X/status/2085266065878143211) — Strength04_X · `Seedance 2.5` · 来源 `xianyu25`
+- [I Think We’Re Finally At The Point Where](https://x.com/ChrisGPT/status/2085885477995847759) — ChrisGPT · `Seedance 2.5` · 来源 `xianyu25`
+- [暗黑镜面精华液护肤广告](https://x.com/Zyrellix/status/2091393149805756450) — @Zyrellix · `Seedance` · 来源 `learnprompt`
+- [On Invideo, You Get Access To The World'S](https://x.com/invideoOfficial/status/2085070835732340883) — invideoOfficial · `Seedance 2.5` · 来源 `xianyu25`
+- [iPhone-shot Street Dance Music Video](https://x.com/applete77191758/status/2087212818047340844) — @applete77191758 · `Seedance 2.0` · 来源 `learnprompt`
+- [I’Ve Been Playing With Seedance 2.5 On Capcut](https://x.com/FellMentKE/status/2084150223723753857) — FellMentKE · `Seedance 2.5` · 来源 `xianyu25`
+- [2000 年代 MiniDV 汉江骑行](https://x.com/ZephyraLeigh/status/2081195428922708039) — @ZephyraLeigh · `Seedance 2.0` · 来源 `learnprompt`
+- [白色超跑飞越首尔江面降落楼顶](https://x.com/aiwithaayat/status/2112025080335339907) — @aiwithaayat · `Seedance 2.5` · 来源 `learnprompt`
+- [夜间动漫风格涂鸦隧道场景](https://x.com/TechieBySA/status/2081354591925305667) — @TechieBySA · `Seedance 2.0` · 来源 `learnprompt`
+- [夜间街头的全景街舞](https://x.com/MissDelulu9/status/2123258038459273373) — @MissDelulu9 · `Seedance 2.5` · 来源 `learnprompt`
+- [I Just Made My First Seedance 2.5 Video](https://x.com/StephenCadigan/status/2084761510790713773) — StephenCadigan · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 Is Live On Get 25% Off](https://x.com/iamrealsnow/status/2085923311243157707) — iamrealsnow · `Seedance 2.5` · 来源 `xianyu25`
+- [Create And Edit Cinematic Ai Videos In One](https://x.com/tanocortez/status/2084817712887533654) — tanocortez · `Seedance 2.5` · 来源 `xianyu25`
+- [休闲公寓参观](https://x.com/jaynwabueze/status/2083215236157358255) — @jaynwabueze · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [雾中哥特墓园里的黑袍少女与赤晶箭](https://x.com/Just_sharon7/status/2123409308176077171) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [One Idea. One Platform. Endless Possibilities. 🚀 Seedance](https://x.com/TheAva_AI/status/2085114604653260872) — TheAva_AI · `Seedance 2.5` · 来源 `xianyu25`
+- [高端生活方式口红商业广告视频](https://x.com/AIwithSynthia/status/2081032248179220680) — @AIwithSynthia · `Seedance 2.0` · 来源 `learnprompt`
+- [暖光卧室里刷手机的韩国女孩](https://x.com/aiwithaayat/status/2101159687677005989) — @aiwithaayat · `Seedance` · 来源 `learnprompt`
+- [巴黎街头红裙幻变](https://x.com/ayzalnooor24521/status/2100456445900710158) — @ayzalnooor24521 · `Seedance` · 来源 `learnprompt`
+- [地下说唱摄影棚表演](https://x.com/digitalwindai/status/2083594010271129750) — digitalwindai · `Seedance 2.5` · 来源 `xianyu25`
+- [夕阳下的经典野马跑车](https://x.com/Just_sharon7/status/2085277106960007654) — @Just_sharon7 · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Fine-dining dessert](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-50-fine-dining-dessert) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [意式黑手党风球鞋开箱](https://x.com/zeuuss_01/status/2110555543161000391) — zeuuss_01 · `Seedance 2.5` · 来源 `xianyu25`
+- [Holographic map](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-79-holographic-map) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [手持式护肤 Vlog 摄像机美学](https://x.com/Strength04_X/status/2077333945687925044) — @Strength04_X · `Seedance 2.0` · 来源 `learnprompt`
+- [I Gave Flux 3 And Seedance 2.5 The](https://x.com/ozansihay/status/2084737424081707183) — ozansihay · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 Moves Ai Video Beyond Isolated Short](https://x.com/nexusai_techs/status/2084098073945620911) — nexusai_techs · `Seedance 2.5` · 来源 `xianyu25`
+- [This Is Literally Fable Moment For Ai Filmmaking](https://x.com/HeyAbhishek/status/2087000627117457864) — HeyAbhishek · `Seedance 2.5` · 来源 `xianyu25`
+- [宠物幼龙偷吃晚餐引发庭院闹剧](https://x.com/itxabdullaa/status/2109603859513712776) — @itxabdullaa · `Seedance 2.5` · 来源 `learnprompt`
+- [一罐能量饮料唤醒极速早晨](https://x.com/doctorwasif/status/2099717908482207928) — @doctorwasif · `Seedance` · 来源 `learnprompt`
+- [乡间晨光中女子倾诉，花朵渐次绽放](https://x.com/AIwithZeeshi/status/2106967008650969278) — @AIwithZeeshi · `Seedance 2.5` · 来源 `learnprompt`
+- [Morning Market Phone Vlog Sequence](https://x.com/beegnyc/status/2092369441904550336) — beegnyc · `Seedance 2.5` · 来源 `xianyu25`
+- [白衣女子云端挥笔召唤水龙俯冲都市](https://x.com/juliaevee/status/2110191663666639097) — @juliaevee · `Seedance 2.5` · 来源 `learnprompt`
+- [Every Step Changed The World Around Them, But](https://x.com/FaithAifilm/status/2084128994220191903) — FaithAifilm · `Seedance 2.5` · 来源 `xianyu25`
+- [突破叙事边界-秒级画面掌控-输出-1](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/27-reference-generation-multimodal-tab3-group1-output) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [Wow, This Video Isn’T Real. I Can’T Believe](https://x.com/WolfRiccardo/status/2086964869266346031) — WolfRiccardo · `Seedance 2.5` · 来源 `xianyu25`
+- [Dark Playful Dinner Music Video](https://x.com/Christian_Luoma/status/2092377741974810834) — Christian_Luoma · `Seedance 2.5` · 来源 `xianyu25`
+- [LISTEN UP! 🔊](https://x.com/BrentLynch/status/2083937446971228251) — BrentLynch · `Seedance 2.5` · 来源 `xianyu25`
+- [女孩在老街区享受夏日午后](https://x.com/ayzalnooor24521/status/2130202225259733403) — @ayzalnooor24521 · `Seedance 2.5` · 来源 `learnprompt`
+- [霓虹未来舞台K-pop劲舞](https://x.com/CaliraVal/status/2095734903883342292) — @CaliraVal · `Seedance` · 来源 `learnprompt`
+- [蓝色浴衣少女的山村漫游与灯笼萤火之夜](https://x.com/laviniavelle/status/2108047815578644501) — @laviniavelle · `Seedance 2.5` · 来源 `learnprompt`
+- [巨龙帮女厨师烤肉，从焦黑到金黄](https://x.com/SadiaMalik182/status/2115314198452572369) — @SadiaMalik182 · `Seedance 2.5` · 来源 `learnprompt`
+- [暗黑奇幻动画穿越片头](https://x.com/yachimat_manga/status/2083477858337591666) — @yachimat_manga · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [红帽女孩天台夜景一镜拉远](https://x.com/builtbysable/status/2111838101727592771) — builtbysable · `Seedance 2.5` · 来源 `xianyu25`
+- [东京街头粉色手袋时尚大片](https://x.com/AIwithNatalia/status/2094277759547875413) — @AIwithNatalia · `Seedance/Seedance Kling/Seedance Runway` · 来源 `learnprompt`
+- [东亚女孩的伊斯坦布尔漫游：清真寺与海峡日落](https://x.com/CaliraVal/status/2112051825830662430) — @CaliraVal · `Seedance 2.5` · 来源 `learnprompt`
+- [老妇与死神共做手擀面并共餐](https://x.com/SadiaMalik182/status/2130956583073165475) — @SadiaMalik182 · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 十五秒连续对白健身房 vlog](https://x.com/noorlewisx/status/2089573549044568375) — @noorlewisx · `Seedance` · 来源 `learnprompt`
+- [Ai Can Now Follow Your Story Timeline. ⏱️](https://x.com/james_bonds0/status/2085078428102107621) — james_bonds0 · `Seedance 2.5` · 来源 `xianyu25`
+- [首尔霓虹夜街韩女 K-pop 独舞](https://x.com/mehvishs25/status/2110939101071593664) — mehvishs25 · `Seedance 2.5` · 来源 `xianyu25`
+- [荆棘木人与琉璃人形在旧屋相遇](https://x.com/itsSaira_1/status/2121100826894590435) — @itsSaira_1 · `Seedance 2.5` · 来源 `learnprompt`
+- [Cinematic Story Study 728019](https://x.com/ManuAGI01/status/2085980396802728019) — ManuAGI01 · `Seedance 2.5` · 来源 `xianyu25`
+- [从宇宙大爆炸到人类出现](https://x.com/RuzainaMeer/status/2096837494000308685) — @RuzainaMeer · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [I Love To Play With Seedance 2.5 On](https://x.com/danieldmai/status/2085455750587883680) — danieldmai · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 假装 DJ：三个女孩的夜派对短片](https://x.com/AIwithJessica/status/2088855031864832096) — @AIwithJessica · `Seedance` · 来源 `learnprompt`
+- [🚨 Seedance 2.5 Is Now In Capcut, And](https://x.com/Vinay_bharambe/status/2084145323505779106) — Vinay_bharambe · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 三十秒健身房日常 vlog](https://x.com/ZaraIrahh/status/2089195912119943367) — @ZaraIrahh · `Seedance` · 来源 `learnprompt`
+- [夜色敞篷车里，橘白猫为猫狗同伴唱歌](https://x.com/MahiraEhan/status/2109875307675017668) — @MahiraEhan · `Seedance 2.5` · 来源 `learnprompt`
+- [直升机蹦床跳跃视频提示词](https://x.com/mi7_crypto/status/2110875842343768404) — @mi7_crypto · `Seedance 2.0` · 来源 `learnprompt`
+- [伦敦地下 Techno 俱乐部](https://x.com/JMSvid/status/2083210992343756893) — JMSvid · `Seedance 2.5` · 来源 `xianyu25`
+- [Editorial mirror walk](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-35-editorial-mirror-walk) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Food photo steam](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-95-food-photo-steam) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Hasil Tes Kedua Nyobain Generate Musik Pakai Suno](https://x.com/LibraVisual/status/2084082816007168295) — LibraVisual · `Seedance 2.5` · 来源 `xianyu25`
+- [雨天偶遇温暖书店](https://x.com/Zyrellix/status/2101901362850353176) — @Zyrellix · `Seedance` · 来源 `learnprompt`
+- [Made with Seedance 2.5 (native 30-second video, no editing)](https://x.com/YourAlphaMom/status/2086883879705571790) — YourAlphaMom · `Seedance 2.5` · 来源 `xianyu25`
+- [纸雕红狐踏步，秋色自素白绽开](https://x.com/churvikv/status/2118324800305111137) — @churvikv · `Seedance 2.0/Seedance GPT Image 2.5` · 来源 `learnprompt`
+- [粉发女子漫步流逝的欧洲城](https://x.com/Just_sharon7/status/2102013620066636225) — @Just_sharon7 · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 30-Second One Prompt Create An Original](https://x.com/rafalors/status/2085546503050084447) — rafalors · `Seedance 2.5` · 来源 `xianyu25`
+- [Let yourself be hypnotized by the magical sound of the shamisen 👺](https://x.com/DanjiTosaka/status/2087183672201904230) — DanjiTosaka · `Seedance 2.5` · 来源 `xianyu25`
+- [飞越韩国城市街景](https://x.com/AIwithkhan/status/2113472557827645730) — AIwithkhan · `Seedance 2.5` · 来源 `xianyu25`
+- [宝宝与小动物乘西瓜船畅游奇幻水果河](https://x.com/Zarnab_with_Ai/status/2108504570603491475) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 2.5 超写实微距延时：种子发芽十秒](https://x.com/Yesandyou_/status/2088998841395921185) — @Yesandyou_ · `Seedance` · 来源 `learnprompt`
+- [朴素母亲归家团聚，华丽女子深夜独坐](https://x.com/Zarnab_with_Ai/status/2130125401888547178) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [武士与战马预告片](https://x.com/akiyoshisan/status/2083096891085213987) — akiyoshisan · `Seedance 2.5` · 来源 `xianyu25`
+- [Plus De Références. Plus De Possibilités Créatives. 🚀](https://x.com/BlaylockGold/status/2085097064581464070) — BlaylockGold · `Seedance 2.5` · 来源 `xianyu25`
+- [尖耳女剑士高速环绕动态展示](https://x.com/aimikoda/status/2132052401653711352) — @aimikoda · `Seedance 2.5` · 来源 `learnprompt`
+- [复古日式 POV Vlog](https://x.com/SimplyAnnisa/status/2081342566524486102) — @SimplyAnnisa · `Seedance 2.0` · 来源 `learnprompt`
+- [Bu Hafta Ai Tarafı Yine Nefes Aldırmadı. Kendimce](https://x.com/erhanmeydan/status/2084083810874822887) — erhanmeydan · `Seedance 2.5` · 来源 `xianyu25`
+- [黏土风格海盗鸭冒险](https://x.com/CharaspowerAI/status/2078072313686184334) — @CharaspowerAI · `Seedance 2.0` · 来源 `learnprompt`
+- [+ Seedance 2.5 🚀 Here’S A Glimpse Of](https://x.com/NovaIAHQ/status/2085115136381989133) — NovaIAHQ · `Seedance 2.5` · 来源 `xianyu25`
+- [七人女团粉霓虹舞台同步热舞](https://x.com/Chaemate_/status/2120407838677717383) — @Chaemate_ · `Seedance 2.5` · 来源 `learnprompt`
+- [I went for my Tennis practice and Seedance 2.5 handled rest](https://x.com/AIwithkhan/status/2087044885937586531) — AIwithkhan · `Seedance 2.5` · 来源 `xianyu25`
+- [千禧年代首尔情侣午后兜风](https://x.com/AIwithkhan/status/2104776214066188611) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.6 vs Kling 4.5: 3-Round Same-Prompt Showdown](https://x.com/aiflaq/status/2133874404216176759) — @aiflaq · `Seedance 2.6` · 来源 `hf`
+- [I Asked An Ai To Make A 30-Second](https://x.com/AnishJaitwar/status/2087344268797190191) — AnishJaitwar · `Seedance 2.5` · 来源 `xianyu25`
+- [Huge Launch News ✨ Seedance 2.5 Is Officially](https://x.com/PicLumen/status/2085893767119155357) — PicLumen · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国乡村女孩的菜摊日常](https://x.com/ayzalnooor24521/status/2103702041365557449) — @ayzalnooor24521 · `Seedance` · 来源 `learnprompt`
+- [云端未来文明](https://x.com/laviniavelle/status/2097622617968751012) — @laviniavelle · `Seedance` · 来源 `learnprompt`
+- [Lighthouse keeper](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-4-lighthouse-keeper) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Cinematic 2.5D Animation with Matte Lighting](https://x.com/itsPixieVerse/status/2089556209036575039) — itsPixieVerse · `Seedance 2.5` · 来源 `xianyu25`
+- [废墟之桥上的史诗骑士之战](https://x.com/CharaspowerAI/status/2081031751598535092) — @CharaspowerAI · `Seedance 2.0` · 来源 `learnprompt`
+- [Img -> GPT Image 2](https://x.com/alex_bagnuoli89/status/2086754348395033082) — alex_bagnuoli89 · `Seedance 2.5` · 来源 `xianyu25`
+- [蓝围巾小鸭的桃园甜蜜时光](https://x.com/Zarnab_with_Ai/status/2104397688511103374) — @Zarnab_with_Ai · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [Sports Film Study 255212](https://x.com/tanabe_fragm/status/2085212348827255212) — tanabe_fragm · `Seedance 2.5` · 来源 `xianyu25`
+- [金色海滩上的深海蓝香水](https://x.com/laviniavelle/status/2100071299968032968) — @laviniavelle · `Seedance` · 来源 `learnprompt`
+- [芒果汁商业广告](https://x.com/AIwithSynthia/status/2080520939989811413) — @AIwithSynthia · `Seedance 2.0` · 来源 `learnprompt`
+- [母亲清晨照料幼女直至疲惫](https://x.com/Zarnab_with_Ai/status/2129175607296843964) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [Absurd Comedy In A Hotel Pool](https://x.com/YourAlphaMom/status/2088749172543410403) — YourAlphaMom · `Seedance 2.5` · 来源 `xianyu25`
+- [大长今逗笑中宗](https://x.com/drjoetw/status/2085949088818962471) — @drjoetw · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [凤凰骑士变身序列](https://x.com/LudovicCreator/status/2081092171428401560) — @LudovicCreator · `Seedance 2.0` · 来源 `learnprompt`
+- [Smart ring demonstration](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-19-smart-ring-demonstration) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Winter reunion](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-8-winter-reunion) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Big News For Ai Video Creators. Seedance 2.5](https://x.com/Hasan_Arfi/status/2084129595423592826) — Hasan_Arfi · `Seedance 2.5` · 来源 `xianyu25`
+- [金色暮光下的曼哈顿顶层香水时刻](https://x.com/AIwithZeeshi/status/2110579418271818208) — @AIwithZeeshi · `Seedance 2.5` · 来源 `learnprompt`
+- [This 30-Second Gym Clip Was Generated In A](https://x.com/nextbrief/status/2087370812999250047) — nextbrief · `Seedance 2.5` · 来源 `xianyu25`
+- [乡间少女与喷火龙共烤火鸡](https://x.com/Arzoo12sh/status/2113215535706198293) — @Arzoo12sh · `Seedance 2.5` · 来源 `learnprompt`
+- [Honest Flux 3 Breakdown, Because We Said We'D](https://x.com/godswayfoundinc/status/2085100981272932726) — godswayfoundinc · `Seedance 2.5` · 来源 `xianyu25`
+- [Forget The One-Prompt Ai Video Demo. The Real](https://x.com/ColawMide/status/2084834587990229224) — ColawMide · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.0 电影感东亚女性生活方式短片](https://x.com/AiwithElisia/status/2088846290130190784) — @AiwithElisia · `Seedance` · 来源 `learnprompt`
+- [It was ridiculously easy.](https://x.com/minchoi/status/2086660657269588278) — minchoi · `Seedance 2.5` · 来源 `xianyu25`
+- [Parisian Girls At Apero Time 🍷 Seedance 2.5](https://x.com/steftranquillin/status/2084762541058670921) — steftranquillin · `Seedance 2.5` · 来源 `xianyu25`
+- [🤖❤️ Even Ai Can Create Moments Full Of](https://x.com/RawtSuthar/status/2086646256655614045) — atlas_community · `Seedance 2.5` · 来源 `xianyu25`
+- [地震废墟中阻挡飞石的女子](https://x.com/AIwithMinal/status/2094297733175902349) — @AIwithMinal · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 Philippines: Pinoy Ai Filmmaker | Official](https://x.com/PinoyAIFilms11/status/2085866243282850277) — PinoyAIFilms11 · `Seedance 2.5` · 来源 `xianyu25`
+- [水彩水族馆章鱼之旅](https://x.com/jAlpha_create/status/2083433664889962531) — jAlpha_create · `Seedance 2.5` · 来源 `xianyu25`
+- [智能手表产品生活方式广告](https://x.com/AIwithkhan/status/2080519081959276735) — @AIwithkhan · `Seedance 2.0` · 来源 `learnprompt`
+- [金甲骑士在废墟教堂中抵御恶魔](https://x.com/itsSaira_1/status/2111672000200724504) — @itsSaira_1 · `Seedance 2.5` · 来源 `learnprompt`
+- [Acceptance Letter's Quiet Joy](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25cap_007) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [女孩乘直升机夜游东京湾与城市地标](https://x.com/Just_sharon7/status/2113594768400023908) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [Sneaker energy film](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-13-sneaker-energy-film) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [女子为巨型布偶猫洗澡吹毛](https://x.com/Aiwithmaha/status/2110921969420177453) — @Aiwithmaha · `Seedance 2.0` · 来源 `learnprompt`
+- [吉卜力工作室风格牛角面包烘焙坊](https://x.com/Ciri_ai/status/2080302214640468225) — @Ciri_ai · `Seedance 2.0` · 来源 `learnprompt`
+- [韩国女孩在首尔的悠然一日](https://x.com/Lianaalane/status/2113502626016825590) — @Lianaalane · `Seedance 2.0` · 来源 `learnprompt`
+- [日本の夏のキャンペーンCm風動画を、 Seedance 2.5で作ってみました。 『また、夏に会おう。』 Text-To-Videoで30秒まるごと一発生成して](https://x.com/tonomisugi/status/2084113609240801655) — tonomisugi · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 Philippines: I Made The Rain Stop](https://x.com/PinoyAIFilms11/status/2087330000030900565) — PinoyAIFilms11 · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 Emotion control is insane. Made with](https://x.com/doctorwasif/status/2087151667141828740) — doctorwasif · `Seedance 2.5` · 来源 `xianyu25`
+- [周一清晨的倒悬入水仪式](https://x.com/Just_sharon7/status/2104544058471502330) — @Just_sharon7 · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 多参考图锁定人物形象短片](https://x.com/ElsaSofia__AI/status/2089306746804375878) — @ElsaSofia__AI · `Seedance` · 来源 `learnprompt`
+- [Trying Out Seedance 2.5 On Openart 🔥😬 •](https://x.com/aplifere/status/2085902525153284235) — aplifere · `Seedance 2.5` · 来源 `xianyu25`
+- [萌娃在奇幻村庄邂逅巨狮](https://x.com/Zarnab_with_Ai/status/2110921224788578390) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [越南城市踏板车长镜头](https://x.com/noman23761/status/2083479371621216517) — noman23761 · `Seedance 2.5` · 来源 `xianyu25`
+- [Y han abierto el proyecto al público](https://x.com/igus_ai/status/2087188574194086191) — igus_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [少女骑行田野静享乡间夏日](https://x.com/Zyrellix/status/2104061053898228130) — @Zyrellix · `Seedance` · 来源 `learnprompt`
+- [Reference Images: Midjourney &Amp; Chatgpt Video/Sfx/Music: Seedance 2.5](https://x.com/MindfulPreneurX/status/2085473319097356700) — MindfulPreneurX · `Seedance 2.5` · 来源 `xianyu25`
+- [Early-2000s Korean Home Video Style](https://x.com/john_my07/status/2092086330956153208) — john_my07 · `Seedance 2.5` · 来源 `xianyu25`
+- [+ SOPHISTICATED EDITORIAL TRAVEL POSTER](https://x.com/AiwithLariab/status/2094618926475055509) — AiwithLariab · `Seedance 2.5` · 来源 `xianyu25`
+- [韩式暗黑奇幻：仪式厅双女牺牲之爱](https://x.com/AiWithIqra/status/2112723308160659646) — AiWithIqra · `Seedance 2.5` · 来源 `xianyu25`
+- [I One-Shotted A Full Movie-Style Trailer For On](https://x.com/advait_jayant/status/2086247174468211074) — advait_jayant · `Seedance 2.5` · 来源 `xianyu25`
+- [哥特城堡巫师决斗现实崩坏](https://x.com/AiWithAyesha/status/2113097289422278982) — AiWithAyesha · `Seedance 2.5` · 来源 `xianyu25`
+- [Kadang Lihat Pasangan Yang Bisa Lari-Larian Di Pantai](https://x.com/Cupang1997/status/2085901777405464576) — Cupang1997 · `Seedance 2.5` · 来源 `xianyu25`
+- [雪山木屋里的冬日慢生活](https://x.com/Lianaalane/status/2103359307874226667) — @Lianaalane · `Seedance` · 来源 `learnprompt`
+- [深夜空荡健身房的哑铃训练](https://x.com/MissDelulu9/status/2129550089215672533) — @MissDelulu9 · `Seedance 2.5` · 来源 `learnprompt`
+- [网红奢华别墅探店](https://x.com/techhalla/status/2077516915195736088) — @techhalla · `Seedance 2.0` · 来源 `learnprompt`
+- [New Ai Video Tools Launch All The Time](https://x.com/saniaspeaks_/status/2086603436829655170) — saniaspeaks_ · `Seedance 2.5` · 来源 `xianyu25`
+- [雨夜街灯下的未完告别](https://x.com/Weeleey6/status/2095902275898126648) — @Weeleey6 · `Seedance` · 来源 `learnprompt`
+- [Cinematic Story Study 915882](https://x.com/tanabe_fragm/status/2084446045379915882) — tanabe_fragm · `Seedance 2.5` · 来源 `xianyu25`
+- [维多利亚温室机械蜂鸟](https://x.com/PromptSin/status/2083077699917258779) — PromptSin · `Seedance 2.5` · 来源 `xianyu25`
+- [六个房间风格旅程](https://x.com/johnAGI168/status/2072200991152255188) — johnAGI168 · `Seedance 2.5` · 来源 `xianyu25`
+- [蓝发女子折返奔跑，骑电动车男子失衡摔倒](https://x.com/Aiwithmaha/status/2114561253398261881) — @Aiwithmaha · `Seedance 2.0` · 来源 `learnprompt`
+- [女囚午夜监狱突然尸变爬行](https://x.com/AIwithSynthia/status/2119275943357546798) — @AIwithSynthia · `Seedance 2.5` · 来源 `learnprompt`
+- [Using Seedance 2.5 + Topaz Upscaler inside . .](https://x.com/Motion_Viz/status/2086116255111786932) — Motion_Viz · `Seedance 2.5` · 来源 `xianyu25`
+- [The Evolution Of Currency](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_024) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [京都旧巷里的夏日漫步](https://x.com/ElsaSofia__AI/status/2097281634370568317) — @ElsaSofia__AI · `Seedance` · 来源 `learnprompt`
+- [When Making This Teaser/Montage, I Set Up 3](https://x.com/tarumainfo/status/2084787832141533419) — tarumainfo · `Seedance 2.5` · 来源 `xianyu25`
+- [年轻女子漫步韩国海滨村落与日落海岸](https://x.com/ayzalnooor24521/status/2109121097803374790) — @ayzalnooor24521 · `Seedance 2.0` · 来源 `learnprompt`
+- [Playing With Seedance 2.5 This Is One Shot](https://x.com/ysnverse/status/2086198718533967932) — ysnverse · `Seedance 2.5` · 来源 `xianyu25`
+- [茶粉罐特写、倒奶与分层冰饮](https://x.com/AIwithRubii/status/2130166141037486360) — @AIwithRubii · `Seedance 2.0` · 来源 `learnprompt`
+- [海滩上水獭为海龟叠石塔](https://x.com/Zarnab_with_Ai/status/2095823249968148533) — @Zarnab_with_Ai · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [暮色海岸上奔跑者化身黑豹、火凤凰、巨鲸与灰熊](https://x.com/itsSaira_1/status/2109857577920344375) — @itsSaira_1 · `Seedance 2.5` · 来源 `learnprompt`
+- [This Looks Like A Cinematic Adventure/Exploration Sequence, So](https://x.com/Dipanshu_AI/status/2087360617762136457) — Dipanshu_AI · `Seedance 2.5` · 来源 `xianyu25`
+- [落日古城漫游与街角咖啡](https://x.com/CaliraVal/status/2097184908250845406) — @CaliraVal · `Seedance` · 来源 `learnprompt`
+- [i just made this video with seedance 2.5 & it's honestly absurd how real it feels](https://x.com/PhedEU/status/2087155737784918460) — PhedEU · `Seedance 2.5` · 来源 `xianyu25`
+- [Adjust Film Style](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_008) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国少女的课堂与海岸漫游](https://x.com/aiwithaayat/status/2099802672966820235) — @aiwithaayat · `Seedance` · 来源 `learnprompt`
+- [90s Diner Time Freeze Effect](https://x.com/techhalla/status/2085200942060691807) — @techhalla · `Seedance 2.5` · 来源 `learnprompt`
+- [Luxury Rooftop Helicopter Party](https://x.com/LufzzLiz/status/2081365529101815987) — @LufzzLiz · `Seedance 2.0` · 来源 `learnprompt`
+- [地中海山景别墅内外巡游](https://x.com/noorlewisx/status/2092109145055150431) — @noorlewisx · `Seedance` · 来源 `learnprompt`
+- [夜行卧铺列车感染惊魂](https://x.com/AIwithSynthia/status/2100803982197502368) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [废弃工厂里想要飞翔的机器人与机械狗](https://x.com/aimikoda/status/2089697506296737930) — @aimikoda · `Seedance/Seedance Nano Banana` · 来源 `learnprompt`
+- [阿马尔菲海岸奢华珠宝广告](https://x.com/Just_sharon7/status/2080973878705434901) — @Just_sharon7 · `Seedance 2.0` · 来源 `learnprompt`
+- [放学后少女沿海追着列车回眸](https://x.com/ayzalnooor24521/status/2096440173072674962) — @ayzalnooor24521 · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 Is Live In The Us 🇺🇸](https://x.com/rafalors/status/2085546498893529341) — rafalors · `Seedance 2.5` · 来源 `xianyu25`
+- [奶奶与狸猫麻雀逛早市](https://x.com/Just_sharon7/status/2103503970815930610) — @Just_sharon7 · `Seedance` · 来源 `learnprompt`
+- [Product Commercial Study 662980](https://x.com/AIwithSynthia/status/2085617736940662980) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [暗蓝香水瓶雾光广告](https://x.com/juliaevee/status/2095745759027028252) — @juliaevee · `Seedance` · 来源 `learnprompt`
+- [红衣旅人的中国山水都市之旅](https://x.com/Diplomeme/status/2099726668164444397) — @Diplomeme · `Seedance` · 来源 `learnprompt`
+- [Headphone Ad: Cinematic Motion And Rhythm Transfer](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25cap_003) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [I Didn'T Expect Al Video To Reach This](https://x.com/Fatima_RP120/status/2086603438755099010) — atlas_community · `Seedance 2.5` · 来源 `xianyu25`
+- [Astronomy Knowledge Visualization](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_020) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [I Tried 2.5 On Byteplus Lumina For A](https://x.com/ginacostag_/status/2086986336591098081) — ginacostag_ · `Seedance 2.5` · 来源 `xianyu25`
+- [Video created with Seedance 2.5 on](https://x.com/bmx_ai13/status/2086863648039784738) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [Have You Used Infinite Forward Dolly Zoom In](https://x.com/tanocortez/status/2084809688538026107) — tanocortez · `Seedance 2.5` · 来源 `xianyu25`
+- [都市女生从晨起到入眠的一天](https://x.com/ZorviaLux/status/2101900075647778976) — @ZorviaLux · `Seedance` · 来源 `learnprompt`
+- [首尔老街的悠闲散步](https://x.com/AIwithkhan/status/2105860239375638663) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [韩国女生的英格兰冬日旅行](https://x.com/Harry_thingss/status/2102993120942346594) — @Harry_thingss · `Seedance` · 来源 `learnprompt`
+- [首尔女子的优雅日常](https://x.com/Zoyavelle/status/2101893707897381209) — @Zoyavelle · `Seedance` · 来源 `learnprompt`
+- [Energetic Young Woman in Casual Morning Attire](https://x.com/Strength04_X/status/2088694686232031652) — Strength04_X · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 生成马尔代夫骑行纪录片长镜头](https://x.com/techhalla/status/2088099038839316601) — techhalla · `Seedance 2.5` · 来源 `xianyu25`
+- [You Keep Running… But The Exit Never Gets](https://x.com/bmx_ai13/status/2085919677713355003) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 Está Disponible Por Primera Vez A](https://x.com/MatiasSchrank/status/2085198826730606926) — MatiasSchrank · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 Just Gave Me Wings 💸 Prompt](https://x.com/AIwithkhan/status/2085559822502728160) — AIwithkhan · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国女孩的首尔秋日生活剪影](https://x.com/Lianaalane/status/2116042775007474169) — @Lianaalane · `Seedance 2.0` · 来源 `learnprompt`
+- [The Ai Video Game Just Shifted. Dreamina Is](https://x.com/JenniferTh32655/status/2086284462917333393) — JenniferTh32655 · `Seedance 2.5` · 来源 `xianyu25`
+- [Warning: Explicit Sexual Content Seedance 2.5 On Borrowing](https://x.com/EstrangedThots/status/2085915926340174134) — atlas_community · `Seedance 2.5` · 来源 `xianyu25`
+- [Got A Video Idea Stuck In Your Head?](https://x.com/_guillecasaus/status/2085480227388424559) — _guillecasaus · `Seedance 2.5` · 来源 `xianyu25`
+- [As Always Everyone Is Blind Staring At The](https://x.com/levelsio/status/2086224231277216132) — levelsio · `Seedance 2.5` · 来源 `xianyu25`
+- [突破叙事边界-30s连贯直出-输出-1](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/13-reference-generation-multimodal-tab1-group1-output) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [If You'Re Creating Ai Videos On A Regular](https://x.com/ZohaibAi__sf/status/2085555725082726760) — ZohaibAi__sf · `Seedance 2.5` · 来源 `xianyu25`
+- [Use the uploaded reference image as the exact character reference. Preserve her](https://x.com/AIwithSynthia/status/2087079974935396603) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [小龙帮安妮烘干衣物翻车](https://x.com/ElsaSofia__AI/status/2113452567724446183) — ElsaSofia__AI · `Seedance 2.5` · 来源 `xianyu25`
+- [韩服少女奔过古代市集](https://x.com/Aiwithmaha/status/2102260032348078455) — @Aiwithmaha · `Seedance` · 来源 `learnprompt`
+- [泥土中诞生的罐中小鸟](https://x.com/Yesandyou_/status/2090075447195480403) — @Yesandyou_ · `Seedance` · 来源 `learnprompt`
+- [孩子与巨龙的野餐混战](https://x.com/AiMeowing/status/2083516822054175096) — @AiMeowing · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [洪水村庄生存惊悚](https://x.com/rahulnanda86/status/2083216901426286728) — rahulnanda86 · `Seedance 2.5` · 来源 `xianyu25`
+- [Still Amazed That We Can Generate A 30](https://x.com/junwatu/status/2086612927881322632) — junwatu · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 On Prompt: Create A Hyper-Realistic 15-Second](https://x.com/mehvishs25/status/2087373534985412906) — mehvishs25 · `Seedance 2.5` · 来源 `xianyu25`
+- [樱花校园下的温柔告白](https://x.com/nawalsehar/status/2095372757890687162) — @nawalsehar · `Seedance` · 来源 `learnprompt`
+- [I Was Testing Seedance 2.5 Today When My](https://x.com/tierrealex44/status/2086208410286989502) — tierrealex44 · `Seedance 2.5` · 来源 `xianyu25`
+- [The Biggest Challenge In Generative Video Has Always](https://x.com/nativeadsai/status/2087367702851752159) — nativeadsai · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 Has Been So Fun To Use](https://x.com/chrisjarou/status/2086250761336336877) — chrisjarou · `Seedance 2.5` · 来源 `xianyu25`
+- [公鸡激流营救三只小鸡](https://x.com/Zarnab_with_Ai/status/2097272507518587145) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [红发美人鱼深海遇见巨鲸](https://x.com/TaliaAariz/status/2112272292809937337) — TaliaAariz · `Seedance 2.5` · 来源 `xianyu25`
+- [Flux 3 Live On Maxfusion Ai And It](https://x.com/OriSilver/status/2084741916638220669) — OriSilver · `Seedance 2.5` · 来源 `xianyu25`
+- [Rainforest macro journey](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-57-rainforest-macro-journey) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Ancient Egyptian Scribe's Deadline Struggle](https://x.com/restofart/status/2088415143663218756) — restofart · `Seedance 2.5` · 来源 `xianyu25`
+- [Trippy Music Video](https://x.com/rahulnanda86/status/2083355736479052209) — rahulnanda86 · `Seedance 2.5` · 来源 `xianyu25`
+- [Korean Fantasy Romance Drama](https://x.com/JuliaClarky/status/2079586851862835248) — @JuliaClarky · `Seedance 2.0` · 来源 `learnprompt`
+- [星尘巨鲸游弋金色晚霞云海](https://x.com/Nisha_zin/status/2110900455094227189) — Nisha_zin · `Seedance 2.5` · 来源 `xianyu25`
+- [少年与小狐狸在金色山间草甸相遇](https://x.com/Elvorya/status/2114235357961306286) — @Elvorya · `Seedance 2.5` · 来源 `learnprompt`
+- [宝石蝎幻化为高跟鞋](https://x.com/juliaevee/status/2092783528887083290) — @juliaevee · `Seedance` · 来源 `learnprompt`
+- [云海仙宫中的独行人](https://x.com/ClaraOnAI/status/2115753803375141156) — @ClaraOnAI · `Seedance 2.5` · 来源 `learnprompt`
+- [Ai Video Just Leveled Up. Dreamina Is Proud](https://x.com/nehasingh198/status/2086284453736026164) — nehasingh198 · `Seedance 2.5` · 来源 `xianyu25`
+- [突破叙事边界-更多参考输入-参考视频-2-4](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part1/tab2/group2/reference4.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [This Is The Kind Of Ai Video That](https://x.com/filodyprincess/status/2086622239240445999) — filodyprincess · `Seedance 2.5` · 来源 `xianyu25`
+- [2003年韩国女孩初次相亲前的慌乱梳妆](https://x.com/doctorwasif/status/2112049724396310833) — @doctorwasif · `Seedance 2.5` · 来源 `learnprompt`
+- [Couture hallway](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-31-couture-hallway) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Concept Short Film](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_002) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [吊扇掠影下的秋日换装](https://x.com/AIwithkhan/status/2102221702667309467) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [夏日厨房里的日式猪排盖饭](https://x.com/Goodmanprotocol/status/2098845134326808734) — @Goodmanprotocol · `Seedance` · 来源 `learnprompt`
+- [地铁疾驰中的粉裙夏夜女孩](https://x.com/Harry_thingss/status/2103494748132770038) — @Harry_thingss · `Seedance` · 来源 `learnprompt`
+- [废墟城市连续逃亡](https://x.com/Runaway_Rhino/status/2083557520421880148) — Runaway_Rhino · `Seedance 2.5` · 来源 `xianyu25`
+- [Dreamina Seedance 2.5 Just Broke Ai Video’S Biggest](https://x.com/JulianGoldieSEO/status/2084761299989549465) — JulianGoldieSEO · `Seedance 2.5` · 来源 `xianyu25`
+- [【朗報】Higgsfieldが動画生成モデル「Seedance 2.5」を7日間クレジット消費ゼロで無制限開放。 最もリアルで実運用に耐える動画モデル。触ってお](https://x.com/masahirochaen/status/2085557899896742103) — masahirochaen · `Seedance 2.5` · 来源 `xianyu25`
+- [宠物主与爱犬的一日陪伴](https://x.com/AIwithZeeshi/status/2094663938491187561) — @AIwithZeeshi · `Seedance` · 来源 `learnprompt`
+- [Product Commercial Study 045019](https://x.com/AIwithSynthia/status/2084264050717045019) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [影视 6](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/09-user-work-6-影视) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [酷热健身房里的双人训练](https://x.com/noorlewisx/status/2094279439718953086) — @noorlewisx · `Seedance` · 来源 `learnprompt`
+- [韩屋雨巷里的少女与猫](https://x.com/AiwithElisia/status/2094345617673978115) — @AiwithElisia · `Seedance` · 来源 `learnprompt`
+- [定格动画扑克牌艺术短片](https://x.com/bmx_ai13/status/2077208527840391188) — @bmx_ai13 · `Seedance 2.0` · 来源 `learnprompt`
+- [Street interview opener](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-29-street-interview-opener) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [闺蜜自驾奔赴山间落日](https://x.com/aiwithaayat/status/2103701422252683461) — @aiwithaayat · `Seedance` · 来源 `learnprompt`
+- [突破叙事边界-更多参考输入-输出-1](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part1/tab2/group1/output.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [韩国女孩的东京漫游：从落日到霓虹夜色](https://x.com/Aiwithmaha/status/2110597035502272787) — @Aiwithmaha · `Seedance 2.0` · 来源 `learnprompt`
+- [溪畔西瓜与向日葵的夏日漫步](https://x.com/Lianaalane/status/2096465196856340515) — @Lianaalane · `Seedance` · 来源 `learnprompt`
+- [樱花盛开的铁路道口旁漫步的女学生](https://x.com/Aiwithmaha/status/2111294203095629930) — @Aiwithmaha · `Seedance 2.0` · 来源 `learnprompt`
+- [女武士与白龙击碎熔岩天体](https://x.com/Zyrellix/status/2092121112746287527) — @Zyrellix · `Seedance` · 来源 `learnprompt`
+- [Night Rain City Cinematic Confrontation](https://x.com/sha_zdiii/status/2089892996036927746) — AIwithWania · `Seedance 2.5` · 来源 `xianyu25`
+- [空气炸锅同烹薯条与脆皮鸡腿](https://x.com/Lianaalane/status/2091392675912221176) — @Lianaalane · `Seedance` · 来源 `learnprompt`
+- [韩国女孩的雨天街巷与小店之旅](https://x.com/Lianaalane/status/2106951270380802264) — @Lianaalane · `Seedance 2.5` · 来源 `learnprompt`
+- [红裙女子提着食材登上云端山顶小屋](https://x.com/sophiaparkerr_/status/2107096810783461509) — @sophiaparkerr_ · `Seedance 2.5` · 来源 `learnprompt`
+- [Toma El Control Total De Tus Anuncios De](https://x.com/PolloAIES/status/2086996116453683263) — PolloAIES · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国少女的雪山村庄之旅](https://x.com/ayzalnooor24521/status/2104443916695347682) — @ayzalnooor24521 · `Seedance` · 来源 `learnprompt`
+- [雾夜灯塔守望者与海上光灵](https://x.com/SyntheSarah/status/2097182529564365135) — @SyntheSarah · `Seedance` · 来源 `learnprompt`
+- [Ai Can Create Amazing Scenes. But Can It](https://x.com/RyanAISolo/status/2086603436536340917) — RyanAISolo · `Seedance 2.5` · 来源 `xianyu25`
+- [举手、夜路与酒吧的三版过场对照](https://x.com/SergioKenzie/status/2125273692796039307) — @SergioKenzie · `Seedance 2.5` · 来源 `learnprompt`
+- [首尔夏夜 Vlog](https://x.com/AIwithkhan/status/2092971211169100048) — @AIwithkhan · `Seedance 2.5` · 来源 `learnprompt`
+- [韩国女生的隐秘海滩夏日之旅](https://x.com/aiwithaly/status/2096087387164320223) — @aiwithaly · `Seedance` · 来源 `learnprompt`
+- [Sci-Fi Mystery Message from 2100](https://x.com/iam_nafisahmed/status/2087921744166420808) — @iam_nafisahmed · `Seedance 2.5` · 来源 `learnprompt`
+- [万圣夜恶魔女与怪物混战狂欢](https://x.com/Just_sharon7/status/2112154192534241709) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [雪夜木屋红衣女与白猫相依，窗外狼群](https://x.com/Aiwithmaha/status/2118181673095557429) — @Aiwithmaha · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 2.5 Is Now Available On Capcut 🚀](https://x.com/TheoBuildsAI/status/2085113379438629100) — TheoBuildsAI · `Seedance 2.5` · 来源 `xianyu25`
+- [京都情感旅行 Vlog 动画](https://x.com/MrDasOnX/status/2080908954079760476) — @MrDasOnX · `Seedance 2.0` · 来源 `learnprompt`
+- [Cyberpunk Holographic Dance Performance](https://x.com/Aqsahere_/status/2087386090315616601) — @Aqsahere_ · `Seedance 2.5` · 来源 `learnprompt`
+- [四只猫与老虎在未来感白色房间里齐舞](https://x.com/RizwanAly07/status/2113513297190511082) — @RizwanAly07 · `Seedance 2.5` · 来源 `learnprompt`
+- [晨光中的蓝宝石项链](https://x.com/ayzalnooor24521/status/2097194787564658942) — @ayzalnooor24521 · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [孕妈幻想腹中宝宝赛车夺冠](https://x.com/Zarnab_with_Ai/status/2120119829294461389) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [无线耳机产品评测](https://x.com/Goodmanprotocol/status/2078490755958780363) — @Goodmanprotocol · `Seedance 2.0` · 来源 `learnprompt`
+- [Replace Actor's Expression & Age](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_007) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [GPT Image 2 + Seedance 2.5 三十秒电影级短片](https://x.com/ChillaiKalan__/status/2088866007918268515) — @ChillaiKalan__ · `Seedance/Seedance GPT Image` · 来源 `learnprompt`
+- [Seedance 2.0: 15-Second Cinematic Japanese Romance Short Film](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts/blob/main/README.md) · `Seedance 2.0` · 来源 `youmind`
+- [Gm Last Week In Ai, Everything I Actually](https://x.com/xabzxbt/status/2084141691196342319) — xabzxbt · `Seedance 2.5` · 来源 `xianyu25`
+- [灰白世界被少女唤醒色彩](https://x.com/KrishnaBio1/status/2113299340970078477) — KrishnaBio1 · `Seedance 2.5` · 来源 `xianyu25`
+- [废墟工厂中的机甲战士与无人机](https://x.com/itsSaira_1/status/2104432266235851168) — @itsSaira_1 · `Seedance` · 来源 `learnprompt`
+- [You can now generate dynamic camera movements with up to 30secs of a single generation!✨](https://x.com/martindacol/status/2087130113712501168) — martindacol · `Seedance 2.5` · 来源 `xianyu25`
+- [女孩的首尔街头复古自拍日记](https://x.com/Just_sharon7/status/2109218767620444331) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [Big Update In Ai Video 👇 Newtake Just](https://x.com/ayushrajnc1z/status/2086980949817074023) — atlas_community · `Seedance 2.5` · 来源 `xianyu25`
+- [Unlimited Seedance 2.5 For Up To 33 Days](https://x.com/higgsfield_ai/status/2087000014929440872) — atlas_community · `Seedance 2.5` · 来源 `xianyu25`
+- [石屋中少女秘密喂养粉色幼龙](https://x.com/SadiaMalik182/status/2113908264387981758) — @SadiaMalik182 · `Seedance 2.5` · 来源 `learnprompt`
+- [雨中奔跑的日系街区女孩](https://x.com/ZorviaLux/status/2105533415026241635) — @ZorviaLux · `Seedance` · 来源 `learnprompt`
+- [金色雪山上的白衣滑雪女郎](https://x.com/noorlewisx/status/2096826123330138410) — @noorlewisx · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [餐桌甜点世界里的迷你女子](https://x.com/oggii_0/status/2100474286599500015) — @oggii_0 · `Seedance/Seedance GPT Image` · 来源 `learnprompt`
+- [牧场女孩从清晨劳作到黄昏骑行](https://x.com/aiwithaly/status/2097917075176178101) — @aiwithaly · `Seedance` · 来源 `learnprompt`
+- [Satisfying room reset](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-30-satisfying-room-reset) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Part 1 Of Assunção'S Adventure! I Created The](https://x.com/characternexus/status/2085120463219335670) — characternexus · `Seedance 2.5` · 来源 `xianyu25`
+- [Fitness progress loop](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-25-fitness-progress-loop) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [🚨 I created this cinematic advertisement using . 🤯](https://x.com/n__deborah/status/2085828531427406311) — n__deborah · `Seedance 2.5` · 来源 `xianyu25`
+- [I Found The Most Comprehensive Seedance 2.5 Prompt](https://x.com/NexlowX/status/2085458288695796069) — NexlowX · `Seedance 2.5` · 来源 `xianyu25`
+- [Video Berdurasi 30 Detik Di-Generate Oleh Pak De](https://x.com/NeoHideyoshi/status/2085911712075747820) — NeoHideyoshi · `Seedance 2.5` · 来源 `xianyu25`
+- [Extend Short Footage Into Film](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_009) — ByteDance_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [Testing Prompt Adherence Between Seedance 2.5 And Flux](https://x.com/seeksteve/status/2087371601704604103) — seeksteve · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国街头两位女生的便利店夜宵时光](https://x.com/ayzalnooor24521/status/2109850322286076180) — @ayzalnooor24521 · `Seedance 2.5` · 来源 `learnprompt`
+- [Product Commercial Study 309837](https://x.com/AIwithSynthia/status/2086051510929309837) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [金发风衣女与斑猫展示金色护肤软管](https://x.com/nawalsehar/status/2122385471280214090) — @nawalsehar · `Seedance 2.5` · 来源 `learnprompt`
+- [Honestly, it feels like a random clip from a real trip… except none of it actually happened 😂✨](https://x.com/IsabelWhite24/status/2086768110971900148) — IsabelWhite24 · `Seedance 2.5` · 来源 `xianyu25`
+- [黄昏公园里白纱新娘与新郎相拥亲吻](https://x.com/ZaraIrahh/status/2124736942377972169) — @ZaraIrahh · `Seedance 2.5` · 来源 `learnprompt`
+- [首尔高层公寓一日慢生活](https://x.com/ZarnishNael/status/2110575781600534822) — ZarnishNael · `Seedance 2.5` · 来源 `xianyu25`
+- [雪地木屋门廊上的米白羽绒服展示](https://x.com/ClaraOnAI/status/2125225700336517601) — @ClaraOnAI · `Seedance 2.5` · 来源 `learnprompt`
+- [一条提示词拍《摩诃婆罗多》](https://x.com/Prompting_Pixel/status/2085755137126256736) — @Prompting_Pixel · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Seedance 2.5 Pushes The Boundaries With 30S Video](https://x.com/wavespeed_ai/status/2084104526022533227) — wavespeed_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [Butterfly emergence](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-70-butterfly-emergence) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Magiviz Now Supports The Minimax H3 Video Model](https://x.com/zyailife/status/2085455895962829227) — markdships · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 预见未来十秒的机器：悬念短片](https://x.com/iam_nafisahmed/status/2088964392528527702) — @iam_nafisahmed · `Seedance` · 来源 `learnprompt`
+- [用迷你摄像机记录放风筝](https://x.com/Strength04_X/status/2083763307672981913) — @Strength04_X · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Gravity reversal room](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-77-gravity-reversal-room) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [被嘲笑的少女释放真力量](https://x.com/itsSaira_1/status/2112037793602081041) — itsSaira_1 · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 Is Live On 4 To 30](https://x.com/ulazaiofficial/status/2085883024684851341) — ulazaiofficial · `Seedance 2.5` · 来源 `xianyu25`
+- [奢华护肤品广告](https://x.com/Itswsm105f/status/2077666970707890376) — @Itswsm105f · `Seedance 2.0` · 来源 `learnprompt`
+- [水润面霜护肤广告](https://x.com/laviniavelle/status/2097171135033143553) — @laviniavelle · `Seedance` · 来源 `learnprompt`
+- [艾莉克莎穿行五重时尚世界](https://x.com/MonetizationDon/status/2099864906392559847) — @MonetizationDon · `Seedance/Seedance Runway` · 来源 `learnprompt`
+- [1.5. Replicate Blog: Time-Coded Cinematic Sequences](https://github.com/ZeroLu/awesome-seedance/blob/main/README.md) — How to make remarkable videos with Seedance 2.0 · `Seedance 2.0` · 来源 `zerolu`
+- [素颜女子挥手变身华丽妆容](https://x.com/MissDelulu9/status/2108101531426083045) — @MissDelulu9 · `Seedance 2.5` · 来源 `learnprompt`
+- [My Very First Render With Seedance 2.5 Available](https://x.com/GlennHasABeard/status/2084755774560231432) — GlennHasABeard · `Seedance 2.5` · 来源 `xianyu25`
+- [Your Creative References, All Working Together. ✨ With](https://x.com/AITechEchoes/status/2085063928808378430) — AITechEchoes · `Seedance 2.5` · 来源 `xianyu25`
+- [Fashion Fiction — Music Muses Seedance 2.5 Is](https://x.com/westkast/status/2084815172900663735) — westkast · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国女生户外泳池 Vlog](https://x.com/Strength04_X/status/2091737661061095648) — @Strength04_X · `Seedance 2.5` · 来源 `learnprompt`
+- [30s 2002 MiniDV Nostalgic Summer Video with Mandarin Dialogue](https://x.com/BubbleBrain/status/2133644338244813129) — @BubbleBrain · `Seedance 2.6` · 来源 `hf`
+- [月光池塘里的迷你青蛙大厨](https://x.com/Caden_Flux/status/2091396961329131999) — @Caden_Flux · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [首屏视频 3](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/03-first-screen-3) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [纽约 FPV 无人机飞行](https://x.com/KrevixAi/status/2081427105435255093) — @KrevixAi · `Seedance 2.0` · 来源 `learnprompt`
+- [海滨小镇的初次心动](https://x.com/aiwithaayat/status/2102607673501892691) — @aiwithaayat · `Seedance` · 来源 `learnprompt`
+- [Woman Running on Treadmill at Sunset](https://x.com/NotRealWomenAI/status/2092064754026402270) — atlas_community · `Seedance 2.5` · 来源 `xianyu25`
+- [19世纪托斯卡纳农家女子的乡间日常](https://x.com/Goodmanprotocol/status/2107530733212590250) — @Goodmanprotocol · `Seedance 2.5` · 来源 `learnprompt`
+- [年轻女子在高端护肤诊所体验面部护理](https://x.com/Lianaalane/status/2109148182873845918) — @Lianaalane · `Seedance 2.0` · 来源 `learnprompt`
+- [少女的复古乡野慢时光](https://x.com/ayzalnooor24521/status/2101911177962090931) — @ayzalnooor24521 · `Seedance` · 来源 `learnprompt`
+- [Wilson 网球品牌电影感广告揭示](https://x.com/MissDelulu9/status/2112747649602601349) — MissDelulu9 · `Seedance 2.5` · 来源 `xianyu25`
+- [突破叙事边界-更多参考输入-参考视频-1-2](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part1/tab2/group1/reference2.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [Seedance 2.5 On Capcut Is A Pretty Exciting](https://x.com/dereckivxn/status/2084112347430257077) — aileonardM · `Seedance 2.5` · 来源 `xianyu25`
+- [电影级未来感动漫剑术对决](https://x.com/haruuraeadss/status/2081317622927577411) — @haruuraeadss · `Seedance 2.0` · 来源 `learnprompt`
+- [The Gap Between Ai And Real Footage Is](https://x.com/EmmaUsesAi/status/2085479113922375923) — EmmaUsesAi · `Seedance 2.5` · 来源 `xianyu25`
+- [韩屋驱邪仪式后的未尽阴影](https://x.com/AIwithSynthia/status/2099836457430974932) — @AIwithSynthia · `Seedance` · 来源 `learnprompt`
+- [Three-look fashion transition](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-22-three-look-fashion-transition) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [浪漫晚餐后，女孩回家独享零食盛宴](https://x.com/Lianaalane/status/2116402455315718306) — @Lianaalane · `Seedance 2.0` · 来源 `learnprompt`
+- [道士少女与巨人的山路追车](https://x.com/SeharShinwari/status/2090046273952915887) — @SeharShinwari · `Seedance/Seedance Veo` · 来源 `learnprompt`
+- [南亚女孩买菜回家备餐](https://x.com/CaliraVal/status/2100087681283924449) — @CaliraVal · `Seedance` · 来源 `learnprompt`
+- [奥德修斯与独眼巨人的定格动画](https://x.com/miilesus/status/2080744222571848176) — @miilesus · `Seedance 2.0` · 来源 `learnprompt`
+- [Seedance 2.5 On Higgsfield Built Me A Metaverse](https://x.com/zeuuss_01/status/2086237610834547189) — zeuuss_01 · `Seedance 2.5` · 来源 `xianyu25`
+- [红发女孩的唇油抓取挑战](https://x.com/AIwithNatalia/status/2094428843214037102) — @AIwithNatalia · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [Seedance 2.5 Is Finally On Capcut. The Wait](https://x.com/tussiwe/status/2084145872229761230) — tussiwe · `Seedance 2.5` · 来源 `xianyu25`
+- [姐姐上学离开，宝宝从落泪到重逢相拥](https://x.com/Zarnab_with_Ai/status/2129407213706097114) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [参考图前后故事十镜实验](https://x.com/aimikoda/status/2112303240092037401) — aimikoda · `Seedance 2.5` · 来源 `xianyu25`
+- [Mermaid Rescue Cinematic Story](https://x.com/AIwithNatalia/status/2087462551210659906) — @AIwithNatalia · `Seedance 2.0` · 来源 `learnprompt`
+- [雨夜救出小猫后共进意面](https://x.com/Aiwithmaha/status/2118903281280020855) — @Aiwithmaha · `Seedance 2.5` · 来源 `learnprompt`
+- [Landscape breeze](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-93-landscape-breeze) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [在 即将推出之际我发条 grok 生的视频来提醒一下大家不要忘了这条](https://x.com/john87445528/status/2083165327412593058) — john87445528 · `Seedance 2.5` · 来源 `xianyu25`
+- [三个孩子寻找雪下的神秘车站](https://x.com/Just_sharon7/status/2099820658880548879) — @Just_sharon7 · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [首尔情侣逛街约会与电梯甜吻](https://x.com/AIwithkhan/status/2105135568078381416) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [One Of The Best Ways To Learn Prompt](https://x.com/sravs_AI_labs/status/2085446050752655631) — sravs_AI_labs · `Seedance 2.5` · 来源 `xianyu25`
+- [首尔女孩从早到夜的欢乐日常](https://x.com/MissDelulu9/status/2102254554398228983) — @MissDelulu9 · `Seedance` · 来源 `learnprompt`
+- [朝鲜王朝城门前的离别之吻](https://x.com/abulu8/status/2105362930640605330) — @abulu8 · `Seedance` · 来源 `learnprompt`
+- [Product Commercial Study 191208](https://x.com/bmx_ai13/status/2086132581016191208) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [雨夜东京霓虹巷纸船漂流](https://x.com/FreyaVideo/status/2110895051538915774) — FreyaVideo · `Seedance 2.5` · 来源 `xianyu25`
+- [Mystical Walk Through Cosmic Landscape](https://x.com/fngfng435609/status/2092359889670840620) — fngfng435609 · `Seedance 2.5` · 来源 `xianyu25`
+- [Jan 的三十二秒送货行动](https://x.com/janmexico/status/2083592314132271585) — janmexico · `Seedance 2.5` · 来源 `xianyu25`
+- [雨天自拍中抢发圈扑镜头的小猫](https://x.com/Strength04_X/status/2098256490238755226) — @Strength04_X · `Seedance` · 来源 `learnprompt`
+- [孕妇的梦幻橄榄球](https://x.com/Zarnab_with_Ai/status/2116718625474396498) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [北极破冰船对决冰龙与机械巨蟹](https://x.com/juliaevee/status/2112028279133676031) — juliaevee · `Seedance 2.5` · 来源 `xianyu25`
+- [深夜泳池边三条美人鱼争食鱼子酱](https://x.com/devgetsit/status/2118405187211608328) — @devgetsit · `Seedance 2.5` · 来源 `learnprompt`
+- [Tried making a Post Minion video with in](https://x.com/greediusgeek/status/2085638816245956768) — greediusgeek · `Seedance 2.5` · 来源 `xianyu25`
+- [小城良方](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/xiao-cheng-liang-fang.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [Newtake’S Asian Character Generation + Seedance 2.5 Is](https://x.com/AI_Workflow_Hub/status/2086616561671143908) — AI_Workflow_Hub · `Seedance 2.5` · 来源 `xianyu25`
+- [少女漫步黄昏铁道与花田](https://x.com/Aiwithmaha/status/2105508431067332749) — @Aiwithmaha · `Seedance` · 来源 `learnprompt`
+- [A Phone Is Enough For The Plate. The](https://x.com/Oakgen_AI/status/2085478772183052574) — Oakgen_AI · `Seedance 2.5` · 来源 `xianyu25`
+- [Now You Can Generate A Full 30-Second Cinematic](https://x.com/dr_cintas/status/2086227111891656797) — atlas_community · `Seedance 2.5` · 来源 `xianyu25`
+- [Gm Ct☀️ Thứ 5 Rồi! Chúc Anh Em](https://x.com/tbros6868/status/2085155139833450784) — tbros6868 · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5](https://x.com/ahmetmertugrul/status/2085504121608581571) — ahmetmertugrul · `Seedance 2.5` · 来源 `xianyu25`
+- [Eryan 与狮鹫峡谷飞行](https://x.com/markusmak12/status/2083094461811487182) — @markusmak12 · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Seedance 2.5 Controls Micro-Expressions In Extreme Close-Up. That](https://x.com/higgsfield_ai/status/2085143407736057920) — higgsfield_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [欧洲古城清晨咖啡漫游](https://x.com/ChillaiKalan__/status/2094280707422191705) — @ChillaiKalan__ · `Seedance/Seedance GPT Image` · 来源 `learnprompt`
+- [金色水岸的白色手袋时尚大片](https://x.com/aiwithaayat/status/2100863394878525602) — @aiwithaayat · `Seedance` · 来源 `learnprompt`
+- [黑鞋电光蓝奢华球鞋广告](https://x.com/pixelalchemy1/status/2113375511548252534) — pixelalchemy1 · `Seedance 2.5` · 来源 `xianyu25`
+- [天文馆重力扭曲](https://x.com/sebatheepan/status/2083546568125288542) — sebatheepan · `Seedance 2.5` · 来源 `xianyu25`
+- [The Last Message Video Ini Dibuat Dengan Seedance2.5](https://x.com/kicknost/status/2085518513771594201) — kicknost · `Seedance 2.5` · 来源 `xianyu25`
+- [红衣女子与金角黑山羊的雪山生日](https://x.com/codewithhajra/status/2129953905542881622) — @codewithhajra · `Seedance 2.5` · 来源 `learnprompt`
+- [混乱教室中走向镜头的少女](https://x.com/Aiwithmaha/status/2100787710424416603) — @Aiwithmaha · `Seedance` · 来源 `learnprompt`
+- [Nano Banana 2 + Seedance 镜中拉人入水创意短片](https://x.com/Just_sharon7/status/2088970274075246774) — @Just_sharon7 · `Seedance/Seedance Nano Banana` · 来源 `learnprompt`
+- [贝雷帽女子与蓝头套男群列队俯身](https://x.com/noorlewisx/status/2117850726021914955) — @noorlewisx · `Seedance 2.5` · 来源 `learnprompt`
+- [Ai Video Just Got A Massive Upgrade! Dreamina](https://x.com/Honeybee_0ee/status/2086282813800841319) — Honeybee_0ee · `Seedance 2.5` · 来源 `xianyu25`
+- [女潜水员在热带海底邂逅海龟与章鱼](https://x.com/Aiwithmaha/status/2117940947548090676) — @Aiwithmaha · `Seedance 2.5` · 来源 `learnprompt`
+- [女孩的磁带、旧照片与掌机时光](https://x.com/doctorwasif/status/2117126965291598243) — @doctorwasif · `Seedance 2.5` · 来源 `learnprompt`
+- [Tested A 30-Second Cinematic Dialogue Scene With The](https://x.com/iampauldonis/status/2086247305703747991) — iampauldonis · `Seedance 2.5` · 来源 `xianyu25`
+- [骑复古踏板车去见朋友](https://x.com/nawalsehar/status/2087465121421590940) — @nawalsehar · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Cinematic Rainy Station Scene With Dialogue](https://x.com/codesthea/status/2087697044626645419) — codesthea · `Seedance 2.5` · 来源 `xianyu25`
+- [Red fox in snow](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-64-red-fox-in-snow) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [奢华沙龙美妆变身](https://x.com/KrevixAi/status/2080960631180570913) — @KrevixAi · `Seedance 2.0` · 来源 `learnprompt`
+- [Created on with Seedance 2.5](https://x.com/vkuoo/status/2086778445141606682) — vkuoo · `Seedance 2.5` · 来源 `xianyu25`
+- [首尔夏夜的邻里散步](https://x.com/AIwithkhan/status/2099849272347021541) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [森林野餐动画场景](https://x.com/0xluffy_eth/status/2079374857159270882) — @0xluffy_eth · `Seedance 2.0` · 来源 `learnprompt`
+- [红发女英雄逃离石像巨人，开启浮岛秘境](https://x.com/laviniavelle/status/2109868479713083637) — @laviniavelle · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 吉卜力风治愈料理动画](https://x.com/AiwithLariab/status/2088848553863233935) — @AiwithLariab · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [韩国女孩的咖啡时光与城市漫步](https://x.com/ZorviaLux/status/2106230270282313997) — @ZorviaLux · `Seedance 2.5` · 来源 `learnprompt`
+- [通缉美貌的时尚嫌疑人](https://x.com/Caden_Flux/status/2103788406392213575) — @Caden_Flux · `Seedance` · 来源 `learnprompt`
+- [黄衣工人在草坪上清洗躺卧的巨型女子](https://x.com/devgetsit/status/2131404233379353037) — @devgetsit · `Seedance 2.5` · 来源 `learnprompt`
+- [Woman Manipulating Invisible Manga Portal](https://x.com/AIwithSynthia/status/2089188362490200313) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [地铁站台上的轻舞女孩](https://x.com/Zoyavelle/status/2099372756102164923) — @Zoyavelle · `Seedance` · 来源 `learnprompt`
+- [萌娃踩彩球，溅起缤纷颜料](https://x.com/Zarnab_with_Ai/status/2109964438225002843) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [Miniature city assembly](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-76-miniature-city-assembly) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Ultra-Luxurious Fashion Campaign for Gold Fossil Watch](https://x.com/codewithhajra/status/2089547819103273211) — codewithhajra · `Seedance 2.5` · 来源 `xianyu25`
+- [One Light. One Storm. One Last Chance. 🌊⚡](https://x.com/Madhuribhai/status/2085896875295785430) — Madhuribhai · `Seedance 2.5` · 来源 `xianyu25`
+- [15 秒超写实电影感短片](https://x.com/Zarnab_with_Ai/status/2113456823097569449) — Zarnab_with_Ai · `Seedance 2.5` · 来源 `xianyu25`
+- [I Reshot This With The New Model And](https://x.com/IronTiger44/status/2087004155386953757) — IronTiger44 · `Seedance 2.5` · 来源 `xianyu25`
+- [彩色教室里的萌娃身体部位英语教学](https://x.com/Zarnab_with_Ai/status/2107066879038857330) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [Makeup pigment macro](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-32-makeup-pigment-macro) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [冰封星球要塞之战](https://x.com/CharaspowerAI/status/2080669361237303417) — @CharaspowerAI · `Seedance 2.0` · 来源 `learnprompt`
+- [中世纪庭院里少女与绿龙共制薄饼](https://x.com/Arzoo12sh/status/2117089440489431112) — @Arzoo12sh · `Seedance 2.5` · 来源 `learnprompt`
+- [第一幕出现的时候给我吓一跳， 10S太紧凑了，第一幕太惊悚了 Prompt： 【生成模式】 Seedance 2.5 【视频规格】 严格生成](https://x.com/Soranlan/status/2086229017531687176) — Soranlan · `Seedance 2.5` · 来源 `xianyu25`
+- [东京十字路口时间冻结邂逅](https://x.com/KrishnaBio1/status/2113062779879903441) — KrishnaBio1 · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国乡村午后买菜漫步](https://x.com/aiwithaly/status/2099357930927845736) — @aiwithaly · `Seedance` · 来源 `learnprompt`
+- [突破叙事边界-更多参考输入-输出-2](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part1/tab2/group2/output.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [Gravity Shifts Every Three Seconds](https://x.com/NoOneIsHere2603/status/2092093059454681420) — NoOneIsHere2603 · `Seedance 2.5` · 来源 `xianyu25`
+- [金发模特在宫廷舞厅演绎多色华丽礼服](https://x.com/Zoyavelle/status/2108783755460853994) — @Zoyavelle · `Seedance 2.5/Seedance Runway` · 来源 `learnprompt`
+- [（元はThreadsのdopamin.wxyさんを参考にしています）](https://x.com/sailorv321/status/2084211551926624764) — sailorv321 · `Seedance 2.5` · 来源 `xianyu25`
+- [突破叙事边界-30s连贯直出-输出-1](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part1/tab1/group1/output.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [童话草地上的八种萌趣动物与英文名称](https://x.com/Zarnab_with_Ai/status/2107293811714191628) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [竖屏自拍健身房日记](https://x.com/maxxmalist/status/2085729553461178710) — @maxxmalist · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Seedance 2.5 Prompt: Cinematic 2.5D Animation: Fully Painterly](https://x.com/itsPixieVerse/status/2087332331392733190) — itsPixieVerse · `Seedance 2.5` · 来源 `xianyu25`
+- [雨中檐下吃苹果的女孩](https://x.com/AiwithElisia/status/2102269278489903244) — @AiwithElisia · `Seedance` · 来源 `learnprompt`
+- [复古粉色卧室晨间变装](https://x.com/noorlewisx/status/2097545178013950280) — @noorlewisx · `Seedance` · 来源 `learnprompt`
+- [Everyone Is About To Flood The Timeline With](https://x.com/SarahAnnabels/status/2084145957625856081) — SarahAnnabels · `Seedance 2.5` · 来源 `xianyu25`
+- [突破叙事边界-更多参考输入-输出-1](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/16-reference-generation-multimodal-tab2-group1-output) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [纽约街头怪事连发的单镜头随拍](https://x.com/oggii_0/status/2093568957727064554) — @oggii_0 · `Seedance` · 来源 `learnprompt`
+- [Seedance 2.5 Max Is Here On And The](https://x.com/tsi_org/status/2086569206334533866) — tsi_org · `Seedance 2.5` · 来源 `xianyu25`
+- [CBD 天台权谋群像](https://x.com/you1873118/status/2083115308693561497) — you1873118 · `Seedance 2.5` · 来源 `xianyu25`
+- [Hair movement campaign](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-33-hair-movement-campaign) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Last Time....🦊🐕👣 Then Nick Will Revange For This](https://x.com/BODILUX36/status/2086953105015329060) — atlas_community · `Seedance 2.5` · 来源 `xianyu25`
+- [背包烈焰爆发的电影感特效镜头](https://x.com/AIwithMinal/status/2105518415201083496) — @AIwithMinal · `Seedance` · 来源 `learnprompt`
+- [麦田里鸭宝宝与蓝象的黄昏奇遇](https://x.com/Zarnab_with_Ai/status/2103672061613019181) — @Zarnab_with_Ai · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [Neill Blomkamp](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/neill-blomkamp.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [烈日网球场上的迅猛回合](https://x.com/ShamiWeb3/status/2094944675044245596) — @ShamiWeb3 · `Seedance` · 来源 `learnprompt`
+- [蓝色光窗与烟雾中的悬浮人影](https://x.com/itsSaira_1/status/2110947923412566187) — @itsSaira_1 · `Seedance 2.0` · 来源 `learnprompt`
+- [电影感晨间健身日常](https://x.com/AIwithkhan/status/2081222954659234074) — @AIwithkhan · `Seedance 2.0` · 来源 `learnprompt`
+- [More Time To Tell Bigger Stories. 🚀 Seedance](https://x.com/AuroraMar1eL/status/2085076607740547541) — AuroraMar1eL · `Seedance 2.5` · 来源 `xianyu25`
+- [街头唱歌男施展超能力变装](https://x.com/techhalla/status/2094570657929363710) — @techhalla · `Seedance` · 来源 `learnprompt`
+- [Photorealistic Handheld Beach Montage](https://x.com/bmx_ai13/status/2087712491216249121) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [Creating Ai Videos Isn’T Just About Generating Beautiful](https://x.com/arthurcollinsai/status/2086603433373474830) — arthurcollinsai · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 进阶工作流演示：Prompt 之外的制作全流程](https://x.com/ethancole_ai/status/2089756837474107511) — @ethancole_ai · `Seedance` · 来源 `learnprompt`
+- [Made with](https://x.com/itsPixieVerse/status/2086951911849365832) — itsPixieVerse · `Seedance 2.5` · 来源 `xianyu25`
+- [2000s TV Style Pool Party Montage](https://x.com/beechinour/status/2088736757802209676) — beechinour · `Seedance 2.5` · 来源 `xianyu25`
+- [Ltx Fires Back With Ltx-2.5 — A New](https://x.com/VORTEX_Promos/status/2087340355763011925) — VORTEX_Promos · `Seedance 2.5` · 来源 `xianyu25`
+- [美式拼贴风科幻动画电影片头《NEON OVERDRIVE》](https://x.com/aiwarts?gc=doc3-retro-collage-title) — 卡尔 · `Seedance 2.5` · 来源 `learnprompt`
+- [Pet comedy clip](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-28-pet-comedy-clip) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [二十个镜头拍一家人种花](https://x.com/Dee_Ann_Rose/status/2085927721335435656) — @Dee_Ann_Rose · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Nostalgic Early-2000s Korean Home Video](https://x.com/mehvishs25/status/2092444442250924417) — mehvishs25 · `Seedance 2.5` · 来源 `xianyu25`
+- [巨翼守护者护幼大战灰狼](https://x.com/Zarnab_with_Ai/status/2096566193058693197) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [GTA风格冲浪店里的潜水面罩发布](https://x.com/atulkumarzz/status/2125072887795384717) — @atulkumarzz · `Seedance 2.5` · 来源 `learnprompt`
+- [首尔女孩从晨间梳妆到街头漫步](https://x.com/AIwithkhan/status/2113244959990329635) — @AIwithkhan · `Seedance 2.5` · 来源 `learnprompt`
+- [GPT 5.6 Sol + Seedance 2.5 = ?](https://x.com/NickyLi42/status/2086897039082955176) — NickyLi42 · `Seedance 2.5` · 来源 `xianyu25`
+- [突破叙事边界-秒级画面掌控-输出-2](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part1/tab3/group2/output.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [🎥 Ai Storytelling Keeps Getting More Impressive. Created](https://x.com/IA_VisualLabs/status/2084745521487286458) — IA_VisualLabs · `Seedance 2.5` · 来源 `xianyu25`
+- [Woman in Lavender Shirt and Cream Pants](https://x.com/AIwithkhan/status/2092087220207493341) — AIwithkhan · `Seedance 2.5` · 来源 `xianyu25`
+- [蒸汽朋克桃太郎三十秒故事](https://x.com/ChiakiAkagi/status/2083420580267896854) — ChiakiAkagi · `Seedance 2.5` · 来源 `xianyu25`
+- [萌娃搭积木，妈妈偷吃零食心虚张望](https://x.com/Zarnab_with_Ai/status/2117442957347606909) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [女孩和猫的七个卧室镜头](https://x.com/Naiknelofar788/status/2086463744314683460) — @Naiknelofar788 · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Cinematic Story Study 155054](https://x.com/hedo_ist/status/2083989211607155054) — hedo_ist · `Seedance 2.5` · 来源 `xianyu25`
+- [雨后山路跑车贴崖护栏惊险](https://x.com/LudovicCreator/status/2112242464861917628) — LudovicCreator · `Seedance 2.5` · 来源 `xianyu25`
+- [黑曜石巨人变形](https://x.com/jaynwabueze/status/2083524542488531249) — jaynwabueze · `Seedance 2.5` · 来源 `xianyu25`
+- [海岛微缩模型港口城市蒙太奇](https://x.com/ai_lifehack55/status/2076503632988561413) — @ai_lifehack55 · `Seedance 2.0` · 来源 `learnprompt`
+- [Morning Routine of a College Student](https://x.com/HaniaAi12/status/2098216888908341418) — HaniaAi12 · `Seedance 2.5` · 来源 `xianyu25`
+- [Documentary Journey Through Hiroshima And Nagasaki](https://x.com/bmx_ai13/status/2088069845980151897) — bmx_ai13 · `Seedance 2.5` · 来源 `xianyu25`
+- [Making One Beautiful Scene Is Easy. Making An](https://x.com/salmakhatunn/status/2086603439308476846) — salmakhatunn · `Seedance 2.5` · 来源 `xianyu25`
+- [暴雨中霸王龙把蛋交给挪亚](https://x.com/Viniai_/status/2126281185588555807) — @Viniai_ · `Seedance 2.5` · 来源 `learnprompt`
+- [首尔青春漫游记](https://x.com/noorlewisx/status/2101539861085946307) — @noorlewisx · `Seedance` · 来源 `learnprompt`
+- [纽约街头咖啡跌落慢镜头](https://x.com/AvelyrahnAI/status/2094420859960045616) — @AvelyrahnAI · `Seedance` · 来源 `learnprompt`
+- [田径拳击篮球冲浪的运动广告蒙太奇](https://x.com/iam_mian7/status/2125519396420432258) — @iam_mian7 · `Seedance 2.5/Seedance MiniMax` · 来源 `learnprompt`
+- [紫衣女孩探访巨型机器人并飞向天空](https://x.com/Zyrellix/status/2107707535147081829) — @Zyrellix · `Seedance 2.5` · 来源 `learnprompt`
+- [One-Take Psychedelic Hiker Morphing Through Cinema](https://x.com/nach_valenz/status/2089558279147987010) — nach_valenz · `Seedance 2.5` · 来源 `xianyu25`
+- [创业披萨店从清晨到火热营业](https://x.com/heyfatema/status/2093288705448685975) — @heyfatema · `Seedance/Seedance GPT Image` · 来源 `learnprompt`
+- [紫发少女跃过泳池巨浪](https://x.com/Zoyavelle/status/2100089287345951159) — @Zoyavelle · `Seedance` · 来源 `learnprompt`
+- [Tea in the rain](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-49-tea-in-the-rain) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [可控编辑 2 输出](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/33-prompt-comparison-2-output) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [突破叙事边界-更多参考输入-参考视频-2-2](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part1/tab2/group2/reference2.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
+- [宫廷女子为皇家文书镶嵌珠宝](https://x.com/noorlewisx/status/2095741799402758204) — @noorlewisx · `Seedance/Seedance Kling` · 来源 `learnprompt`
+- [穿越风暴云海的女王与黑鸦](https://x.com/Noor_ul_ain43/status/2097879315912552864) — @Noor_ul_ain43 · `Seedance` · 来源 `learnprompt`
+- [Finally Got My First Seedance 2.5 Clip Right](https://x.com/jamiembray/status/2086591526101205407) — jamiembray · `Seedance 2.5` · 来源 `xianyu25`
+- [Cinematic Motion Graphics Brand Intro Video: Seedance 2.5](https://x.com/KanaWorks_AI/status/2084138529702207928) — KanaWorks_AI · `Seedance 2.5` · 来源 `xianyu25`
+- [O Seedance 2.5 Está Levando A Geração De](https://x.com/kairogen_ai/status/2086575892478791804) — kairogen_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [Comparison Between Seedance 2.5 And Seedance 2 With](https://x.com/kinovi_ai/status/2084089109870788752) — kinovi_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [拓展多语种呈现-多语种表达-输出-1](https://github.com/EvoLinkAI/awesome-seedance-2.5-guide/tree/main/29-reference-generation-continuous-tab1-group1-output) — Volcengine_Seedance · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 印尼女生日常写实短片](https://x.com/RishuaVR/status/2089204108175741157) — @RishuaVR · `Seedance` · 来源 `learnprompt`
+- [荒原巨型沙漏前变换发色的女子](https://x.com/itsSaira_1/status/2106989829108207864) — @itsSaira_1 · `Seedance 2.5` · 来源 `learnprompt`
+- [Seedance 2.5, Using Any Type Of Illustration, Is](https://x.com/westkast/status/2084737509431312398) — westkast · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 Is Now Live On Capcut. Generate](https://x.com/ColawMide/status/2084145909919850753) — ColawMide · `Seedance 2.5` · 来源 `xianyu25`
+- [穿行《最后的晚餐》的立体画境](https://x.com/abxxai/status/2110709089710088537) — @abxxai · `Seedance 2.5` · 来源 `learnprompt`
+- [薰衣草焕亮面膜美妆广告](https://x.com/AvelyrahnAI/status/2097908289619284300) — @AvelyrahnAI · `Seedance` · 来源 `learnprompt`
+- [棕色黏土手工变身微缩海盗帆船](https://x.com/aynellex/status/2109504237852139774) — @aynellex · `Seedance 2.5` · 来源 `learnprompt`
+- [落跑新娘驾红色古董车逃婚](https://x.com/Caden_Flux/status/2105228156085137501) — @Caden_Flux · `Seedance` · 来源 `learnprompt`
+- [黄金时刻黑西装女子乘豪车抵达都市](https://x.com/AIwithWania/status/2118618308580610086) — @AIwithWania · `Seedance 2.5/Seedance Runway` · 来源 `learnprompt`
+- [昏暗公寓走廊里黑白着装女子的神秘交错](https://x.com/Aiwithmaha/status/2112012480860000276) — @Aiwithmaha · `Seedance 2.0` · 来源 `learnprompt`
+- [月の都を、90秒だけ旅する。 『Lunaria / 月の都ルナリア』 月明かりのランタンを手に、少女がステンドグラスの回廊、天文図書館、重力の揺らぐ階段、月の内](https://x.com/doraking_jp/status/2086967515402682440) — doraking_jp · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 生成暴雨港口灾难电影序列](https://x.com/Noor_ul_ain43/status/2087774014957850843) — @Noor_ul_ain43 · `Seedance 2.5` · 来源 `learnprompt`
+- [Crumbling Monastery Courtyard at Dusk](https://x.com/itsPixieVerse/status/2092439850184249474) — itsPixieVerse · `Seedance 2.5` · 来源 `xianyu25`
+- [董事会里最严肃的帝企鹅高管](https://x.com/KevinVailAI/status/2112389433102336024) — KevinVailAI · `Seedance 2.5` · 来源 `xianyu25`
+- [樱花园中手捧郁金香的白色萌宠](https://x.com/Zarnab_with_Ai/status/2102218121881014697) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [蓝天下俏皮眨眼的奶油小兔](https://x.com/Zarnab_with_Ai/status/2099809558894112907) — @Zarnab_with_Ai · `Seedance` · 来源 `learnprompt`
+- [Stop Using Seedance 2.5 We Made This Entire](https://x.com/gmi_cloud/status/2086975752420163697) — gmi_cloud · `Seedance 2.5` · 来源 `xianyu25`
+- [白裙女子奔出古堡，飞向粉月浮岛天空](https://x.com/laviniavelle/status/2105889515948921057) — @laviniavelle · `Seedance 2.5` · 来源 `learnprompt`
+- [마참내 Pollo Ai에도 Seedance 2.5가 등장! 크르르, 못참겠다](https://x.com/ramztd/status/2086965866344919367) — ramztd · `Seedance 2.5` · 来源 `xianyu25`
+- [🥑 Avocado Ai Weekly Recap A Very Strong](https://x.com/CryptoLee002/status/2084147129946144820) — CryptoLee002 · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 欧洲老城清晨旅拍 vlog](https://x.com/SyntheSarah/status/2087737206459044262) — @SyntheSarah · `Seedance 2.5` · 来源 `learnprompt`
+- [忙碌妈妈的五分钟护肤时间](https://x.com/HeyZoyaKhan/status/2086797158125019376) — @HeyZoyaKhan · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Seedance 2.5 Has Officially Landed On Capcut. Now](https://x.com/KICHOCHEZI/status/2084145973937524747) — KICHOCHEZI · `Seedance 2.5` · 来源 `xianyu25`
+- [海滩救援后的俏皮喷水](https://x.com/Harry_thingss/status/2104579594695409840) — @Harry_thingss · `Seedance` · 来源 `learnprompt`
+- [The Identity Lock Is Doing More Work Than](https://x.com/NexlowX/status/2085082837661909078) — NexlowX · `Seedance 2.5` · 来源 `xianyu25`
+- [萌娃与爱犬闹厨房，爸爸踩香蕉皮滑倒](https://x.com/Zarnab_with_Ai/status/2110558398492348605) — @Zarnab_with_Ai · `Seedance 2.5` · 来源 `learnprompt`
+- [Dreamina Seedance 2.5 Is Now Live Worldwide On](https://x.com/TextoCriativo/status/2084783970064199751) — TextoCriativo · `Seedance 2.5` · 来源 `xianyu25`
+- [多语种海滩 Hip-Hop 乐队](https://x.com/johnAGI168/status/2076194015167267278) — johnAGI168 · `Seedance 2.5` · 来源 `xianyu25`
+- [南瓜灯梦境与午夜小女巫](https://x.com/AIwithWania/status/2113304683351859239) — AIwithWania · `Seedance 2.5` · 来源 `xianyu25`
+- [i made this full video in 5 minutes 100% AUTOMATED with my seedance 2.5 workflow..](https://x.com/Mho_23/status/2086953211483857085) — Mho_23 · `Seedance 2.5` · 来源 `xianyu25`
+- [Trying Seedance 2.5 For A Multi-Shot Video Longer](https://x.com/imtheboboo/status/2086283362373877762) — imtheboboo · `Seedance 2.5` · 来源 `xianyu25`
+- [The Weight Of Air . My Entry For](https://x.com/NOBYZONEai/status/2086979713105318024) — NOBYZONEai · `Seedance 2.5` · 来源 `xianyu25`
+- [红敞篷车上欢笑唱歌的公路情侣](https://x.com/AIwithNatalia/status/2119757627689431448) — @AIwithNatalia · `Seedance 2.5` · 来源 `learnprompt`
+- [监控拍到圣诞老人连夜送女友上门](https://x.com/Just_sharon7/status/2133776856663154693) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [浴室里的清透护肤晨间流程](https://x.com/noorlewisx/status/2099360578741354744) — @noorlewisx · `Seedance` · 来源 `learnprompt`
+- [穿越土耳其霓虹古城、碧海与热气球天空](https://x.com/Naiknelofar788/status/2106439652278411435) — @Naiknelofar788 · `Seedance 2.5` · 来源 `learnprompt`
+- [美颜滤镜分身成真喜剧](https://x.com/johnAGI168/status/2083116795532091716) — johnAGI168 · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国女孩的梦幻游乐场一日](https://x.com/Lianaalane/status/2101889590621536594) — @Lianaalane · `Seedance` · 来源 `learnprompt`
+- [建筑空间改造延时摄影](https://x.com/Naiknelofar788/status/2081371164728041980) — @Naiknelofar788 · `Seedance 2.0` · 来源 `learnprompt`
+- [穿越历史的磁悬浮列车](https://x.com/oggii_0/status/2092938748073849067) — @oggii_0 · `Seedance` · 来源 `learnprompt`
+- [巨龙飞行奇幻冒险提示词](https://x.com/xnouraya/status/2126173280969331071) — @xnouraya · `Seedance 2.5` · 来源 `learnprompt`
+- [红发模特演绎勃艮第腮红广告](https://x.com/sophiaparkerr_/status/2095862309285421150) — @sophiaparkerr_ · `Seedance` · 来源 `learnprompt`
+- [The Future Of Ai Filmmaking Isn’T Just Better](https://x.com/Just_sharon7/status/2086622734793298126) — Just_sharon7 · `Seedance 2.5` · 来源 `xianyu25`
+- [Cinematic Travel Study 643718](https://x.com/Strength04_X/status/2085290947747643718) — Strength04_X · `Seedance 2.5` · 来源 `xianyu25`
+- [年轻女游客的伦敦城市之旅](https://x.com/noorlewisx/status/2105529187494928887) — @noorlewisx · `Seedance` · 来源 `learnprompt`
+- [Iceland waterfall approach](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-55-iceland-waterfall-approach) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [90 年代迪士尼风格森林动画](https://x.com/samaote/status/2080638821557731785) — @samaote · `Seedance 2.0` · 来源 `learnprompt`
+- [Hyper-Realistic Smartphone Cinema Footage](https://x.com/Shorelyn_/status/2089169790237814791) — Shorelyn_ · `Seedance 2.5` · 来源 `xianyu25`
+- [韩国街头 Mini-DV Vlog](https://x.com/Strength04_X/status/2083131866580672827) — Strength04_X · `Seedance 2.5` · 来源 `xianyu25`
+- [沙漠摩托驰骋与街头女子看手机](https://x.com/Hope_Ai01/status/2125572326796488764) — @Hope_Ai01 · `Seedance 2.5` · 来源 `learnprompt`
+- [Submissions Now Open For The Story Unboxed –](https://x.com/dreamina_ai/status/2085077886072222118) — dreamina_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [创意总监极速完成耐克跑鞋广告](https://x.com/SyntheSarah/status/2096099021152498159) — @SyntheSarah · `Seedance` · 来源 `learnprompt`
+- [路边烧烤金毛偷热狗手机片](https://x.com/Alyssa4aicreate/status/2112286256411410610) — Alyssa4aicreate · `Seedance 2.5` · 来源 `xianyu25`
+- [樱花季韩剧感闺蜜咖啡散步](https://x.com/ayzalnooor24521/status/2112008707974554083) — ayzalnooor24521 · `Seedance 2.5` · 来源 `xianyu25`
+
+### 角色 / 一致性（36）
+
+- [微型工人编织红绳“Smiling”](https://x.com/AIwithkhan/status/2100069812152197146) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [西爪哇乡村恋人的夏日漫步](https://x.com/bozzxyz/status/2104217955521482833) — @bozzxyz · `Seedance` · 来源 `learnprompt`
+- [Tried This Viral Trend With Ai And I’M](https://x.com/frametheory058/status/2087365805260603573) — frametheory058 · `Seedance 2.5` · 来源 `xianyu25`
+- [英伦街头百褶裙金发少女](https://x.com/liyue_ai/status/2120758499009311063) — @liyue_ai · `Seedance 2.5/Seedance GPT Image 2.5` · 来源 `learnprompt`
+- [Seedance 2.5 Using Two Reference Images. Prompt: We](https://x.com/chrisfirst/status/2084818925213065219) — chrisfirst · `Seedance 2.5` · 来源 `xianyu25`
+- [Guys! Ai Video Wars Are On! Flux 3](https://x.com/VORTEX_Promos/status/2084733686130385014) — VORTEX_Promos · `Seedance 2.5` · 来源 `xianyu25`
+- [Ai Video Is Finally Moving Past The “Cool](https://x.com/markgadala/status/2085092973323194640) — markgadala · `Seedance 2.5` · 来源 `xianyu25`
+- [风中追逐飞走的衣服](https://x.com/AIwithkhan/status/2095485437821464808) — @AIwithkhan · `Seedance` · 来源 `learnprompt`
+- [This Video Was Made With 1 Midjourney Frame](https://x.com/starks_arq/status/2086632936619888962) — starks_arq · `Seedance 2.5` · 来源 `xianyu25`
+- [Bytedance'S Seedance 2.5 Makes 30 Second Video With](https://x.com/SandroFrancoC/status/2085090694109040797) — SandroFrancoC · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 Is The Undisputed King In Terms](https://x.com/aisearchio/status/2084120629788479615) — aisearchio · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.6 vs Meta Muse 2: 30s Punjabi Song Audio-Ref Lip-Sync](https://x.com/toolstelegraph/status/2133913600314024170) — @toolstelegraph · `Seedance 2.6` · 来源 `hf`
+- [Seedance 2.5 - Ai Tạo Video 30 Giây](https://x.com/tbros6868/status/2087003066050413033) — tbros6868 · `Seedance 2.5` · 来源 `xianyu25`
+- [First Tests With Seedance 2.5 A Single 25](https://x.com/JDHyper/status/2086616754810159305) — JDHyper · `Seedance 2.5` · 来源 `xianyu25`
+- [金发女孩被戳脸后撒娇委屈](https://x.com/Chengzilhy/status/2091477403239596328) — @Chengzilhy · `Seedance` · 来源 `learnprompt`
+- [Character Reference Image Consistency](https://x.com/AIwithSynthia/status/2088111288551677989) — AIwithSynthia · `Seedance 2.5` · 来源 `xianyu25`
+- [I Kept Refreshing Waiting For This. Seedance 2.5](https://x.com/JoyJuliet_AI/status/2084145951523094565) — JoyJuliet_AI · `Seedance 2.5` · 来源 `xianyu25`
+- [真人拼贴杂志风 K-pop 女团 MV](https://x.com/aiwarts?gc=doc3-kpop-mv-real-person) — 卡尔 · `Seedance 2.5` · 来源 `learnprompt`
+- [A Single Seamless One Shot With Loads Of](https://x.com/Zamiangtam/status/2085139089721008212) — Zamiangtam · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 Just Dropped — And It'S Live](https://x.com/imageatofficial/status/2085126565319372810) — imageatofficial · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5で作られていたこちらの動画、 同じプロンプトを使って Minimax H3（ローカル） でも30秒の広告動画を作ってみました。 前半15](https://x.com/tiyyyyyyyok/status/2086628613127098615) — tiyyyyyyyok · `Seedance 2.5` · 来源 `xianyu25`
+- [4.2. Reference Character in an Interior with Audio](https://github.com/ZeroLu/awesome-seedance/blob/main/README.md) — How to make remarkable videos with Seedance 2.0 · `Seedance 2.0` · 来源 `zerolu`
+- [Still Having A Blast Testing Out Seedance 2.5](https://x.com/Andrew4Forbes/status/2086617049619419599) — Andrew4Forbes · `Seedance 2.5` · 来源 `xianyu25`
+- [🎙️: Hey Write Me A Caption On Seedance](https://x.com/ImagineArt_X/status/2085471099437957532) — ImagineArt_X · `Seedance 2.5` · 来源 `xianyu25`
+- [随机涂鸦舞蹈 MV](https://x.com/sailorv321/status/2083143676499505556) — sailorv321 · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.6 Flash Fake Live-TV DNA Show Dialogue Test](https://x.com/Dheepanratnam/status/2133887441958260970) — @Dheepanratnam · `Seedance 2.6` · 来源 `hf`
+- [Dreamina Seedance 2.5 Is A Major Jump For](https://x.com/JulianGoldieSEO/status/2085178552048337153) — JulianGoldieSEO · `Seedance 2.5` · 来源 `xianyu25`
+- [Bytedance Has Launched Its New Video Model Dreamina](https://x.com/rohanpaul_ai/status/2084140807263498513) — rohanpaul_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [2/ Model Capability Summary Seedance 2.5 Supports: •](https://x.com/rohanpaul_ai/status/2084140811449667664) — rohanpaul_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [Vibrant K-pop Stage Performance](https://x.com/Just_sharon7/status/2087744765341159503) — @Just_sharon7 · `Seedance 2.0` · 来源 `learnprompt`
+- [Seedance：不要生成音乐，不要生成字幕。](https://x.com/EianLu/status/2124843353774735472) — @EianLu · `Seedance` · 来源 `learnprompt`
+- [Some Civilizations Build Monuments To Touch The Gods;](https://x.com/koldo2k/status/2085107097134354747) — koldo2k · `Seedance 2.5` · 来源 `xianyu25`
+- [It Is Crazy That Seedance 2.5 Can Use](https://x.com/samaote/status/2084116399052771734) — samaote · `Seedance 2.5` · 来源 `xianyu25`
+- [湿漉路面上的诡异倒影](https://x.com/AIwithSarah_/status/2086301678735945734) — @AIwithSarah_ · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [真人舞蹈对比](https://x.com/sailorv321/status/2083129374786949560) — sailorv321 · `Seedance 2.5` · 来源 `xianyu25`
+- [真人双人高速舞蹈练习](https://x.com/sailorv321/status/2083090842814996920) — @sailorv321 · `Seedance 2.5 Baseline` · 来源 `beatapi`
+
+### 音乐 / MV（49）
+
+- [女教师用英语从一数到十并比手势](https://x.com/omidaziz/status/2131120922119778569) — @omidaziz · `Seedance 2.5/Seedance Kling` · 来源 `learnprompt`
+- [Edf - Full Video👇(I Forgot One Scene!)👌 Found](https://x.com/pluribuslab/status/2086576240966746247) — neuralshockwave · `Seedance 2.5` · 来源 `xianyu25`
+- [1.6. Jazz Pianist with Native Audio Sync](https://github.com/ZeroLu/awesome-seedance/blob/main/README.md) — How to make remarkable videos with Seedance 2.0 · `Seedance 2.0` · 来源 `zerolu`
+- [5.5. X Bookmarks Pick: Why Won’t It Stay?!](https://github.com/ZeroLu/awesome-seedance/blob/main/README.md) — 0xbisc · `Seedance 2.0` · 来源 `zerolu`
+- [K-Pop Boyband. Seedance 2.5 Made One Anyway. 7](https://x.com/restofart/status/2085886040582037928) — restofart · `Seedance 2.5` · 来源 `xianyu25`
+- [Te Acaban De Regalar El Guion Técnico De](https://x.com/marcusyul/status/2087319758504919472) — marcusyul · `Seedance 2.5` · 来源 `xianyu25`
+- [暴风雪中探险队走向发光外星环核](https://x.com/Nusaiba0_/status/2130714226511794179) — @Nusaiba0_ · `Seedance 2.5` · 来源 `learnprompt`
+- [雨夜警犬湿毛低角度特写](https://x.com/Deosmith123/status/2111795920329216123) — Deosmith123 · `Seedance 2.5` · 来源 `xianyu25`
+- [I Used Seedance 2.5 Model Of To Create](https://x.com/niet1108_ai/status/2085897796729860196) — niet1108_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [悉尼歌剧院、拆解机械表与巨龙攻城](https://x.com/ArtificialAnlys/status/2123581865965855205) — @ArtificialAnlys · `Seedance 2.5` · 来源 `learnprompt`
+- [Charcoal dancer](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-90-charcoal-dancer) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- ['S Seedance 2.5 And 'S H3 Both Just](https://x.com/yesand_ai/status/2084129969421357353) — yesand_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [First Test With Us Seedance 2.5, Focused On](https://x.com/JamianGerard/status/2085556430833131701) — JamianGerard · `Seedance 2.5` · 来源 `xianyu25`
+- [铁匠锻造红热马蹄铁过肩特写](https://x.com/Arkmathew/status/2111815830736638067) — Arkmathew · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.6 Flash 720p Pricing & Japanese Kanji Speech Test](https://x.com/kna091202/status/2133919292249018616) — @kna091202 · `Seedance 2.6` · 来源 `hf`
+- [Seedance 2.5 Vs Minimax H3 Prompt Skateboarding City](https://x.com/yesand_ai/status/2084129980351656404) — yesand_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [浅色网格上的桌面工作室标题](https://x.com/viipin8/status/2120526735905300825) — @viipin8 · `Seedance 2.5` · 来源 `learnprompt`
+- [Hailuo Minimax H3 Vs Seedance 2.5 I Actually](https://x.com/opener_ai/status/2085542413729513534) — opener_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.5 Vs Minimax H3 Prompt Fpv Biomechanical](https://x.com/yesand_ai/status/2084129973682753965) — yesand_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [30-Second Native 4K Visual Fidelity Showcase](https://x.com/janmexico/status/2133266417222865063) — @janmexico · `Seedance 2.6` · 来源 `hf`
+- [Seedance 2.5 Vs Minimax H3 Prompt Gravity-Style Space](https://x.com/yesand_ai/status/2084130823054201207) — yesand_ai · `Seedance 2.5` · 来源 `xianyu25`
+- [30s Early CPP Test: Prompt Adherence & Native Audio Critique](https://x.com/fAIkout/status/2133253934445969536) — @fAIkout · `Seedance 2.6` · 来源 `hf`
+- [Muse Video 2 vs Seedance 2.6 Sci-Fi Cinema Prompt Test](https://x.com/kodavid/status/2133545027481551204) — @kodavid · `Seedance 2.6` · 来源 `hf`
+- [釜山海边街头的粉衣女孩与恋人互动](https://x.com/MissDelulu9/status/2113151262103621812) — @MissDelulu9 · `Seedance 2.5` · 来源 `learnprompt`
+- [霓虹赛博都市高空坠落](https://x.com/itsshara_ai/status/2100435410338144486) — @itsshara_ai · `Seedance` · 来源 `learnprompt`
+- [连续身体控制舞蹈测试](https://x.com/noman23761/status/2083478189028900903) — @noman23761 · `Seedance 2.5 Baseline` · 来源 `beatapi`
+- [Seedance 2.6 vs Previous Seedance Models Motion Control Test](https://x.com/codewithimanshu/status/2133292427561795952) — @codewithimanshu · `Seedance 2.6` · 来源 `hf`
+- [Seedance 2.0: 80-Year-Old Rapper MV](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts/blob/main/README.md) · `Seedance 2.0` · 来源 `youmind`
+- [Cloud whale](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-78-cloud-whale) — incendies · `Seedance 2.5` · 来源 `xianyu25`
+- [Fashion Fiction — Paso Doble Seedance 2.5 Music](https://x.com/westkast/status/2085530989338456429) — westkast · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.6 vs 2.5 Exact Same Prompt Side-by-Side](https://x.com/mxvdxn/status/2133407198424203430) — @mxvdxn · `Seedance 2.6` · 来源 `hf`
+- [Full Seedance Lineup Comparison: Prompt Adherence Jump](https://x.com/arceyul/status/2133310268562370862) — @arceyul · `Seedance 2.6` · 来源 `hf`
+- [动态图生视频音乐可视化工具](https://x.com/EchoraContinuum/status/2079917613149503813) — @EchoraContinuum · `Seedance 2.0` · 来源 `learnprompt`
+- [Grok 1.5 Vs Seedance 2.5 Vs Minimax H3](https://x.com/softpoo/status/2085866726819082468) — softpoo · `Seedance 2.5` · 来源 `xianyu25`
+- [5.6. Motion Graphics](https://x.com/BFAVicky/status/2020868594729398554?s=20) — BFAVicky · `Seedance 2.0` · 来源 `zerolu`
+- [圣诞假面舞会午夜露出非人之眼](https://x.com/miiarosee7/status/2133506354749063636) — @miiarosee7 · `Seedance 2.5` · 来源 `learnprompt`
+- [超写实物体规则升级对比短片](https://x.com/Nene11x/status/2120655812972421159) — @Nene11x · `Seedance 2.5/Seedance Nano Banana Pro/Seedance Kling` · 来源 `learnprompt`
+- [Seedance 2.6 vs 2.5 vs 2.0 3-Way Generational Benchmark](https://x.com/maxxmalist/status/2133291309838516397) — @maxxmalist · `Seedance 2.6` · 来源 `hf`
+- [One-Shot 1080p Prompt Adherence Test Without Draft Rerolls](https://x.com/xenacinema/status/2133268780797014101) — @xenacinema · `Seedance 2.6` · 来源 `hf`
+- [I’Ve Been Trying To Make A Ballet Music](https://x.com/fauxfeast/status/2085888378642293066) — fauxfeast · `Seedance 2.5` · 来源 `xianyu25`
+- [黏土微缩里的五千年货币演变](https://x.com/Krishnasagrawal/status/2130715475055358166) — @Krishnasagrawal · `Seedance 2.5` · 来源 `learnprompt`
+- [Black Shinobi Vs Red Samurai The Battle Is](https://x.com/irfanse3/status/2087373110265995318) — irfanse3 · `Seedance 2.5` · 来源 `xianyu25`
+- [🚨 Última Hora: Han Abierto La Receta Entera](https://x.com/aresotik/status/2087314208727933229) — aresotik · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.6 Flash vs Seedance 2.5 Same-Prompt Comparison](https://x.com/kodavid/status/2133249333156102520) — @kodavid · `Seedance 2.6` · 来源 `hf`
+- [小公鸡在湿水泥上留下巨大爪印](https://x.com/Ambani_Wessley/status/2120560736804245591) — @Ambani_Wessley · `Seedance 2.5` · 来源 `learnprompt`
+- [Angelic K-Pop Dance Continuous Take](https://x.com/MinChun1981/status/2097871429744435615) — MinChun1981 · `Seedance 2.5` · 来源 `xianyu25`
+- [Seedance 2.6 vs Muse Video 2.0 Subtle Motion & Weight Transfer](https://x.com/Fern1z/status/2133666595977253027) — @Fern1z · `Seedance 2.6` · 来源 `hf`
+- [This Behind The Scenes Of House Of The](https://x.com/AivorixFilm/status/2086989752373563609) — AivorixFilm · `Seedance 2.5` · 来源 `xianyu25`
+- [公路骑行者卡入脚踏加速](https://x.com/Alanamahim779/status/2111796019252072907) — Alanamahim779 · `Seedance 2.5` · 来源 `xianyu25`
+
+## 来源统计
+
+| 来源仓库 | 许可 | 完整提示词 | 仅链接 |
+|---|---|---:|---:|
+| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 1159 | 0 |
+| [xianyu25](https://github.com/xianyu110/awesome-seedance-2.5) | MIT | 930 | 0 |
+| [beatapi](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) | MIT | 65 | 0 |
+| [evolink](https://github.com/Evolink-AI/awesome-seedance-2.6-guides) | CC-BY-4.0 | 0 | 55 |
+| [hf](https://github.com/apimodels/seedance-2-6-prompts) | MIT | 40 | 0 |
+| [zerolu](https://github.com/ZeroLu/awesome-seedance) | MIT | 29 | 0 |
+| [youmind](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) | CC-BY-4.0 | 6 | 0 |

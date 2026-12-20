@@ -1,0 +1,41 @@
+{
+ "added": 2284,
+ "total": 2284,
+ "sources": {
+  "beatapi": {
+   "status": "ok",
+   "parsed": 68,
+   "mode": "full"
+  },
+  "hf": {
+   "status": "ok",
+   "parsed": 40,
+   "mode": "full"
+  },
+  "evolink": {
+   "status": "ok",
+   "parsed": 55,
+   "mode": "full"
+  },
+  "xianyu25": {
+   "status": "ok",
+   "parsed": 1174,
+   "mode": "full"
+  },
+  "learnprompt": {
+   "status": "ok",
+   "parsed": 1173,
+   "mode": "full"
+  },
+  "zerolu": {
+   "status": "ok",
+   "parsed": 29,
+   "mode": "full"
+  },
+  "youmind": {
+   "status": "ok",
+   "parsed": 6,
+   "mode": "full"
+  }
+ }
+}
