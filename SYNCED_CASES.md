@@ -1,7 +1,7 @@
 # 自动同步案例库（Seedance 2.6 / 2.6 Flash）
 
 > 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
-> 共 **68** 条案例，最后同步：**2026-12-20**。结构化数据见 `data/cases.json`。
+> 共 **69** 条案例，最后同步：**2026-12-21**。结构化数据见 `data/cases.json`。
 
 ## 案例目录
 
@@ -12,7 +12,7 @@
 - [此刻](https://weibo.com/2/detail/5376731441792844) · `Seedance 2.6` · 来源 `evolink` · 仅链接
 - [寻找李连杰](https://weibo.com/2/detail/5376737896564800) · `Seedance 2.6` · 来源 `evolink` · 仅链接
 
-### 动作 / 武打（32）
+### 动作 / 武打（33）
 
 - [Epic Dark-Fantasy Anamorphic 120fps Slow-Mo Prompt Test](https://x.com/GumVue/status/2133728306898116808) — @GumVue · `Seedance 2.6` · 来源 `hf`
 - [30s 10-Shot Martial Arts Stress Test (Taekwondo vs Pencak Silat)](https://x.com/junwatu/status/2133359017414074541) — @junwatu · `Seedance 2.6` · 来源 `hf`
@@ -46,6 +46,7 @@
 - [CapCut JP Early Seedance 2.6 Character & Motion Stability Test](https://x.com/KanaWorks_AI/status/2133915447800287734) — @KanaWorks_AI · `Seedance 2.6` · 来源 `hf`
 - [Nuanced Acting Stress Test: Reacting to an Unexpected Breakup](https://x.com/BubbleBrain/status/2133915740088733748) — @BubbleBrain · `Seedance 2.6` · 来源 `hf`
 - [High-Intensity Fight Sequence Stress Test on Seedance 2.6](https://x.com/Emr_jesy/status/2133745536692023336) — @Emr_jesy · `Seedance 2.6` · 来源 `hf`
+- [雨果在哥特夜店舞池中靠近德里娜](https://x.com/PJaccetturo/status/2134308450759024821) — @PJaccetturo · `Seedance 2.6` · 来源 `learnprompt`
 
 ### 广告 / 商业（8）
 
@@ -98,4 +99,4 @@
 | [hf](https://github.com/apimodels/seedance-2-6-prompts) | MIT | 40 | 0 |
 | [evolink](https://github.com/Evolink-AI/awesome-seedance-2.6-guides) | CC-BY-4.0 | 0 | 19 |
 | [beatapi](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) | MIT | 8 | 0 |
-| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 1 | 0 |
+| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 2 | 0 |

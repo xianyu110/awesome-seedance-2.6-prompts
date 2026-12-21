@@ -1,6 +1,6 @@
 {
- "added": 0,
- "total": 68,
+ "added": 1,
+ "total": 69,
  "sources": {
   "beatapi": {
    "status": "ok",
@@ -14,7 +14,7 @@
   },
   "evolink": {
    "status": "ok",
-   "parsed": 55,
+   "parsed": 53,
    "mode": "full"
   },
   "xianyu25": {
@@ -24,7 +24,7 @@
   },
   "learnprompt": {
    "status": "ok",
-   "parsed": 1173,
+   "parsed": 1175,
    "mode": "full"
   },
   "zerolu": {
