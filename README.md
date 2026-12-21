@@ -25,7 +25,7 @@
 
 ### 动作 / 武打（24）
 
-**[ Epic Dark-Fantasy Anamorphic 120fps Slow-Mo Prompt Test ](https://x.com/GumVue/status/2133728306898116808)** · @@GumVue · 来源 `hf`
+**[ Epic Dark-Fantasy Anamorphic 120fps Slow-Mo Prompt Test ](https://x.com/GumVue/status/2133728306898116808)** · @@GumVue
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133728250455113728/img/rMvCHom9H90MSGnl.jpg" width="240" alt="Epic Dark-Fantasy Anamorphic 120fps Slow-Mo Prompt Test" />
 
@@ -39,7 +39,7 @@ GLOBAL STYLE: Epic cinematic dark-fantasy film, 16:9, 24fps with 120fps slow-mot
 
 ---
 
-**[ 30s 10-Shot Martial Arts Stress Test (Taekwondo vs Pencak Silat) ](https://x.com/junwatu/status/2133359017414074541)** · @@junwatu · 来源 `hf`
+**[ 30s 10-Shot Martial Arts Stress Test (Taekwondo vs Pencak Silat) ](https://x.com/junwatu/status/2133359017414074541)** · @@junwatu
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133278885697777664/img/E5jJ_QGEN13Q6iDw.jpg" width="240" alt="30s 10-Shot Martial Arts Stress Test (Taekwondo vs Pencak Silat)" />
 
@@ -53,7 +53,7 @@ GLOBAL STYLE: Epic cinematic dark-fantasy film, 16:9, 24fps with 120fps slow-mot
 
 ---
 
-**[ Longer Takes & Video Extension Test on Seedance 2.6 ](https://x.com/darshal_/status/2133412998375194988)** · @@darshal_ · 来源 `hf`
+**[ Longer Takes & Video Extension Test on Seedance 2.6 ](https://x.com/darshal_/status/2133412998375194988)** · @@darshal_
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133412963923230721/img/aEyRgjzhI5nXQXzh.jpg" width="240" alt="Longer Takes & Video Extension Test on Seedance 2.6" />
 
@@ -67,7 +67,7 @@ Testing Seedance 2.6 video extension and precise movement to avoid restarting ne
 
 ---
 
-**[ 一句话提示词写实怪兽都市破坏测试 ](https://x.com/xiaolin4321/status/2133772412793852271)** · @@xiaolin4321 · 来源 `hf`
+**[ 一句话提示词写实怪兽都市破坏测试 ](https://x.com/xiaolin4321/status/2133772412793852271)** · @@xiaolin4321
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133772254752460800/img/RUDPYzMr3Zis8vG4.jpg" width="240" alt="一句话提示词写实怪兽都市破坏测试" />
 
@@ -81,7 +81,7 @@ Testing Seedance 2.6 video extension and precise movement to avoid restarting ne
 
 ---
 
-**[ 30s Native 4K Falcon & Fight Choreography (7 Midjourney Refs) ](https://x.com/_cyberkittyy/status/2133288175254622226)** · @@_cyberkittyy · 来源 `hf`
+**[ 30s Native 4K Falcon & Fight Choreography (7 Midjourney Refs) ](https://x.com/_cyberkittyy/status/2133288175254622226)** · @@_cyberkittyy
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133287874606874624/img/Ab4y36wfvEUf_Am3.jpg" width="240" alt="30s Native 4K Falcon & Fight Choreography (7 Midjourney Refs)" />
 
@@ -95,7 +95,7 @@ Testing Seedance 2.6 video extension and precise movement to avoid restarting ne
 
 ---
 
-**[ Multi-Shot Continuity Upgrade: Seedance 2.6 vs 2.5 ](https://x.com/Yoda4ever/status/2133284627251171719)** · @@Yoda4ever · 来源 `hf`
+**[ Multi-Shot Continuity Upgrade: Seedance 2.6 vs 2.5 ](https://x.com/Yoda4ever/status/2133284627251171719)** · @@Yoda4ever
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133284529628680192/img/9VK8O-e8e6r50gzH.jpg" width="240" alt="Multi-Shot Continuity Upgrade: Seedance 2.6 vs 2.5" />
 
@@ -109,7 +109,7 @@ Side-by-side continuity test comparing action control, duration, and multi-refer
 
 ---
 
-**[ Mixed-Media Animation Short: The Moth Rider 'Bye Kevin' ](https://x.com/CaptainHaHaa/status/2133917974604234901)** · @@CaptainHaHaa · 来源 `hf`
+**[ Mixed-Media Animation Short: The Moth Rider 'Bye Kevin' ](https://x.com/CaptainHaHaa/status/2133917974604234901)** · @@CaptainHaHaa
 
 <img src="https://pbs.twimg.com/media/HZ0zajfbYAI5y4m.jpg" width="240" alt="Mixed-Media Animation Short: The Moth Rider 'Bye Kevin'" />
 
@@ -123,7 +123,7 @@ Mixed-media 2D/live-action animation short inspired by classic Roger Rabbit hybr
 
 ---
 
-**[ Seedance 2.6 发布首波实测效果合集 ](https://x.com/xiaohu/status/2133054023091757178)** · @@xiaohu · 来源 `hf`
+**[ Seedance 2.6 发布首波实测效果合集 ](https://x.com/xiaohu/status/2133054023091757178)** · @@xiaohu
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133053078245089280/img/K4jOp0xgOs5CfUJp.jpg" width="240" alt="Seedance 2.6 发布首波实测效果合集" />
 
@@ -137,7 +137,7 @@ Seedance 2.6 正式发布综合效果展示，覆盖电影感运镜、人物表�
 
 ---
 
-**[ 20s Raw LA Helicopter Pursuit Local-News Style Test ](https://x.com/ibboXBT/status/2133921757778292959)** · @@ibboXBT · 来源 `hf`
+**[ 20s Raw LA Helicopter Pursuit Local-News Style Test ](https://x.com/ibboXBT/status/2133921757778292959)** · @@ibboXBT
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133921600118587392/img/dUcBrKkar_Tv07tG.jpg" width="240" alt="20s Raw LA Helicopter Pursuit Local-News Style Test" />
 
@@ -151,7 +151,7 @@ Seedance 2.6 正式发布综合效果展示，覆盖电影感运镜、人物表�
 
 ---
 
-**[ Official BytePlus High-Dynamic Ski Jumps & Snow Spray Demo ](https://x.com/BytePlusGlobal/status/2133910149974602235)** · @@BytePlusGlobal · 来源 `hf`
+**[ Official BytePlus High-Dynamic Ski Jumps & Snow Spray Demo ](https://x.com/BytePlusGlobal/status/2133910149974602235)** · @@BytePlusGlobal
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133882340632109057/img/zsRpkOyG380ymWc9.jpg" width="240" alt="Official BytePlus High-Dynamic Ski Jumps & Snow Spray Demo" />
 
@@ -167,7 +167,7 @@ Official Seedance 2.6 high-dynamic motion showcase: high-speed ski jumps, sharp 
 
 ### 音乐 / MV（11）
 
-**[ Seedance 2.6 Flash 720p Pricing & Japanese Kanji Speech Test ](https://x.com/kna091202/status/2133919292249018616)** · @@kna091202 · 来源 `hf`
+**[ Seedance 2.6 Flash 720p Pricing & Japanese Kanji Speech Test ](https://x.com/kna091202/status/2133919292249018616)** · @@kna091202
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133917838012452864/img/KB-1McqFjEApnq7M.jpg" width="240" alt="Seedance 2.6 Flash 720p Pricing & Japanese Kanji Speech Test" />
 
@@ -181,7 +181,7 @@ Seedance 2.6 Flash 720p generation test in Japanese, noting practical 720p cost 
 
 ---
 
-**[ 30-Second Native 4K Visual Fidelity Showcase ](https://x.com/janmexico/status/2133266417222865063)** · @@janmexico · 来源 `hf`
+**[ 30-Second Native 4K Visual Fidelity Showcase ](https://x.com/janmexico/status/2133266417222865063)** · @@janmexico
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133266367621079040/img/Fj6S-Q_sUgZ9K6l_.jpg" width="240" alt="30-Second Native 4K Visual Fidelity Showcase" />
 
@@ -195,7 +195,7 @@ Seedance 2.6 Flash 720p generation test in Japanese, noting practical 720p cost 
 
 ---
 
-**[ 30s Early CPP Test: Prompt Adherence & Native Audio Critique ](https://x.com/fAIkout/status/2133253934445969536)** · @@fAIkout · 来源 `hf`
+**[ 30s Early CPP Test: Prompt Adherence & Native Audio Critique ](https://x.com/fAIkout/status/2133253934445969536)** · @@fAIkout
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133253864795086848/img/DJri10GGt9d6c0XB.jpg" width="240" alt="30s Early CPP Test: Prompt Adherence & Native Audio Critique" />
 
@@ -209,7 +209,7 @@ Seedance 2.6 Flash 720p generation test in Japanese, noting practical 720p cost 
 
 ---
 
-**[ Muse Video 2 vs Seedance 2.6 Sci-Fi Cinema Prompt Test ](https://x.com/kodavid/status/2133545027481551204)** · @@kodavid · 来源 `hf`
+**[ Muse Video 2 vs Seedance 2.6 Sci-Fi Cinema Prompt Test ](https://x.com/kodavid/status/2133545027481551204)** · @@kodavid
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133544893658140672/img/ylaeJa2DKJt4ZV2S.jpg" width="240" alt="Muse Video 2 vs Seedance 2.6 Sci-Fi Cinema Prompt Test" />
 
@@ -223,7 +223,7 @@ Direct comparison between Meta Muse Video 2 and Seedance 2.6 on a sci-fi cinema 
 
 ---
 
-**[ Seedance 2.6 vs Previous Seedance Models Motion Control Test ](https://x.com/codewithimanshu/status/2133292427561795952)** · @@codewithimanshu · 来源 `hf`
+**[ Seedance 2.6 vs Previous Seedance Models Motion Control Test ](https://x.com/codewithimanshu/status/2133292427561795952)** · @@codewithimanshu
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133292389976649728/img/uXCiVNbcyfBjAbKm.jpg" width="240" alt="Seedance 2.6 vs Previous Seedance Models Motion Control Test" />
 
@@ -237,7 +237,7 @@ Side-by-side lineup benchmark highlighting stronger motion control, longer shots
 
 ---
 
-**[ Seedance 2.6 vs 2.5 Exact Same Prompt Side-by-Side ](https://x.com/mxvdxn/status/2133407198424203430)** · @@mxvdxn · 来源 `hf`
+**[ Seedance 2.6 vs 2.5 Exact Same Prompt Side-by-Side ](https://x.com/mxvdxn/status/2133407198424203430)** · @@mxvdxn
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133406964545937408/img/isNqRmxEeJtFQ7vt.jpg" width="240" alt="Seedance 2.6 vs 2.5 Exact Same Prompt Side-by-Side" />
 
@@ -251,7 +251,7 @@ Unfiltered side-by-side comparison of Seedance 2.6 and Seedance 2.5 generated fr
 
 ---
 
-**[ Full Seedance Lineup Comparison: Prompt Adherence Jump ](https://x.com/arceyul/status/2133310268562370862)** · @@arceyul · 来源 `hf`
+**[ Full Seedance Lineup Comparison: Prompt Adherence Jump ](https://x.com/arceyul/status/2133310268562370862)** · @@arceyul
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133310241810812928/img/nsHOKhzWByeCOMMw.jpg" width="240" alt="Full Seedance Lineup Comparison: Prompt Adherence Jump" />
 
@@ -265,7 +265,7 @@ Lineup comparison on Dreamina focusing on cleaner motion, longer shots, more ref
 
 ---
 
-**[ Seedance 2.6 vs 2.5 vs 2.0 3-Way Generational Benchmark ](https://x.com/maxxmalist/status/2133291309838516397)** · @@maxxmalist · 来源 `hf`
+**[ Seedance 2.6 vs 2.5 vs 2.0 3-Way Generational Benchmark ](https://x.com/maxxmalist/status/2133291309838516397)** · @@maxxmalist
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133291190443184128/img/fCBUUPTMBwY_yDI7.jpg" width="240" alt="Seedance 2.6 vs 2.5 vs 2.0 3-Way Generational Benchmark" />
 
@@ -279,7 +279,7 @@ Same prompt across Seedance 2.6, 2.5, and 2.0 showcasing more precise motion, lo
 
 ---
 
-**[ One-Shot 1080p Prompt Adherence Test Without Draft Rerolls ](https://x.com/xenacinema/status/2133268780797014101)** · @@xenacinema · 来源 `hf`
+**[ One-Shot 1080p Prompt Adherence Test Without Draft Rerolls ](https://x.com/xenacinema/status/2133268780797014101)** · @@xenacinema
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133268359974137857/img/ONTkXEE1IaI9Msyw.jpg" width="240" alt="One-Shot 1080p Prompt Adherence Test Without Draft Rerolls" />
 
@@ -293,7 +293,7 @@ Direct 1080p Seedance 2.6 generation with no draft pass, zero errors, and zero r
 
 ---
 
-**[ Seedance 2.6 Flash vs Seedance 2.5 Same-Prompt Comparison ](https://x.com/kodavid/status/2133249333156102520)** · @@kodavid · 来源 `hf`
+**[ Seedance 2.6 Flash vs Seedance 2.5 Same-Prompt Comparison ](https://x.com/kodavid/status/2133249333156102520)** · @@kodavid
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133248207639445504/img/4_W7o5dgqdge2j3O.jpg" width="240" alt="Seedance 2.6 Flash vs Seedance 2.5 Same-Prompt Comparison" />
 
@@ -309,7 +309,7 @@ Side-by-side comparison of Seedance 2.6 Flash vs Seedance 2.5 on the exact same 
 
 ### 电影 / 剧情（3）
 
-**[ Anime Fashion Fiction Driven by Midjourney Niji v8 Reference ](https://x.com/westkast/status/2133560869149642976)** · @@westkast · 来源 `hf`
+**[ Anime Fashion Fiction Driven by Midjourney Niji v8 Reference ](https://x.com/westkast/status/2133560869149642976)** · @@westkast
 
 <img src="https://pbs.twimg.com/ext_tw_video_thumb/2133560850321461248/pu/img/2L9SoWomwP32hxh-.jpg" width="240" alt="Anime Fashion Fiction Driven by Midjourney Niji v8 Reference" />
 
@@ -323,7 +323,7 @@ Seedance 2.6 anime fashion film anchored to a Midjourney Niji v8 master shot ref
 
 ---
 
-**[ Seedance 2.6 vs Kling 4.5: 3-Round Same-Prompt Showdown ](https://x.com/aiflaq/status/2133874404216176759)** · @@aiflaq · 来源 `hf`
+**[ Seedance 2.6 vs Kling 4.5: 3-Round Same-Prompt Showdown ](https://x.com/aiflaq/status/2133874404216176759)** · @@aiflaq
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133874080386613250/img/nA5zHXc80IUKmXsd.jpg" width="240" alt="Seedance 2.6 vs Kling 4.5: 3-Round Same-Prompt Showdown" />
 
@@ -337,7 +337,7 @@ Seedance 2.6 anime fashion film anchored to a Midjourney Niji v8 master shot ref
 
 ---
 
-**[ 30s 2002 MiniDV Nostalgic Summer Video with Mandarin Dialogue ](https://x.com/BubbleBrain/status/2133644338244813129)** · @@BubbleBrain · 来源 `hf`
+**[ 30s 2002 MiniDV Nostalgic Summer Video with Mandarin Dialogue ](https://x.com/BubbleBrain/status/2133644338244813129)** · @@BubbleBrain
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133643524226850816/img/zQI_aWVaUEOBmTda.jpg" width="240" alt="30s 2002 MiniDV Nostalgic Summer Video with Mandarin Dialogue" />
 
@@ -353,7 +353,7 @@ A nostalgic 30-second handheld home video set in the summer of 2002, filmed by a
 
 ### 角色 / 一致性（2）
 
-**[ Seedance 2.6 vs Meta Muse 2: 30s Punjabi Song Audio-Ref Lip-Sync ](https://x.com/toolstelegraph/status/2133913600314024170)** · @@toolstelegraph · 来源 `hf`
+**[ Seedance 2.6 vs Meta Muse 2: 30s Punjabi Song Audio-Ref Lip-Sync ](https://x.com/toolstelegraph/status/2133913600314024170)** · @@toolstelegraph
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133908118081839104/img/luTdEE3sS76LU3Mt.jpg" width="240" alt="Seedance 2.6 vs Meta Muse 2: 30s Punjabi Song Audio-Ref Lip-Sync" />
 
@@ -367,7 +367,7 @@ A nostalgic 30-second handheld home video set in the summer of 2002, filmed by a
 
 ---
 
-**[ Seedance 2.6 Flash Fake Live-TV DNA Show Dialogue Test ](https://x.com/Dheepanratnam/status/2133887441958260970)** · @@Dheepanratnam · 来源 `hf`
+**[ Seedance 2.6 Flash Fake Live-TV DNA Show Dialogue Test ](https://x.com/Dheepanratnam/status/2133887441958260970)** · @@Dheepanratnam
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133886863278534656/img/u2fQ8GxVBycqNIlc.jpg" width="240" alt="Seedance 2.6 Flash Fake Live-TV DNA Show Dialogue Test" />
 
@@ -383,7 +383,7 @@ Testing Seedance 2.6 Flash on a live-TV studio ambush dialogue scene: Derek, 29,
 
 ### 广告 / 商业（1）
 
-**[ Seedance 2.6 vs Kling 4.5 One-Take Runway Camera Comparison ](https://x.com/renoiseai/status/2133348915760218439)** · @@renoiseai · 来源 `hf`
+**[ Seedance 2.6 vs Kling 4.5 One-Take Runway Camera Comparison ](https://x.com/renoiseai/status/2133348915760218439)** · @@renoiseai
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2133348612583333888/img/6ndIDMLRJwukyUyU.jpg" width="240" alt="Seedance 2.6 vs Kling 4.5 One-Take Runway Camera Comparison" />
 
