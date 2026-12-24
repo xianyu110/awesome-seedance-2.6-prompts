@@ -27,11 +27,11 @@
 
 > 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。图片为原帖/官方外链，提示词点开即可复制。
 
-**当前合计 69 条案例**（2026-12-21 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+**当前合计 71 条案例**（2026-12-24 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
 
 ### 🖼️ 图文案例速览（打开即看）
 
-### 动作 / 武打（25）
+### 动作 / 武打（26）
 
 **[ Epic Dark-Fantasy Anamorphic 120fps Slow-Mo Prompt Test ](https://x.com/GumVue/status/2133728306898116808)** · @@GumVue
 
@@ -389,7 +389,7 @@ Testing Seedance 2.6 Flash on a live-TV studio ambush dialogue scene: Derek, 29,
 
 ---
 
-### 广告 / 商业（1）
+### 广告 / 商业（2）
 
 **[ Seedance 2.6 vs Kling 4.5 One-Take Runway Camera Comparison ](https://x.com/renoiseai/status/2133348915760218439)** · @@renoiseai
 
@@ -399,6 +399,27 @@ Testing Seedance 2.6 Flash on a live-TV studio ambush dialogue scene: Derek, 29,
 
 ```text
 Side-by-side one-take camera lead test comparing Seedance 2.6 tight tracking against Kling 4.5 wide seaside pullback.
+```
+
+</details>
+
+---
+
+**[ 爸爸在服装店举起粉色背心逗宝宝 ](https://x.com/Just_sharon7/status/2135423874628243635)** · @@Just_sharon7
+
+<img src="https://media.goodcase.ai/cases/0cb248b26c5f.jpg" width="240" alt="爸爸在服装店举起粉色背心逗宝宝" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Try directing a toddler, a dad, and a retail product shot in the same take.
+
+@seedance 2.6 nails the cut from a proud dad holding up a pink ribbed tank to a grinning baby grabbing the soft fabric—keeping both faces, outfits, and the store bokeh completely consistent.
+
+Native 4K. Multi-angle 3D choreography. Single-prompt sequences. Up to 50 reference assets (30 images, 10 videos, 10 audio).
+
+Available now on the BytePlus API.
+Seedance 2.6 flash arrives within a week. @BytePlusGlobal
 ```
 
 </details>

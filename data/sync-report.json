@@ -1,6 +1,6 @@
 {
- "added": 0,
- "total": 69,
+ "added": 2,
+ "total": 71,
  "sources": {
   "beatapi": {
    "status": "ok",
@@ -24,7 +24,7 @@
   },
   "learnprompt": {
    "status": "ok",
-   "parsed": 1175,
+   "parsed": 1187,
    "mode": "full"
   },
   "zerolu": {

@@ -1,8 +1,8 @@
 {
  "name": "awesome-seedance-2.6-prompts",
  "model": "Seedance 2.6 / 2.6 Flash",
- "updated_at": "2026-12-21",
- "count": 69,
+ "updated_at": "2026-12-24",
+ "count": 71,
  "sources": [
   {
    "id": "beatapi",
@@ -82,7 +82,7 @@
    "link-only": 0
   },
   "learnprompt": {
-   "full": 2,
+   "full": 4,
    "link-only": 0
   }
  },
@@ -2316,6 +2316,72 @@
    "ratio": null,
    "image": "https://media.goodcase.ai/cases/e2036b2aef64.jpg",
    "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "3d0a9da9c6",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:70f35d1bf0f12008",
+    "t:d3f6bebe1c713321",
+    "x:2135250246431101083"
+   ],
+   "mode": "full",
+   "prompt": "Create a highly realistic, spontaneous 30-second smartphone video using the uploaded reference image as the exact character identity. Preserve her facial features, skin tone, brown eyes, eyebrows, lips, and long dark wavy hair consistently throughout.\n\n**Camera & Setting:** A phone propped on a dresser at chest height, completely static with occasional tiny bumps. A modest, lived-in Indian middle-class bedroom in the afternoon, with warm natural window light, a spinning ceiling fan, faded floral curtains, clothes on a chair, and a steel water bottle. Authentic phone-camera quality with mild noise, compression, and flat HDR. No cinematic styling.\n\n**Character & Appearance:** Young woman in her early 20s wearing a faded rust-orange cotton kurti, sleeves rolled up, with her hair in a loose side braid. Minimal makeup, visible natural skin texture, and slightly dry, ashy patches on her forearms. Expressive, relaxed, and naturally playful.\n\n**Voice:** Native General American Gen Z accent, casual conversational delivery, natural vocal fry, spontaneous pauses, and expressive intonation. Accurate lip-sync throughout.\n\n**Scene & Dialogue:**\n\n- **0–6s:** Starts mid-action scratching her dry forearm, showing it to the camera with an annoyed expression: \"Okay, so winter has decided to turn my arms into a map. Like, I can see countries.\" She laughs.\n\n- **6–12s:** Rubs her elbow and wrist while complaining: \"I've tried the thick cream, the one that smells like a hospital, the coconut oil my mom keeps pushing... my skin just drinks it and goes, 'Is that all?'\" Shrugs and rolls her eyes.\n\n- **12–17s:** Reaches for something on the side table, accidentally knocks the water bottle, catches it, and mutters, \"Sorry, sorry.\" Picks up a small, plain white unbranded tube: \"Then my friend gave me this, and I was like, ugh, another one.\"\n\n- **17–24s:** Applies a little cream to her forearm, massages it in circular motions, then touches her arm to her cheek. Notices the softer, slightly dewy appearance and reacts with genuine surprise: \"Wait. Wait, wait. Feel that. It's, like, actually soft? What is this witchcraft?\" Laughs naturally.\n\n- **24–28.5s:** Leans closer and whispers playfully: \"Don't tell my cousin. She's gonna steal it.\" Smiles, waves, and says, \"Okay, bye!\"\n\n- **28.5–30s:** Reaches toward the phone to stop recording, suddenly looks away and says, \"Yeah, I'm coming!\" The video cuts off abruptly mid-motion.\n\n**Realism Details:** Natural blinking, breathing, facial micro-expressions, imperfect hand movements, occasional hair strands falling across her face, genuine reactions, uneven speech pacing, and spontaneous gestures. Maintain consistent facial identity and realistic body movement.\n\n**Audio:** Natural phone-mic recording with slight room echo, continuous ceiling-fan noise, faint street sounds, a distant pressure-cooker whistle, bottle clink, and cream-tube sounds. No music or voiceover.\n\n**Strict Constraints:** One continuous smartphone recording. No cuts, transitions, subtitles, beauty filters, artificial skin smoothing, exaggerated acting, cinematic grading, visible logos, or product text. The result must feel like an ordinary girl spontaneously filming a TikTok at home, never like a polished commercial.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@doctorwasif",
+    "url": null
+   },
+   "title": "女孩卧室自拍试用润肤霜缓解干皮",
+   "title_zh": "女孩卧室自拍试用润肤霜缓解干皮",
+   "title_en": null,
+   "original_url": "https://x.com/doctorwasif/status/2135250246431101083",
+   "video_url": "https://media.goodcase.ai/cases/15b20770fa70.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/1c44f239a450.jpg",
+   "model": "Seedance 2.6",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/1c44f239a450.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "c2e03a6f33",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:b86eb4e116b6c432",
+    "t:ecdb57b38a10f33e",
+    "x:2135423874628243635"
+   ],
+   "mode": "full",
+   "prompt": "Try directing a toddler, a dad, and a retail product shot in the same take.\n\n@seedance 2.6 nails the cut from a proud dad holding up a pink ribbed tank to a grinning baby grabbing the soft fabric—keeping both faces, outfits, and the store bokeh completely consistent.\n\nNative 4K. Multi-angle 3D choreography. Single-prompt sequences. Up to 50 reference assets (30 images, 10 videos, 10 audio).\n\nAvailable now on the BytePlus API.\nSeedance 2.6 flash arrives within a week. @BytePlusGlobal",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@Just_sharon7",
+    "url": null
+   },
+   "title": "爸爸在服装店举起粉色背心逗宝宝",
+   "title_zh": "爸爸在服装店举起粉色背心逗宝宝",
+   "title_en": null,
+   "original_url": "https://x.com/Just_sharon7/status/2135423874628243635",
+   "video_url": "https://media.goodcase.ai/cases/1c27e49b6f42.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/0cb248b26c5f.jpg",
+   "model": "Seedance 2.6",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/0cb248b26c5f.jpg",
+   "category": "广告 / 商业",
    "also_in": []
   }
  ]
