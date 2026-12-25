@@ -27,11 +27,11 @@
 
 > 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。图片为原帖/官方外链，提示词点开即可复制。
 
-**当前合计 71 条案例**（2026-12-24 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+**当前合计 72 条案例**（2026-12-25 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
 
 ### 🖼️ 图文案例速览（打开即看）
 
-### 动作 / 武打（26）
+### 动作 / 武打（27）
 
 **[ Epic Dark-Fantasy Anamorphic 120fps Slow-Mo Prompt Test ](https://x.com/GumVue/status/2133728306898116808)** · @@GumVue
 

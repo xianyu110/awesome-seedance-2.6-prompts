@@ -1,8 +1,8 @@
 {
  "name": "awesome-seedance-2.6-prompts",
  "model": "Seedance 2.6 / 2.6 Flash",
- "updated_at": "2026-12-24",
- "count": 71,
+ "updated_at": "2026-12-25",
+ "count": 72,
  "sources": [
   {
    "id": "beatapi",
@@ -82,7 +82,7 @@
    "link-only": 0
   },
   "learnprompt": {
-   "full": 4,
+   "full": 5,
    "link-only": 0
   }
  },
@@ -2382,6 +2382,39 @@
    "ratio": null,
    "image": "https://media.goodcase.ai/cases/0cb248b26c5f.jpg",
    "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "f5897b291b",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:9b53b664d7c728af",
+    "t:632e472602f6b93c",
+    "x:2135596000865828993"
+   ],
+   "mode": "full",
+   "prompt": "Create an ultra-realistic cinematic transformation sequence featuring a beautiful young woman standing in a clean minimal light-grey studio environment.\n\nSCENE 1 — ORIGINAL APPEARANCE\n\nStart with a full-body shot of a young woman wearing a simple white outfit. She stands naturally with realistic facial details, natural body proportions and confident posture.\n\nSCENE 2 — MAGICAL TRANSFORMATION\n\nShe slowly spreads her arms as powerful magical energy surrounds her body. Glowing particles, sparks and cinematic light effects appear. Ancient warrior armor begins forming naturally around her body, starting from her boots and legs, then waist, chest, shoulders and arms.\n\nSCENE 3 — WARRIOR ARMOR\n\nHer complete outfit transforms into an incredibly detailed ancient fantasy warrior costume featuring:\n\n- Dark metallic chest armor\n- Deep red and black layered fabric\n- Heavy detailed leather belts\n- Armored boots and shoulder protection\n- Flowing red and dark blue fabric\n- Beautifully detailed medieval warrior accessories\n\nMake the transformation smooth, realistic and visually spectacular. Preserve the same woman's face, identity and hairstyle throughout.\n\nSCENE 4 — WARRIOR ACTION\n\nThe fully transformed female warrior confidently grabs her sword. Show cinematic close-up shots of her armor, boots, waist and sword. She performs powerful martial arts movements, sword swings, spins and dynamic combat poses.\n\nSCENE 5 — FINAL HERO SHOT\n\nEnd with an epic cinematic shot of the warrior performing a powerful sword strike followed by a dramatic landing pose. Magical sparks, floating dust, smoke and glowing particles surround her.\n\nVISUAL REQUIREMENTS\n\n- Photorealistic human character\n- Extremely detailed armor textures\n- Smooth and believable clothing transformation\n- Realistic fabric and hair physics\n- Dynamic cinematic camera movements\n- Dramatic lighting and realistic shadows\n- Professional Hollywood fantasy movie aesthetic\n- Consistent character identity\n- Smooth transitions between every scene\n\n#AI #VisualArt #AIart",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@itsSaira_1",
+    "url": null
+   },
+   "title": "白衣少女化身古风女武神挥剑",
+   "title_zh": "白衣少女化身古风女武神挥剑",
+   "title_en": null,
+   "original_url": "https://x.com/itsSaira_1/status/2135596000865828993",
+   "video_url": "https://media.goodcase.ai/cases/14abdb4051f6.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/087d087f2e10.jpg",
+   "model": "Seedance 2.6",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/087d087f2e10.jpg",
+   "category": "动作 / 武打",
    "also_in": []
   }
  ]
