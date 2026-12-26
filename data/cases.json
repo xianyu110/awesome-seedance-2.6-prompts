@@ -1,8 +1,8 @@
 {
  "name": "awesome-seedance-2.6-prompts",
  "model": "Seedance 2.6 / 2.6 Flash",
- "updated_at": "2026-12-25",
- "count": 72,
+ "updated_at": "2026-12-26",
+ "count": 73,
  "sources": [
   {
    "id": "beatapi",
@@ -82,7 +82,7 @@
    "link-only": 0
   },
   "learnprompt": {
-   "full": 5,
+   "full": 6,
    "link-only": 0
   }
  },
@@ -2414,6 +2414,39 @@
    "duration": null,
    "ratio": null,
    "image": "https://media.goodcase.ai/cases/087d087f2e10.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "2ff7235e57",
+   "added_at": "2026-12-26",
+   "keys": [
+    "fp:8bbbd4bffaf52ebf",
+    "t:b115b5ea9eff7fdf",
+    "x:2135614024930771341"
+   ],
+   "mode": "full",
+   "prompt": "Cinematic painterly anime-style martial arts fight, 45 seconds continuous action.\n\nAn elderly Chinese master with a long flowing white braided beard and hair, dark green hat, and traditional dark green robes with white cuffs battles a young woman with long black hair wearing a bright orange martial arts tunic and dark pants. They fight intensely in a dark, misty arena with a wet reflective stone floor and green fog.\n\n0–15 sec: Fast opening exchanges — rapid punches, palm strikes, blocks, and close-range counters. Sparks and orange energy flashes on every impact. Dynamic close-ups of faces and colliding hands, mixed with medium shots.\n\n15–30 sec: Mid-fight escalation — spinning kicks, grabs, throws, and counters. The master’s white braid whips dramatically. Bright energy trails, sparks, and swirling mist. Camera follows the action with wider angles and impact shots.\n\n30–45 sec: Climax — powerful final strikes and energy explosions, then both fighters separate and stand in ready stances facing each other across the misty arena. Intense close-ups of determined expressions, then a wide shot of the standoff. High-contrast cinematic lighting, fluid high-motion painterly animation, dark teal-green atmosphere, no text.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@noorlewisx",
+    "url": null
+   },
+   "title": "白须宗师与橙衣女侠青雾对决",
+   "title_zh": "白须宗师与橙衣女侠青雾对决",
+   "title_en": null,
+   "original_url": "https://x.com/noorlewisx/status/2135614024930771341",
+   "video_url": "https://media.goodcase.ai/cases/7c896ca3eb16.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/e9eb904dfdec.jpg",
+   "model": "Seedance 2.6",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/e9eb904dfdec.jpg",
    "category": "动作 / 武打",
    "also_in": []
   }
