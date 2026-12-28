@@ -1,8 +1,8 @@
 {
  "name": "awesome-seedance-2.6-prompts",
  "model": "Seedance 2.6 / 2.6 Flash",
- "updated_at": "2026-12-26",
- "count": 73,
+ "updated_at": "2026-12-28",
+ "count": 74,
  "sources": [
   {
    "id": "beatapi",
@@ -82,7 +82,7 @@
    "link-only": 0
   },
   "learnprompt": {
-   "full": 6,
+   "full": 7,
    "link-only": 0
   }
  },
@@ -3106,6 +3106,39 @@
     "es": "Maestro de barba blanca vs heroína vestida de naranja Qingwu duelo",
     "fr": "Maître à barbe blanche vs héroïne vêtue d'orange Qingwu duel"
    }
+  },
+  {
+   "id": "5019c31fbc",
+   "added_at": "2026-12-28",
+   "keys": [
+    "fp:383e8ae6f8cfd9a7",
+    "t:5fbeb41a70947db4",
+    "x:2136701567609037118"
+   ],
+   "mode": "full",
+   "prompt": "Create an ultra-photorealistic cinematic romantic travel film featuring the same young woman from Image 1 and her male companion, following their love story through the changing seasons, from the warmth of summer to the beauty of winter.\nShow nine seamless-in-story scenes with cinematic hard cuts:\n1\\. Summer beginnings: The couple walks hand in hand through a beautiful sunlit alpine meadow filled with wildflowers, sharing smiles and enjoying the warm summer breeze.\n2\\. A summer escape: They explore a breathtaking mountain lake surrounded by lush green forests. She gently splashes water toward him, and they laugh naturally.\n3\\. Golden afternoons: The couple relaxes together beneath a large tree, her head resting on his shoulder as sunlight filters through the leaves.\n4\\. Autumn arrives: Transition into a spectacular autumn forest with golden, orange and red leaves. They walk along a quiet woodland path, holding hands as leaves gently fall around them.\n5\\. A romantic moment: He gently brushes a strand of hair away from her face. They look into each other's eyes, sharing a warm and affectionate smile.\n6\\. First snowfall: The scenery transitions into winter. Snowflakes begin falling as the couple walks through a snow-covered pine forest, wearing beautifully coordinated winter outfits.\n7\\. Winter wonderland: They stand together on a snowy mountain overlooking a breathtaking frozen valley. She opens her arms to embrace the snowfall while he lovingly watches her.\n8\\. A quiet winter evening: Sitting close together beside a cozy wooden cabin with warm lights glowing through its windows, they share a peaceful moment under a soft blanket as snow falls outside.\n9\\. The final kiss: At a breathtaking snow-covered mountain viewpoint during sunset, he gently holds her face, draws her closer, and they share a beautiful, tender romantic kiss. The camera slowly pulls back, revealing the endless snowy landscape as the snowfall continues.\nVisual style: Photorealistic large-format Hollywood cinema, 16:9, 24fps, cinematic 35–50mm lenses, natural skin textures, realistic facial expressions, detailed environmental textures, soft atmospheric lighting, beautiful seasonal color grading and subtle film grain.\nCharacter consistency: Maintain exactly the same faces, facial features, hairstyles and body proportions throughout all nine scenes. Wardrobes should naturally evolve with the seasons, from light summer outfits to elegant autumn clothing and coordinated winter coats. No hats or glasses on her face.\nSeasonal transitions: Make the transition from summer greenery to autumn foliage and finally to a magical snow-covered winter feel visually seamless and emotionally meaningful.\nAudio: Original emotional acoustic guitar and soft piano, gentle wordless humming, birdsong during summer, autumn wind, footsteps through fallen leaves, winter snowfall ambience and subtle romantic cinematic music building toward the final kiss.\nVoiceover (female, English):\n\"Seasons change, moments fade, but some feelings stay forever.\"\nMood: Deeply romantic, peaceful, adventurous, nostalgic and emotionally authentic.\nNo logos, no artificial CGI, no exaggerated effects, no cartoon aesthetics, no unnecessary text.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@AIwithSynthia",
+    "url": null
+   },
+   "title": "情侣随四季相伴，从花田走到雪山黄昏之吻",
+   "title_zh": "情侣随四季相伴，从花田走到雪山黄昏之吻",
+   "title_en": null,
+   "original_url": "https://x.com/AIwithSynthia/status/2136701567609037118",
+   "video_url": "https://media.goodcase.ai/cases/6108432bdf83.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/0a3eab320a87.jpg",
+   "model": "Seedance 2.6/Seedance Runway",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/0a3eab320a87.jpg",
+   "category": "电影 / 剧情",
+   "also_in": []
   }
  ]
 }

@@ -27,7 +27,7 @@
 
 > 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。图片为原帖/官方外链，提示词点开即可复制。
 
-**当前合计 73 条案例**（2026-12-26 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+**当前合计 74 条案例**（2026-12-28 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
 
 ### 🖼️ 图文案例速览（打开即看）
 
@@ -315,7 +315,7 @@ Side-by-side comparison of Seedance 2.6 Flash vs Seedance 2.5 on the exact same 
 
 ---
 
-### 电影 / 剧情（3）
+### 电影 / 剧情（4）
 
 **[ Anime Fashion Fiction Driven by Midjourney Niji v8 Reference ](https://x.com/westkast/status/2133560869149642976)** · @@westkast
 
@@ -353,6 +353,38 @@ Seedance 2.6 anime fashion film anchored to a Midjourney Niji v8 master shot ref
 
 ```text
 A nostalgic 30-second handheld home video set in the summer of 2002, filmed by a close friend using an old MiniDV camcorder, following the protagonist as she spends a carefree summer day in a small Chinese town after completing her Gaokao. 0-7s: Morning in an old residential neighborhood and corner convenience store, picks out ice-cold soda, laughs in Mandarin: 'It's so cold! Here, have a sip!' 7-13s: Browsing records at a nostalgic music shop, puts on wired headphones. 13-17s: Bumpy ride on an old bus with open windows. 17-23s: Meeting friends by the riverside sharing watermelon. 23-30s: Twilight farewell by the riverside railing. Vintage CCD sensor grain, no modern smartphones, no text overlays.
+```
+
+</details>
+
+---
+
+**[ 情侣随四季相伴，从花田走到雪山黄昏之吻 ](https://x.com/AIwithSynthia/status/2136701567609037118)** · @@AIwithSynthia
+
+<img src="https://media.goodcase.ai/cases/0a3eab320a87.jpg" width="240" alt="情侣随四季相伴，从花田走到雪山黄昏之吻" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Create an ultra-photorealistic cinematic romantic travel film featuring the same young woman from Image 1 and her male companion, following their love story through the changing seasons, from the warmth of summer to the beauty of winter.
+Show nine seamless-in-story scenes with cinematic hard cuts:
+1\. Summer beginnings: The couple walks hand in hand through a beautiful sunlit alpine meadow filled with wildflowers, sharing smiles and enjoying the warm summer breeze.
+2\. A summer escape: They explore a breathtaking mountain lake surrounded by lush green forests. She gently splashes water toward him, and they laugh naturally.
+3\. Golden afternoons: The couple relaxes together beneath a large tree, her head resting on his shoulder as sunlight filters through the leaves.
+4\. Autumn arrives: Transition into a spectacular autumn forest with golden, orange and red leaves. They walk along a quiet woodland path, holding hands as leaves gently fall around them.
+5\. A romantic moment: He gently brushes a strand of hair away from her face. They look into each other's eyes, sharing a warm and affectionate smile.
+6\. First snowfall: The scenery transitions into winter. Snowflakes begin falling as the couple walks through a snow-covered pine forest, wearing beautifully coordinated winter outfits.
+7\. Winter wonderland: They stand together on a snowy mountain overlooking a breathtaking frozen valley. She opens her arms to embrace the snowfall while he lovingly watches her.
+8\. A quiet winter evening: Sitting close together beside a cozy wooden cabin with warm lights glowing through its windows, they share a peaceful moment under a soft blanket as snow falls outside.
+9\. The final kiss: At a breathtaking snow-covered mountain viewpoint during sunset, he gently holds her face, draws her closer, and they share a beautiful, tender romantic kiss. The camera slowly pulls back, revealing the endless snowy landscape as the snowfall continues.
+Visual style: Photorealistic large-format Hollywood cinema, 16:9, 24fps, cinematic 35–50mm lenses, natural skin textures, realistic facial expressions, detailed environmental textures, soft atmospheric lighting, beautiful seasonal color grading and subtle film grain.
+Character consistency: Maintain exactly the same faces, facial features, hairstyles and body proportions throughout all nine scenes. Wardrobes should naturally evolve with the seasons, from light summer outfits to elegant autumn clothing and coordinated winter coats. No hats or glasses on her face.
+Seasonal transitions: Make the transition from summer greenery to autumn foliage and finally to a magical snow-covered winter feel visually seamless and emotionally meaningful.
+Audio: Original emotional acoustic guitar and soft piano, gentle wordless humming, birdsong during summer, autumn wind, footsteps through fallen leaves, winter snowfall ambience and subtle romantic cinematic music building toward the final kiss.
+Voiceover (female, English):
+"Seasons change, moments fade, but some feelings stay forever."
+Mood: Deeply romantic, peaceful, adventurous, nostalgic and emotionally authentic.
+No logos, no artificial CGI, no exaggerated effects, no cartoon aesthetics, no unnecessary text.
 ```
 
 </details>

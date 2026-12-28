@@ -1,7 +1,7 @@
 # 自动同步案例库（Seedance 2.6 / 2.6 Flash）
 
 > 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
-> 共 **73** 条案例，最后同步：**2026-12-26**。结构化数据见 `data/cases.json`。
+> 共 **74** 条案例，最后同步：**2026-12-28**。结构化数据见 `data/cases.json`。
 
 ## 案例目录
 
@@ -63,7 +63,7 @@
 - [联合利华 · Snuggle Bear](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/snuggle-bear.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
 - [爸爸在服装店举起粉色背心逗宝宝](https://x.com/Just_sharon7/status/2135423874628243635) — @Just_sharon7 · `Seedance 2.6` · 来源 `learnprompt`
 
-### 电影 / 剧情（11）
+### 电影 / 剧情（12）
 
 - [Jon Erwin《少年华盛顿》](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/young-washington.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
 - [Bon Park《Volcano High》](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/volcano-high.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
@@ -76,6 +76,7 @@
 - [30s 2002 MiniDV Nostalgic Summer Video with Mandarin Dialogue](https://x.com/BubbleBrain/status/2133644338244813129) — @BubbleBrain · `Seedance 2.6` · 来源 `hf`
 - [小城良方](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/xiao-cheng-liang-fang.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
 - [Neill Blomkamp](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/neill-blomkamp.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
+- [情侣随四季相伴，从花田走到雪山黄昏之吻](https://x.com/AIwithSynthia/status/2136701567609037118) — @AIwithSynthia · `Seedance 2.6/Seedance Runway` · 来源 `learnprompt`
 
 ### 角色 / 一致性（2）
 
@@ -103,4 +104,4 @@
 | [hf](https://github.com/apimodels/seedance-2-6-prompts) | MIT | 40 | 0 |
 | [evolink](https://github.com/Evolink-AI/awesome-seedance-2.6-guides) | CC-BY-4.0 | 0 | 19 |
 | [beatapi](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) | MIT | 8 | 0 |
-| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 6 | 0 |
+| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 7 | 0 |
