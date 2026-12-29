@@ -1,7 +1,7 @@
 # 自动同步案例库（Seedance 2.6 / 2.6 Flash）
 
 > 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
-> 共 **74** 条案例，最后同步：**2026-12-28**。结构化数据见 `data/cases.json`。
+> 共 **76** 条案例，最后同步：**2026-12-29**。结构化数据见 `data/cases.json`。
 
 ## 案例目录
 
@@ -12,7 +12,7 @@
 - [此刻](https://weibo.com/2/detail/5376731441792844) · `Seedance 2.6` · 来源 `evolink` · 仅链接
 - [寻找李连杰](https://weibo.com/2/detail/5376737896564800) · `Seedance 2.6` · 来源 `evolink` · 仅链接
 
-### 动作 / 武打（36）
+### 动作 / 武打（37）
 
 - [Epic Dark-Fantasy Anamorphic 120fps Slow-Mo Prompt Test](https://x.com/GumVue/status/2133728306898116808) — @GumVue · `Seedance 2.6` · 来源 `hf`
 - [30s 10-Shot Martial Arts Stress Test (Taekwondo vs Pencak Silat)](https://x.com/junwatu/status/2133359017414074541) — @junwatu · `Seedance 2.6` · 来源 `hf`
@@ -50,6 +50,7 @@
 - [女孩卧室自拍试用润肤霜缓解干皮](https://x.com/doctorwasif/status/2135250246431101083) — @doctorwasif · `Seedance 2.6` · 来源 `learnprompt`
 - [白衣少女化身古风女武神挥剑](https://x.com/itsSaira_1/status/2135596000865828993) — @itsSaira_1 · `Seedance 2.6` · 来源 `learnprompt`
 - [白须宗师与橙衣女侠青雾对决](https://x.com/noorlewisx/status/2135614024930771341) — @noorlewisx · `Seedance 2.6` · 来源 `learnprompt`
+- [郊区直升机送披萨却只收机费](https://x.com/ChillaiKalan__/status/2137088787801133057) — @ChillaiKalan__ · `Seedance 2.6` · 来源 `learnprompt`
 
 ### 广告 / 商业（9）
 
@@ -83,7 +84,7 @@
 - [Seedance 2.6 vs Meta Muse 2: 30s Punjabi Song Audio-Ref Lip-Sync](https://x.com/toolstelegraph/status/2133913600314024170) — @toolstelegraph · `Seedance 2.6` · 来源 `hf`
 - [Seedance 2.6 Flash Fake Live-TV DNA Show Dialogue Test](https://x.com/Dheepanratnam/status/2133887441958260970) — @Dheepanratnam · `Seedance 2.6` · 来源 `hf`
 
-### 音乐 / MV（11）
+### 音乐 / MV（12）
 
 - [Seedance 2.6 Flash 720p Pricing & Japanese Kanji Speech Test](https://x.com/kna091202/status/2133919292249018616) — @kna091202 · `Seedance 2.6` · 来源 `hf`
 - [30-Second Native 4K Visual Fidelity Showcase](https://x.com/janmexico/status/2133266417222865063) — @janmexico · `Seedance 2.6` · 来源 `hf`
@@ -96,6 +97,7 @@
 - [One-Shot 1080p Prompt Adherence Test Without Draft Rerolls](https://x.com/xenacinema/status/2133268780797014101) — @xenacinema · `Seedance 2.6` · 来源 `hf`
 - [Seedance 2.6 Flash vs Seedance 2.5 Same-Prompt Comparison](https://x.com/kodavid/status/2133249333156102520) — @kodavid · `Seedance 2.6` · 来源 `hf`
 - [Seedance 2.6 vs Muse Video 2.0 Subtle Motion & Weight Transfer](https://x.com/Fern1z/status/2133666595977253027) — @Fern1z · `Seedance 2.6` · 来源 `hf`
+- [宇航员误落撒哈拉获赠薄荷茶](https://x.com/0xDripz/status/2137110809335538133) — @0xDripz · `Seedance 2.6` · 来源 `learnprompt`
 
 ## 来源统计
 
@@ -103,5 +105,5 @@
 |---|---|---:|---:|
 | [hf](https://github.com/apimodels/seedance-2-6-prompts) | MIT | 40 | 0 |
 | [evolink](https://github.com/Evolink-AI/awesome-seedance-2.6-guides) | CC-BY-4.0 | 0 | 19 |
+| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 9 | 0 |
 | [beatapi](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) | MIT | 8 | 0 |
-| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 7 | 0 |

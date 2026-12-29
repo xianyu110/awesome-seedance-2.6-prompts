@@ -1,8 +1,8 @@
 {
  "name": "awesome-seedance-2.6-prompts",
  "model": "Seedance 2.6 / 2.6 Flash",
- "updated_at": "2026-12-28",
- "count": 74,
+ "updated_at": "2026-12-29",
+ "count": 76,
  "sources": [
   {
    "id": "beatapi",
@@ -82,7 +82,7 @@
    "link-only": 0
   },
   "learnprompt": {
-   "full": 7,
+   "full": 9,
    "link-only": 0
   }
  },
@@ -3138,6 +3138,72 @@
    "ratio": null,
    "image": "https://media.goodcase.ai/cases/0a3eab320a87.jpg",
    "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "22a407a793",
+   "added_at": "2026-12-29",
+   "keys": [
+    "fp:abd1b4ec473c5d1f",
+    "t:debf0738475366c5",
+    "x:2137088787801133057"
+   ],
+   "mode": "full",
+   "prompt": "Duration: Exactly 30 seconds\nAspect Ratio: 16:9\nGenre: Action Comedy\nStyle: Ultra-photorealistic live-action Hollywood comedy\nCamera: One uninterrupted continuous take. No cuts, no transitions, no time jumps.\n\nCHARACTER LOCK\n\nThe Customer: A 33-year-old European man with messy brown hair, a short beard, wearing a grey hoodie, black sweatpants, and slippers. He looks relaxed and slightly sleepy.\n\nThe Delivery Driver: A 28-year-old European man with short dark hair, wearing a bright red delivery uniform, black trousers, and a matching helmet. He carries a small insulated pizza bag.\n\nThe Helicopter Crew: Two adult European men in dark tactical-style flight uniforms and helmets. They behave professionally.\n\nENVIRONMENT LOCK\n\nA peaceful European suburban neighbourhood during the afternoon. A modern two-storey house with a small front garden, driveway, green lawn, and parked family car.\n\nA quiet residential street with neighbouring houses and trees.\n\nCAMERA AND CINEMATOGRAPHY\n\nUse a realistic 35mm lens.\n\nStart with the camera tracking the customer as he walks out of his front door toward the driveway.\n\nAs the delivery arrives, smoothly move around the customer to reveal the enormous helicopter approaching in the background.\n\nKeep all characters and the helicopter visible in the same continuous shot.\n\nRealistic helicopter scale, rotor movement, wind physics, and cinematic natural lighting.\n\nACTION TIMELINE\n\n00:00–00:05 — The Order\n\nThe customer stands outside his house checking his phone.\n\nHe looks at the delivery notification.\n\nCustomer: \"Finally. My pizza is here.\"\n\nHe opens the front gate.\n\n00:05–00:10 — The Arrival\n\nA powerful helicopter sound suddenly fills the neighbourhood.\n\nThe customer looks up.\n\nA large helicopter appears over the nearby trees and approaches the open field beside his house.\n\nThe customer looks confused.\n\n00:10–00:15 — The Operation\n\nThe helicopter lands in the nearby field, creating a powerful gust of wind.\n\nTwo crew members step out and stand beside the aircraft.\n\nThe delivery driver walks toward the customer carrying a small pizza bag.\n\nDriver: \"Delivery for number 24?\"\n\n00:15–00:20 — The Confusion\n\nThe customer looks at the helicopter.\n\nCustomer: \"You used a helicopter... for a pizza?\"\n\nThe driver checks his phone.\n\nDriver: \"Express delivery, sir.\"\n\n00:20–00:25 — The Payment\n\nThe customer takes the pizza bag.\n\nCustomer: \"How much?\"\n\nThe driver looks serious.\n\nDriver: \"That'll be 18 euros.\"\n\n00:25–00:30 — The Final Twist\n\nThe customer takes out his wallet.\n\nCustomer: \"For the pizza?\"\n\nThe driver points toward the helicopter.\n\nDriver: \"No. The pizza was free. That's the helicopter fee.\"\n\nThe customer looks at the aircraft in disbelief.\n\nEnd with the helicopter crew calmly giving him a thumbs-up.\n\nSOUND DESIGN\n\n- Quiet suburban ambience.\n- Phone notification.\n- Helicopter engine and rotor sounds.\n- Strong wind blowing trees and clothing.\n- Footsteps on the driveway.\n- Pizza bag movement.\n- Natural dialogue with accurate lip synchronization.\n- Dramatic action music during helicopter arrival.\n- Comedic musical sting on the final line.\n\nVISUAL QUALITY\n\nUltra-photorealistic live-action cinema, realistic helicopter physics, detailed suburban European architecture, natural clothing movement, realistic wind interaction, believable human reactions, cinematic lighting, and Hollywood-level production quality.\n\nThe helicopter must look physically realistic and must not hover impossibly close to the house or cause dangerous destruction.\n\nSTRICT CONTINUITY RULES\n\n- Exactly 30 seconds.\n- One uninterrupted continuous camera take.\n- No cuts or transitions.\n- All characters maintain identical appearances.\n- The same helicopter remains visible after landing.\n- The delivery driver carries the same small pizza bag.\n- The customer receives the bag naturally.\n- Wind must affect trees and clothing realistically.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@ChillaiKalan__",
+    "url": null
+   },
+   "title": "郊区直升机送披萨却只收机费",
+   "title_zh": "郊区直升机送披萨却只收机费",
+   "title_en": null,
+   "original_url": "https://x.com/ChillaiKalan__/status/2137088787801133057",
+   "video_url": "https://media.goodcase.ai/cases/4a0a694588cd.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/ca439707fc6d.jpg",
+   "model": "Seedance 2.6",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/ca439707fc6d.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "e32db794e3",
+   "added_at": "2026-12-29",
+   "keys": [
+    "fp:2afa67a10c47237f",
+    "t:3ec4a336e2b91ea0",
+    "x:2137110809335538133"
+   ],
+   "mode": "full",
+   "prompt": "#ElevenCreativeCPP #mcp\n\nShe crashed on \"Mars.\" Then someone offered her mint tea. 🚀🍵\n\nI made this entire sci-fi short inside ONE Claude chat, using the @ElevenCreative MCP. Never opened the app.\n\nHow it worked 👇\n\n💬 The idea\nAn astronaut crash-lands in red dunes, is sure she's on Mars, crawls up a dune with her oxygen running out... and finds a camel caravan in the Sahara.\n\n🔌 The MCP workflow\nClaude talked to ElevenCreative directly from the chat:\n→ generate_video: set up the shot and checked the price first\n→ account_get_usage: checked my credits\n→ run_flow_nodes: the first try got blocked by moderation (0 credits spent)\n→ update_node: Claude rewrote the prompt right there in the flow\n→ run_flow_nodes: second try went through\n\n🎬 The settings\n→ Seedance 2.6 Flash\n→ 16:9 | 15s | 720p\n→ Native audio ON\n→ Text prompt only\n→ 18,462 credits\n\nThe best part: when something failed, I didn't start over. Claude fixed it inside the same flow and ran it again.\n\nWhere should she \"land\" next? 👇",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@0xDripz",
+    "url": null
+   },
+   "title": "宇航员误落撒哈拉获赠薄荷茶",
+   "title_zh": "宇航员误落撒哈拉获赠薄荷茶",
+   "title_en": null,
+   "original_url": "https://x.com/0xDripz/status/2137110809335538133",
+   "video_url": "https://media.goodcase.ai/cases/761a3ac6867c.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/812cc05b649a.jpg",
+   "model": "Seedance 2.6",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/812cc05b649a.jpg",
+   "category": "音乐 / MV",
    "also_in": []
   }
  ]
