@@ -27,7 +27,7 @@
 
 > 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。图片为原帖/官方外链，提示词点开即可复制。
 
-**当前合计 76 条案例**（2026-12-29 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+**当前合计 78 条案例**（2026-12-30 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
 
 ### 🖼️ 图文案例速览（打开即看）
 
@@ -315,7 +315,7 @@ Side-by-side comparison of Seedance 2.6 Flash vs Seedance 2.5 on the exact same 
 
 ---
 
-### 电影 / 剧情（4）
+### 电影 / 剧情（6）
 
 **[ Anime Fashion Fiction Driven by Midjourney Niji v8 Reference ](https://x.com/westkast/status/2133560869149642976)** · @@westkast
 
@@ -391,6 +391,50 @@ No logos, no artificial CGI, no exaggerated effects, no cartoon aesthetics, no u
 
 ---
 
+**[ 黏土定格：驶向萨拉加奇加油站 ](https://x.com/AiwithTabish/status/2137427364028223933)** · @@AiwithTabish
+
+<img src="https://media.goodcase.ai/cases/39341b79dee7.jpg" width="240" alt="黏土定格：驶向萨拉加奇加油站" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Create a 60-second cinematic 3D stop-motion animated short film with a fascinating mystery and an exciting adventure storyline.
+
+Scene 1 (0–10 seconds): A young adventurous man walks through a mysterious abandoned village during a dark, foggy evening. He discovers an old mysterious treasure map lying inside a dusty wooden box.
+
+Scene 2 (10–20 seconds): He opens the map and discovers a secret location marked with a red cross. Suddenly, a mysterious shadow appears behind him. He quickly turns around, but nobody is there.
+
+Scene 3 (20–30 seconds): He begins his journey through a beautiful but mysterious forest, crossing an old wooden bridge and walking through a narrow mountain pathway. Use cinematic aerial shots and detailed environmental animation.
+
+Scene 4 (30–40 seconds): He discovers an abandoned underground entrance hidden behind an enormous rock. He carefully enters and finds an ancient room filled with mysterious symbols and glowing objects.
+
+Scene 5 (40–50 seconds): Suddenly, the ground begins shaking, mysterious lights appear, and a hidden door slowly opens. Behind it is something completely unexpected.
+
+Scene 6 (50–60 seconds): He discovers a mysterious golden object, but when he touches it, a hidden message appears revealing that the real treasure is somewhere else. End with a shocking cliffhanger and cinematic close-up.
+
+ANIMATION STYLE: Premium 3D clay stop-motion animation, realistic character expressions, detailed miniature environments, cinematic lighting, atmospheric fog, smooth camera movements, dramatic background music, suspenseful sound effects, professional transitions, consistent character design, ultra-detailed textures, 4K quality, 16:9 widescreen.
+
+IMPORTANT: Keep the same main character throughout all scenes. Make the storytelling continuous, visually attractive, emotionally engaging, and perfectly paced for a 60-second YouTube Shorts video.
+```
+
+</details>
+
+---
+
+**[ 咖啡馆约会中男友拿出钻戒求婚 ](https://x.com/AIwithSynthia/status/2137429037655986372)** · @@AIwithSynthia
+
+<img src="https://media.goodcase.ai/cases/13831dd97d74.jpg" width="240" alt="咖啡馆约会中男友拿出钻戒求婚" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Create a ultra-photorealistic cinematic romantic film featuring a stylish adult boyfriend and girlfriend enjoying a romantic date in an elegant luxury café. Show them sipping coffee, laughing, flirting and sharing heartfelt conversations. They gently hold hands across the table as he secretly takes out a beautiful engagement ring. He presents it to her and says, "I don't want to imagine my future without you. Will you be mine forever?" She looks surprised and emotional, smiles with happiness and replies, "Yes! A thousand times yes!" He places the sparkling ring on her finger, they embrace and share a sweet romantic kiss. End with a cinematic close-up of their intertwined hands and the beautiful ring. Warm golden café lighting, natural English dialogue, realistic expressions, soft romantic piano music and elegant cinematic camera movements. Maintain perfect character consistency throughout.  720p, 60 seconds, with audio.
+```
+
+</details>
+
+---
+
 ### 角色 / 一致性（2）
 
 **[ Seedance 2.6 vs Meta Muse 2: 30s Punjabi Song Audio-Ref Lip-Sync ](https://x.com/toolstelegraph/status/2133913600314024170)** · @@toolstelegraph
@@ -457,6 +501,8 @@ Seedance 2.6 flash arrives within a week. @BytePlusGlobal
 </details>
 
 ---
+
+> 以上为图文速览（每类最多 10 条，共 30 条）。完整 **78** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。
 
 同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
 <!-- SYNC:END -->

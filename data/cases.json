@@ -1,8 +1,8 @@
 {
  "name": "awesome-seedance-2.6-prompts",
  "model": "Seedance 2.6 / 2.6 Flash",
- "updated_at": "2026-12-29",
- "count": 76,
+ "updated_at": "2026-12-30",
+ "count": 78,
  "sources": [
   {
    "id": "beatapi",
@@ -82,7 +82,7 @@
    "link-only": 0
   },
   "learnprompt": {
-   "full": 9,
+   "full": 11,
    "link-only": 0
   }
  },
@@ -3204,6 +3204,72 @@
    "ratio": null,
    "image": "https://media.goodcase.ai/cases/812cc05b649a.jpg",
    "category": "音乐 / MV",
+   "also_in": []
+  },
+  {
+   "id": "7782947170",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:75f8fd424031c6be",
+    "t:6870a4b30d153c50",
+    "x:2137427364028223933"
+   ],
+   "mode": "full",
+   "prompt": "Create a 60-second cinematic 3D stop-motion animated short film with a fascinating mystery and an exciting adventure storyline.\n\nScene 1 (0–10 seconds): A young adventurous man walks through a mysterious abandoned village during a dark, foggy evening. He discovers an old mysterious treasure map lying inside a dusty wooden box.\n\nScene 2 (10–20 seconds): He opens the map and discovers a secret location marked with a red cross. Suddenly, a mysterious shadow appears behind him. He quickly turns around, but nobody is there.\n\nScene 3 (20–30 seconds): He begins his journey through a beautiful but mysterious forest, crossing an old wooden bridge and walking through a narrow mountain pathway. Use cinematic aerial shots and detailed environmental animation.\n\nScene 4 (30–40 seconds): He discovers an abandoned underground entrance hidden behind an enormous rock. He carefully enters and finds an ancient room filled with mysterious symbols and glowing objects.\n\nScene 5 (40–50 seconds): Suddenly, the ground begins shaking, mysterious lights appear, and a hidden door slowly opens. Behind it is something completely unexpected.\n\nScene 6 (50–60 seconds): He discovers a mysterious golden object, but when he touches it, a hidden message appears revealing that the real treasure is somewhere else. End with a shocking cliffhanger and cinematic close-up.\n\nANIMATION STYLE: Premium 3D clay stop-motion animation, realistic character expressions, detailed miniature environments, cinematic lighting, atmospheric fog, smooth camera movements, dramatic background music, suspenseful sound effects, professional transitions, consistent character design, ultra-detailed textures, 4K quality, 16:9 widescreen.\n\nIMPORTANT: Keep the same main character throughout all scenes. Make the storytelling continuous, visually attractive, emotionally engaging, and perfectly paced for a 60-second YouTube Shorts video.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@AiwithTabish",
+    "url": null
+   },
+   "title": "黏土定格：驶向萨拉加奇加油站",
+   "title_zh": "黏土定格：驶向萨拉加奇加油站",
+   "title_en": null,
+   "original_url": "https://x.com/AiwithTabish/status/2137427364028223933",
+   "video_url": "https://media.goodcase.ai/cases/1d1357188455.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/39341b79dee7.jpg",
+   "model": "Seedance 2.6",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/39341b79dee7.jpg",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "828f3028a3",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:f74494ab7e4d9f34",
+    "t:1391dd3f5d44af75",
+    "x:2137429037655986372"
+   ],
+   "mode": "full",
+   "prompt": "Create a ultra-photorealistic cinematic romantic film featuring a stylish adult boyfriend and girlfriend enjoying a romantic date in an elegant luxury café. Show them sipping coffee, laughing, flirting and sharing heartfelt conversations. They gently hold hands across the table as he secretly takes out a beautiful engagement ring. He presents it to her and says, \"I don't want to imagine my future without you. Will you be mine forever?\" She looks surprised and emotional, smiles with happiness and replies, \"Yes! A thousand times yes!\" He places the sparkling ring on her finger, they embrace and share a sweet romantic kiss. End with a cinematic close-up of their intertwined hands and the beautiful ring. Warm golden café lighting, natural English dialogue, realistic expressions, soft romantic piano music and elegant cinematic camera movements. Maintain perfect character consistency throughout.  720p, 60 seconds, with audio.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@AIwithSynthia",
+    "url": null
+   },
+   "title": "咖啡馆约会中男友拿出钻戒求婚",
+   "title_zh": "咖啡馆约会中男友拿出钻戒求婚",
+   "title_en": null,
+   "original_url": "https://x.com/AIwithSynthia/status/2137429037655986372",
+   "video_url": "https://media.goodcase.ai/cases/066f78bc46bd.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/13831dd97d74.jpg",
+   "model": "Seedance 2.6/Seedance Runway",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/13831dd97d74.jpg",
+   "category": "电影 / 剧情",
    "also_in": []
   }
  ]
