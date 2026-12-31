@@ -1,8 +1,8 @@
 {
  "name": "awesome-seedance-2.6-prompts",
  "model": "Seedance 2.6 / 2.6 Flash",
- "updated_at": "2026-12-30",
- "count": 78,
+ "updated_at": "2026-12-31",
+ "count": 79,
  "sources": [
   {
    "id": "beatapi",
@@ -82,7 +82,7 @@
    "link-only": 0
   },
   "learnprompt": {
-   "full": 11,
+   "full": 12,
    "link-only": 0
   }
  },
@@ -3270,6 +3270,39 @@
    "ratio": null,
    "image": "https://media.goodcase.ai/cases/13831dd97d74.jpg",
    "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "c90f83d972",
+   "added_at": "2026-12-31",
+   "keys": [
+    "fp:75367f10f22bd2de",
+    "t:21e3e7c3b1f01ee1",
+    "x:2137614603718730215"
+   ],
+   "mode": "full",
+   "prompt": "HOLY SH*T. A WASP FLEW INTO A HOLE IN THE GROUND AND THE CAMERA FOLLOWED HER INTO THE NEST\n\nTHANKS TO A PROMPT FROM PICSART\n\nOne tiny hole in the dirt. What is inside is not what you expect.\n\n-> A wasp lands beside a small burrow in the forest floor\n\n-> The camera dives into the dark tunnel behind her\n\n-> The tunnel opens into a huge paper nest with hundreds of cells\n\n-> Larvae glow inside the honeycomb while the wasps crawl all around\n\nNatural sound only: buzzing, wings and the hum of the nest. No music, no voiceover.\n\nMade in Seedance 2.6 in Picsart, copy these steps as your prompt\n\nTry it here: https://t.co/SUycoDvJti\n\nEveryone will be making this one soon. Would you go down the hole?",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@tolik12308",
+    "url": null
+   },
+   "title": "黄蜂钻入地洞，镜头跟进纸巢",
+   "title_zh": "黄蜂钻入地洞，镜头跟进纸巢",
+   "title_en": null,
+   "original_url": "https://x.com/tolik12308/status/2137614603718730215",
+   "video_url": "https://media.goodcase.ai/cases/8e0e9f6cc0af.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/b6b7902f82d6.jpg",
+   "model": "Seedance 2.6",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/b6b7902f82d6.jpg",
+   "category": "音乐 / MV",
    "also_in": []
   }
  ]

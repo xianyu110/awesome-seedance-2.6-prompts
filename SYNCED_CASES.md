@@ -1,7 +1,7 @@
 # 自动同步案例库（Seedance 2.6 / 2.6 Flash）
 
 > 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
-> 共 **78** 条案例，最后同步：**2026-12-30**。结构化数据见 `data/cases.json`。
+> 共 **79** 条案例，最后同步：**2026-12-31**。结构化数据见 `data/cases.json`。
 
 ## 案例目录
 
@@ -86,7 +86,7 @@
 - [Seedance 2.6 vs Meta Muse 2: 30s Punjabi Song Audio-Ref Lip-Sync](https://x.com/toolstelegraph/status/2133913600314024170) — @toolstelegraph · `Seedance 2.6` · 来源 `hf`
 - [Seedance 2.6 Flash Fake Live-TV DNA Show Dialogue Test](https://x.com/Dheepanratnam/status/2133887441958260970) — @Dheepanratnam · `Seedance 2.6` · 来源 `hf`
 
-### 音乐 / MV（12）
+### 音乐 / MV（13）
 
 - [Seedance 2.6 Flash 720p Pricing & Japanese Kanji Speech Test](https://x.com/kna091202/status/2133919292249018616) — @kna091202 · `Seedance 2.6` · 来源 `hf`
 - [30-Second Native 4K Visual Fidelity Showcase](https://x.com/janmexico/status/2133266417222865063) — @janmexico · `Seedance 2.6` · 来源 `hf`
@@ -100,6 +100,7 @@
 - [Seedance 2.6 Flash vs Seedance 2.5 Same-Prompt Comparison](https://x.com/kodavid/status/2133249333156102520) — @kodavid · `Seedance 2.6` · 来源 `hf`
 - [Seedance 2.6 vs Muse Video 2.0 Subtle Motion & Weight Transfer](https://x.com/Fern1z/status/2133666595977253027) — @Fern1z · `Seedance 2.6` · 来源 `hf`
 - [宇航员误落撒哈拉获赠薄荷茶](https://x.com/0xDripz/status/2137110809335538133) — @0xDripz · `Seedance 2.6` · 来源 `learnprompt`
+- [黄蜂钻入地洞，镜头跟进纸巢](https://x.com/tolik12308/status/2137614603718730215) — @tolik12308 · `Seedance 2.6` · 来源 `learnprompt`
 
 ## 来源统计
 
@@ -107,5 +108,5 @@
 |---|---|---:|---:|
 | [hf](https://github.com/apimodels/seedance-2-6-prompts) | MIT | 40 | 0 |
 | [evolink](https://github.com/Evolink-AI/awesome-seedance-2.6-guides) | CC-BY-4.0 | 0 | 19 |
-| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 11 | 0 |
+| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 12 | 0 |
 | [beatapi](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) | MIT | 8 | 0 |
