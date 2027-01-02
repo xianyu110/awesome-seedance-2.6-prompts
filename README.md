@@ -27,11 +27,11 @@
 
 > 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。图片为原帖/官方外链，提示词点开即可复制。
 
-**当前合计 79 条案例**（2026-12-31 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+**当前合计 81 条案例**（2027-01-02 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
 
 ### 🖼️ 图文案例速览（打开即看）
 
-### 动作 / 武打（29）
+### 动作 / 武打（30）
 
 **[ Epic Dark-Fantasy Anamorphic 120fps Slow-Mo Prompt Test ](https://x.com/GumVue/status/2133728306898116808)** · @@GumVue
 
@@ -315,7 +315,7 @@ Side-by-side comparison of Seedance 2.6 Flash vs Seedance 2.5 on the exact same 
 
 ---
 
-### 电影 / 剧情（6）
+### 电影 / 剧情（7）
 
 **[ Anime Fashion Fiction Driven by Midjourney Niji v8 Reference ](https://x.com/westkast/status/2133560869149642976)** · @@westkast
 
@@ -435,6 +435,28 @@ Create a ultra-photorealistic cinematic romantic film featuring a stylish adult 
 
 ---
 
+**[ 美女护士端托盘走进病房的喜剧场面 ](https://x.com/iam_mian7/status/2138507247894364363)** · @@iam_mian7
+
+<img src="https://media.goodcase.ai/cases/122caace0c0d.jpg" width="240" alt="美女护士端托盘走进病房的喜剧场面" />
+
+<details open><summary>📝 提示词（点击折叠/展开）</summary>
+
+```text
+Everything was normal until a beautiful nurse walked into the room….😂
+
+I tested the same 30-second Hollywood-style comedy prompt on two AI video models with @wavespeed_ai
+
+- Seedance 2.6 cost $10.26 for 30 seconds
+- MAGIXX cost $1.89 for 30 seconds
+Which one delivered better realism, expressions, and cinematic quality?
+
+What's your winner? 👀
+```
+
+</details>
+
+---
+
 ### 角色 / 一致性（2）
 
 **[ Seedance 2.6 vs Meta Muse 2: 30s Punjabi Song Audio-Ref Lip-Sync ](https://x.com/toolstelegraph/status/2133913600314024170)** · @@toolstelegraph
@@ -481,28 +503,7 @@ Side-by-side one-take camera lead test comparing Seedance 2.6 tight tracking aga
 
 ---
 
-**[ 爸爸在服装店举起粉色背心逗宝宝 ](https://x.com/Just_sharon7/status/2135423874628243635)** · @@Just_sharon7
-
-<img src="https://media.goodcase.ai/cases/0cb248b26c5f.jpg" width="240" alt="爸爸在服装店举起粉色背心逗宝宝" />
-
-<details open><summary>📝 提示词（点击折叠/展开）</summary>
-
-```text
-Try directing a toddler, a dad, and a retail product shot in the same take.
-
-@seedance 2.6 nails the cut from a proud dad holding up a pink ribbed tank to a grinning baby grabbing the soft fabric—keeping both faces, outfits, and the store bokeh completely consistent.
-
-Native 4K. Multi-angle 3D choreography. Single-prompt sequences. Up to 50 reference assets (30 images, 10 videos, 10 audio).
-
-Available now on the BytePlus API.
-Seedance 2.6 flash arrives within a week. @BytePlusGlobal
-```
-
-</details>
-
----
-
-> 以上为图文速览（每类最多 10 条，共 30 条）。完整 **79** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。
+> 以上为图文速览（每类最多 10 条，共 30 条）。完整 **81** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。
 
 同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
 <!-- SYNC:END -->

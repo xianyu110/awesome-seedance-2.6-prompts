@@ -1,7 +1,7 @@
 # 自动同步案例库（Seedance 2.6 / 2.6 Flash）
 
 > 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
-> 共 **79** 条案例，最后同步：**2026-12-31**。结构化数据见 `data/cases.json`。
+> 共 **81** 条案例，最后同步：**2027-01-02**。结构化数据见 `data/cases.json`。
 
 ## 案例目录
 
@@ -12,7 +12,7 @@
 - [此刻](https://weibo.com/2/detail/5376731441792844) · `Seedance 2.6` · 来源 `evolink` · 仅链接
 - [寻找李连杰](https://weibo.com/2/detail/5376737896564800) · `Seedance 2.6` · 来源 `evolink` · 仅链接
 
-### 动作 / 武打（37）
+### 动作 / 武打（38）
 
 - [Epic Dark-Fantasy Anamorphic 120fps Slow-Mo Prompt Test](https://x.com/GumVue/status/2133728306898116808) — @GumVue · `Seedance 2.6` · 来源 `hf`
 - [30s 10-Shot Martial Arts Stress Test (Taekwondo vs Pencak Silat)](https://x.com/junwatu/status/2133359017414074541) — @junwatu · `Seedance 2.6` · 来源 `hf`
@@ -51,6 +51,7 @@
 - [白衣少女化身古风女武神挥剑](https://x.com/itsSaira_1/status/2135596000865828993) — @itsSaira_1 · `Seedance 2.6` · 来源 `learnprompt`
 - [白须宗师与橙衣女侠青雾对决](https://x.com/noorlewisx/status/2135614024930771341) — @noorlewisx · `Seedance 2.6` · 来源 `learnprompt`
 - [郊区直升机送披萨却只收机费](https://x.com/ChillaiKalan__/status/2137088787801133057) — @ChillaiKalan__ · `Seedance 2.6` · 来源 `learnprompt`
+- [黄昏办公室里接黄电话的女职员与戴耳麦男子](https://x.com/abxxai/status/2137533558436897001) — @abxxai · `Seedance 2.6` · 来源 `learnprompt`
 
 ### 广告 / 商业（9）
 
@@ -64,7 +65,7 @@
 - [联合利华 · Snuggle Bear](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/snuggle-bear.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
 - [爸爸在服装店举起粉色背心逗宝宝](https://x.com/Just_sharon7/status/2135423874628243635) — @Just_sharon7 · `Seedance 2.6` · 来源 `learnprompt`
 
-### 电影 / 剧情（14）
+### 电影 / 剧情（15）
 
 - [Jon Erwin《少年华盛顿》](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/young-washington.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
 - [Bon Park《Volcano High》](https://raw.githubusercontent.com/Evolink-AI/awesome-seedance-2.6-guides/main/assets/seedance-2-6/volcano-high.mp4) · `Seedance 2.6` · 来源 `evolink` · 仅链接
@@ -80,6 +81,7 @@
 - [情侣随四季相伴，从花田走到雪山黄昏之吻](https://x.com/AIwithSynthia/status/2136701567609037118) — @AIwithSynthia · `Seedance 2.6/Seedance Runway` · 来源 `learnprompt`
 - [黏土定格：驶向萨拉加奇加油站](https://x.com/AiwithTabish/status/2137427364028223933) — @AiwithTabish · `Seedance 2.6` · 来源 `learnprompt`
 - [咖啡馆约会中男友拿出钻戒求婚](https://x.com/AIwithSynthia/status/2137429037655986372) — @AIwithSynthia · `Seedance 2.6/Seedance Runway` · 来源 `learnprompt`
+- [美女护士端托盘走进病房的喜剧场面](https://x.com/iam_mian7/status/2138507247894364363) — @iam_mian7 · `Seedance 2.6` · 来源 `learnprompt`
 
 ### 角色 / 一致性（2）
 
@@ -108,5 +110,5 @@
 |---|---|---:|---:|
 | [hf](https://github.com/apimodels/seedance-2-6-prompts) | MIT | 40 | 0 |
 | [evolink](https://github.com/Evolink-AI/awesome-seedance-2.6-guides) | CC-BY-4.0 | 0 | 19 |
-| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 12 | 0 |
+| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 14 | 0 |
 | [beatapi](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) | MIT | 8 | 0 |
